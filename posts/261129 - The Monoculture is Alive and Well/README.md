@@ -10,7 +10,7 @@ The Critical Drinker has made an odd career pointing out how dully predictable t
 
 Tastes are driven "tyranny of the masses" style with group think pushing recommendation algorithms one way or the other.  The [Harry Potter problem](http://glinden.blogspot.com/2006/03/early-amazon-similarities.html) is the earliest formulation of this issue that I'm aware of.
 
-If we go back to the big three broadcast network era, or before, human creative endevours worked around the downward imposed cathedral monoculture by building a bazaar.  Through the 20th century we saw that in literary nonfiction such as Miller.  Sci fi blossomed, experimenting with extreme ideas of what society might be -- from Clarke's ascendent mystic techno utopianism, to Asimov's Gaiaism to Heinlein's penchant for extreme personal liberty.
+If we go back to the big three broadcast network era, or before, human creative endevours worked around the downward imposed cathedral monoculture by building a bazaar.  Through the 20th century we saw that in literary nonfiction such as Miller.  Sci fi blossomed, experimenting with extreme ideas of what society might be -- from Clarke's ascendent mystic techno utopianism, to Asimov's Gaiaism to Heinlein's penchant for extreme personal liberty.  I suspect merely reading Plato's Republic would lead to deep consternation.  Popper's "The Open Society and Its Enemies" might make heads pop.
 
 I think the cancel culture folks mostly don't read.  If they did, they would lose their minds at the breadth of thought, not just in the 20th century but further back.  I'm reminded of this cartoon.
 
