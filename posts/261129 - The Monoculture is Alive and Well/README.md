@@ -70,7 +70,7 @@ When debating this with legal types, the line usually comes up around [fire in a
 
 We have been extending that line to include far less immediate harm.  Wrongthink speech is increasingly defined as "hate speech" not protected speech.
 
-One telling example is the ACLU website.  [These are the folks who used to defend the KKK](https://www.acluohio.org/cases/brandenburg-v-ohio-395-us-444-1969/) despite not at all liking their politics.  Now if you go to the ACLU website, you'll have a [hell of a time finding anything of substance on free speech](https://www.aclu.org/issues/free-speech).  Sadly, [Cato](https://www.cato.org/free-speech-civil-liberties) seems more active.
+One telling example is the ACLU website.  [These are the folks who used to defend the KKK](https://www.acluohio.org/cases/brandenburg-v-ohio-395-us-444-1969/) despite not at all liking their politics.  Now if you go to the ACLU website, you'll have a [hell of a time finding anything of substance on free speech](https://www.aclu.org/issues/free-speech).  I suspect the people running the show today would not be amused by the policies of yesteryear.  Sadly, [Cato](https://www.cato.org/free-speech-civil-liberties) seems more active.
 
 ## AI Sentiment
 
