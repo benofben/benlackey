@@ -38,35 +38,21 @@ There's an evergreen subject of conversation -- when is time to leave?  I asked 
 
 Here's a resulting five level rating scheme:
 
-## Level 1 — 1995 U.S. Baseline (Strong Legal & Cultural Protection)
-
-Law: Strict First Amendment protections—government can only restrict narrow categories like true threats, defamation, or imminent lawless action (Brandenburg v. Ohio).
-
-Culture & Economy: Broad cross-partisan support for open debate ("defend your right to say it"), decentralized media, and little to no policing of off-duty political/moral speech by employers, banks, or licensing boards.
-
-## Level 2 — Social & Platform Conformity (Non-State Friction)
-
-Law: Constitutional speech protections against the government remain intact.
-
-Culture & Economy: Concentrated online platforms, neighborhood forums, PTAs, and workplaces enforce narrow orthodoxies through moderation, algorithmic down-ranking, or social ostracism. Annoying, but you can still opt out without state penalty.
-
-## Level 3 — Economic, Licensing & Administrative Teeth (Indirect Coercion)
-
-Law & Institutions: The state still doesn't criminalize speech directly, but professional licensing boards, business permits, municipal contracts, and HR/compliance rules attach material penalties to off-duty or dissenting speech.
-
-Effect: People self-censor to protect their livelihood, permits, or standing—even without formal speech laws.
-
-## Level 4 — Anonymous Reporting, Permanent Files & Selective Enforcement
-
-Law & Institutions: Government agencies, universities, or public school districts operate anonymous "bias" or complaint portals that create official records without due process, paired with asymmetric enforcement (favored groups face minimal scrutiny while critics face maximum-letter-of-the-law audits, retaliatory bans, or administrative action).
-
-Effect: "The process becomes the punishment"; neutral rule of law erodes.
-
-## Level 5 — Direct State Coercion & Closed Exit Ramps
-
-Law & Institutions: Direct civil/criminal penalties for dissenting political or moral speech, compelled ideological speech as a condition of parenting or licensing, and the systematic closing of private exit ramps (banning or heavily policing homeschooling, independent schools, or asset/geographic mobility).
-
-Effect: No lawful private sphere remains to opt out into—the bright-line threshold where exit becomes urgent.
+* **Level 1 — 1995 U.S. Baseline (Strong Legal & Cultural Protection)**
+    * **Law:** Strict First Amendment protections—government can only restrict narrow categories like true threats, defamation, or imminent lawless action (Brandenburg v. Ohio).
+    * **Culture & Economy:** Broad cross-partisan support for open debate ("defend your right to say it"), decentralized media, and little to no policing of off-duty political/moral speech by employers, banks, or licensing boards.
+* **Level 2 — Social & Platform Conformity (Non-State Friction)**
+    * **Law:** Constitutional speech protections against the government remain intact.
+    * **Culture & Economy:** Concentrated online platforms, neighborhood forums, PTAs, and workplaces enforce narrow orthodoxies through moderation, algorithmic down-ranking, or social ostracism. Annoying, but you can still opt out without state penalty.
+* **Level 3 — Economic, Licensing & Administrative Teeth (Indirect Coercion)**
+    * **Law:** The state still doesn't criminalize speech directly, but professional licensing boards, business permits, municipal contracts, and HR/compliance rules attach material penalties to off-duty or dissenting speech.
+    * **Effect:** People self-censor to protect their livelihood, permits, or standing—even without formal speech laws.
+* **Level 4 — Anonymous Reporting, Permanent Files & Selective Enforcement**
+    * **Law & Institutions:** Government agencies, universities, or public school districts operate anonymous "bias" or complaint portals that create official records without due process, paired with asymmetric enforcement (favored groups face minimal scrutiny while critics face maximum-letter-of-the-law audits, retaliatory bans, or administrative action).
+    * **Effect:** "The process becomes the punishment"; neutral rule of law erodes.
+* **Level 5 — Direct State Coercion & Closed Exit Ramps**
+    * **Law & Institutions:** Direct civil/criminal penalties for dissenting political or moral speech, compelled ideological speech as a condition of parenting or licensing, and the systematic closing of private exit ramps (banning or heavily policing homeschooling, independent schools, or asset/geographic mobility).
+    * **Effect:** No lawful private sphere remains to opt out into—the bright-line threshold where exit becomes urgent.
 
 The kicker is then this conclusion from the AI:
 
