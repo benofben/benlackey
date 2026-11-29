@@ -28,7 +28,7 @@ I think this is how we could break down the monoculture.
 
 ## On Censorship
 
-The multi agent monoculture we have today loves to censor.
+The multi actor monoculture we have today loves to censor.
 
 Freedom of speech seems like the canary in the coal mine.  Once that goes, everything else quickly tumbles off as well.
 
