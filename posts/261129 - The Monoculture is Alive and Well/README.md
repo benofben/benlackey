@@ -4,7 +4,7 @@ Acquired recently did a piece on [Seinfeld](https://www.acquired.fm/episodes/sei
 
 [Rob Lowe talks about the drop off in a recent interview](https://www.youtube.com/watch?v=ze2FlOh65hE).  From the West Wing to Parks and Recreation and on, the metric for successful viewership numbers dropped over his career.
 
-The consensus view is that monoculture has been balkanized from three networks into thousands of streaming shows and millions of TikToks.  I think, however, that despite that superficial variation, they actually create a stronger monoculture than what came before.  It is a flexible, monoculture.  It is bidirectionally driven, both bottom up and top down.
+The consensus view is that monoculture has been balkanized from three networks into thousands of streaming shows and millions of TikToks.  I think, however, that despite that superficial variation, they actually create a stronger monoculture than what came before.  It is a flexible monoculture.  It is bidirectionally driven, both bottom up and top down.
 
 The Critical Drinker has made an odd career pointing out how dully predictable the output of this monoculture is.  One example is this [recent piece on the uneccessary sequel to an unneccesary Blade Runnel sequel](https://www.youtube.com/watch?v=BsMVspVnQiI).  Philip K Dick would be so confused.
 
