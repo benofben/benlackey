@@ -20,7 +20,7 @@ I think AI is going to change this a bit.  I loved this recent interview of [Gos
 
 In the interview, Gossip Goblin points out that a small team can now make what required 1000s of people in traditional Hollywood.  Hollywood blockbusters cost 100s of millions.  Prestige TV can cost $10m an episode.  The AI stuff is far less expensive.  On the cheap a motivated person can do it for 100s of dollars.  Though I suspect Gossip Goblins overhead has grown a bit and he's probably into the thousands.
 
-An aside -- I really like Gossip Goblin's core insight in the interview -- you direct AI.  They are not mindless slaves you tell exactly what to do.  Rather, an actor you coax into the desired performance.
+An aside -- I really like Gossip Goblin's core insight in the interview -- you direct AI.  They are not mindless slaves you tell exactly what to do.  Rather, an actor you coax into the desired performance.  The metaphor of an intern has been widely used.  I feel like actor needing a script is more accurate, at least for what exists today.
 
 All this enables something new.  Consider the production scope that was parodied in [Clooney's Hail, Caesar](https://www.imdb.com/title/tt0475290/).  Now a single, singleminded creative can produce something analogous.
 
