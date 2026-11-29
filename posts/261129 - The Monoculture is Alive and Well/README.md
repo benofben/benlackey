@@ -16,7 +16,7 @@ I think the cancel culture folks mostly don't read.  If they did, they would los
 
 ![](king.png)
 
-I think AI is going to change this a bit.  I loved this recent interview of [Gossip Goblin by Rick Rubin](https://www.youtube.com/watch?v=pCtdu54kumo).  Rubin is well known for producing hits such as Tom Petty's Wallflowers and the Red Hot Chili Pepper's Blood Sugar Sex Magik.  He is viewed as not a real artist in some circle and hated for it.  While on his book tour for [The Creative Act](https://www.amazon.com/dp/0593652886) he did an [interview with Weiss](https://podcasts.apple.com/us/podcast/rick-rubin-says-trust-your-gut-not-your-audience/id1570872415) that captured his value add quite well.
+I think AI is going to change this a bit.  I loved this recent interview of [Gossip Goblin by Rick Rubin](https://www.youtube.com/watch?v=pCtdu54kumo).  Rubin is well known for producing hits such as Tom Petty's Wallflowers and the Red Hot Chili Pepper's Blood Sugar Sex Magik.  He is viewed as not a real artist in some circles and hated for it.  While on his book tour for [The Creative Act](https://www.amazon.com/dp/0593652886) he did an [interview with Weiss](https://podcasts.apple.com/us/podcast/rick-rubin-says-trust-your-gut-not-your-audience/id1570872415) that captured his value add quite well.
 
 In the interview, Gossip Goblin points out that a small team can now make what required 1000s of people in traditional Hollywood.  Hollywood blockbusters cost 100s of millions.  Prestige TV can cost $10m an episode.  The AI stuff is far less expensive.  On the cheap a motivated person can do it for 100s of dollars.  Though I suspect Gossip Goblins overhead has grown a bit and he's probably into the thousands.
 
