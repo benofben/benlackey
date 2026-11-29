@@ -62,6 +62,16 @@ I think it's trying to reassure, saying we haven't hit 5, aka Soviet levels of r
 
 That then leads to my paranoid concern -- is the pre Soviet Russia or pre Nazi Germany?  The AI tried to talk me down a bit.  It saw similarlities to the Gilded Age.  In that, there is perhaps room for adjustment and a happy path.
 
+One idea that's been lost in the free speech debate is the separation of speech and action.  Speaking about something wrong may be immoral but it is still speech worth defending.
+
+The colloqualism is "sticks and stones can break my bones but words can never hurt me."
+
+When debating this with legal types, the line usually comes up around [fire in a crowded theater](https://en.wikipedia.org/wiki/Shouting_fire_in_a_crowded_theater).  That is, the speech is a problem if it will cause immediate physical harm.  
+
+We have been extending that line to include far less immediate harm.  Wrongthink speech is increasingly defined as "hate speech" not protected speech.
+
+One telling example is the ACLU website.  [These are the folks who used to defend the KKK](https://www.acluohio.org/cases/brandenburg-v-ohio-395-us-444-1969/) despite not at all liking their politics.  Now if you go to the ACLU website, you'll have a [hell of a time finding anything of substance on free speech](https://www.aclu.org/issues/free-speech).  Sadly, [Cato](https://www.cato.org/free-speech-civil-liberties) seems more active.
+
 ## AI Sentiment
 
 In all this, I'm hoping that AI can pull us back from the brink.
