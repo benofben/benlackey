@@ -10,7 +10,7 @@ Photography and video let dangerous speech into the hands of non professionals. 
 
 Similarly, the home computer printer makes available what once required an entire print shop and press.
 
-Worse, online publishing allows the disimenation of speech to millions of people.  This phenomenon has accelerated recently.  AI tools allow the public to create movies that would have previously required the backing of Hollywood where their production can be properly vetted and regulated.
+Worse, online publishing allows the disimenation of speech to millions of people.  This phenomenon has accelerated recently.  AI tools allow the public to create movies that would have previously required the backing of Hollywood.
 
 The founders could not have anticipated this.  The original intent of the 1st Amendment was to apply only to printing presses, paper, pens and vocal speech.  Subsequent technology is dangrously underregulated.
 
