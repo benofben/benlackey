@@ -6,7 +6,7 @@ The public today should not be allowed access to the same weapons the military h
 
 While the 2nd Ammendment gets scrutiny, the 1st is too often overlooked.  In the waning days of the 18th century, printing presses were expensive. Paper, pens and vocal speech were common.  Since then far more dangerous tools for creating speech have been devised.  
 
-Photography and film let dangerous speech into the hands of non professionals.  Previously these mediums required years of apprenticeship to master in paint and canvas.
+Photography and video let dangerous speech into the hands of non professionals.  Previously these mediums required years of apprenticeship to master in paint and canvas.
 
 Similarly, the home computer printer makes available what once required an entire print shop and press.
 
