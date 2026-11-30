@@ -4,7 +4,7 @@ Correct interpreters of the 2nd Amendment often point out that firearms have imp
 
 The public today should not be allowed access to the same weapons the military has.  That the public was once allowed access to weaponry sufficient to overthrow the rule of a tyranical government is a historical anomoly.  That should never be allowed to repeat.
 
-While the 2nd Ammendment gets scrutiny, the 1st is too often overlooked.  In the waning days of the 18th century, printing presses were expensive. Paper, pens and vocal speech were common.  Since then far more dangerous tools for creating speech have been devised.  
+While the 2nd Amendment gets scrutiny, the 1st is too often overlooked.  In the waning days of the 18th century, printing presses were expensive. Paper, pens and vocal speech were common.  Since then far more dangerous tools for creating speech have been devised.  
 
 Photography and video let dangerous speech into the hands of non professionals.  Previously these mediums required years of apprenticeship to master in paint and canvas, or flipbooks.
 
