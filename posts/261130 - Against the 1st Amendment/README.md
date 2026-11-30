@@ -1,6 +1,6 @@
-# 261130 - Against the 1st Ammendment
+# 261130 - Against the 1st Amendment
 
-Correct interpreters of the 2nd ammendment often point out that firearms have improved significantly since 1791.  While the Pennsylvannia Long Rifle may have been superior to the British smoothbore musket, their use by citizen militias represented the height of military firepower permitted by the original intent of the 2nd Ammendment.  
+Correct interpreters of the 2nd Amendment often point out that firearms have improved significantly since 1791.  While the Pennsylvannia Long Rifle may have been superior to the British smoothbore musket, their use by citizen militias represented the height of military firepower permitted by the original intent of the 2nd Amendment.  
 
 The public today should not be allowed access to the same weapons the military has.  That the public was once allowed access to weaponry sufficient to overthrow the rule of a tyranical government is a historical anomoly.  That should never be allowed to repeat.
 
@@ -12,6 +12,6 @@ Similarly, the home computer printer makes available what once required an entir
 
 Worse, online publishing allows the disimenation of speech to millions of people.  This phenomenon has accelerated recently.  AI tools allow the public to create movies that would have previously required the backing of Hollywood where their production can be properly vetted and regulated.
 
-The founders could not have anticipated this.  The original intent of the 1st Ammendement was to apply only to printing presses, paper, pens and vocal speech.  Subsequent technology is dangrously underregulated.
+The founders could not have anticipated this.  The original intent of the 1st Amendment was to apply only to printing presses, paper, pens and vocal speech.  Subsequent technology is dangrously underregulated.
 
 I hope our government takes the appropriate steps to address this situation.
