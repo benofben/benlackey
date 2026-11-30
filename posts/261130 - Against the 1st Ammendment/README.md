@@ -1,6 +1,6 @@
 # 261130 - Against the 1st Ammendment
 
-Correct interpreters of the 2nd ammendment often point out that firearms have improved significantly since 1791.  While the Pennsylvannia Long Rifle may have been superior to the British Ferguson Rifle, their use by citizen militias represented the height of military firepower permitted by the original intent of the 2nd Ammendment.  
+Correct interpreters of the 2nd ammendment often point out that firearms have improved significantly since 1791.  While the Pennsylvannia Long Rifle may have been superior to the British smoothbore musket, their use by citizen militias represented the height of military firepower permitted by the original intent of the 2nd Ammendment.  
 
 The public today should not be allowed access to the same weapons the military has.  That the public was once allowed access to weaponry sufficient to overthrow the rule of a tyranical government is a historical anomoly.  That should never be allowed to repeat.
 
