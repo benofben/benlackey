@@ -12,6 +12,6 @@ Similarly, the home computer printer makes available what once required an entir
 
 Worse, online publishing allows the disimenation of speech to millions of people.  This phenomenon has accelerated recently.  AI tools allow the public to create movies that would have previously required the backing of Hollywood where their production can be properly vetted and regulated.
 
-The founders could not have anticipated this.  The original intent of the 1st Ammendement was to apply only to printing presses, paper, pens and vocal speech.  Subsequent technological inventions are dangrously underregulated.
+The founders could not have anticipated this.  The original intent of the 1st Ammendement was to apply only to printing presses, paper, pens and vocal speech.  Subsequent technology is dangrously underregulated.
 
 I hope our government takes the appropriate steps to address this situation.
