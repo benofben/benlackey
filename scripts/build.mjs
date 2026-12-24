@@ -178,7 +178,7 @@ async function loadPosts() {
       if (prefix) {
         dateIso = `20${prefix[1]}-${prefix[2]}-${prefix[3]}T12:00:00Z`;
       } else {
-        dateIso = getGitDate(path.join('posts', folderName));
+        dateIso = getGitDate(path.join('posts', folderName, readmeName));
       }
     }
 
