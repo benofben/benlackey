@@ -1,3 +1,4 @@
+<!-- date: 2015-11-09T20:15:00-08:00 -->
 # Efficient Markets
 
 This was originally posted to [Coming down the Pipe on November 10, 2015](http://comingdownthepipe.blogspot.com/2015/11/efficient-markets.html).

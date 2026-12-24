@@ -1,3 +1,4 @@
+<!-- date: 2015-10-25T10:39:00-07:00 -->
 # Self Driving Cars and Suburbs
 
 This was originally posted to [Coming Down the Pipe on October 25, 2015](http://comingdownthepipe.blogspot.com/2015/10/self-driving-cars-and-suburbs.html).

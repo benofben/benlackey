@@ -1,3 +1,4 @@
+<!-- date: 2013-10-28T11:34:00-07:00 -->
 # Better Paid IT people
 
 This was originally posted to [Coming down the Pipe on October 28, 2013](http://comingdownthepipe.blogspot.com/2013/10/better-paid-it-people.html).

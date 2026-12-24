@@ -1,3 +1,4 @@
+<!-- date: 2013-10-28T12:02:00-07:00 -->
 # Online Dating is About to change
 
 This was originally posted to [Coming down the Pipe on October 28, 2013](http://comingdownthepipe.blogspot.com/2013/10/online-dating-is-about-to-change.html).

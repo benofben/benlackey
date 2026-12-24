@@ -1,3 +1,4 @@
+<!-- date: 2016-07-11T12:00:00-07:00 -->
 # Be My Guest
 
 This was originally posted to [LinkedIn on July 12, 2016](https://www.linkedin.com/pulse/my-guest-ben-lackey/).

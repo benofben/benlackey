@@ -1,3 +1,4 @@
+<!-- date: 2016-10-01T12:00:00-07:00 -->
 # I liked machine learning before it was cool.
 
 This was originally posted to [LinkedIn on October 1, 2016](https://www.linkedin.com/pulse/i-liked-machine-learning-before-cool-ben-lackey/).

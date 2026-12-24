@@ -1,3 +1,4 @@
+<!-- date: 2015-01-20T17:14:00-08:00 -->
 # The Problem with Dashboards
 
 This was originally posted to [Coming Down the Pipe on January 20, 2015](http://comingdownthepipe.blogspot.com/2015/01/the-problem-with-dashboards.html).

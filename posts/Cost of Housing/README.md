@@ -1,3 +1,4 @@
+<!-- date: 2015-10-25T11:03:00-07:00 -->
 # Cost of Housing
 
 This was originally posted to [Coming down the Pipe on October 25, 2015](http://comingdownthepipe.blogspot.com/2015/10/cost-of-housing.html).

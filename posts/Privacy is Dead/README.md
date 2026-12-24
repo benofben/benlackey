@@ -1,3 +1,4 @@
+<!-- date: 2013-10-12T13:29:00-07:00 -->
 # Privacy is Dead
 
 This was originally posted to [Coming Down the Pipe on October 12, 2013](http://comingdownthepipe.blogspot.com/2013/10/privacy-you-cant-have-it.html).

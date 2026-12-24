@@ -1,3 +1,4 @@
+<!-- date: 2014-07-16T13:32:00-07:00 -->
 # The killer app I want to see for Google Glass
 
 This was originally posted to [Coming Down the Pipe on July 16, 2014](http://comingdownthepipe.blogspot.com/2014/07/the-killer-app-i-want-to-see-for-google.html).

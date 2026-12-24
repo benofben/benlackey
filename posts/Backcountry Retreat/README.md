@@ -1,3 +1,4 @@
+<!-- date: 2014-07-29T11:49:00-07:00 -->
 # Backcountry Ski and Art Retreat
 This idea dates back to the early 2000s.  I posted this and ran a kickstarter back around July 14, 2013.
 

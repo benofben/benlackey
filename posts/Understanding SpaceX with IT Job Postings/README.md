@@ -1,3 +1,4 @@
+<!-- date: 2017-10-29T12:00:00-07:00 -->
 # Understanding SpaceX IT with Job Postings
 
 This was originally posted to [LinkedIn on October 29, 2017](https://www.linkedin.com/pulse/understanding-spacex-job-postings-ben-lackey/).

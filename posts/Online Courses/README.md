@@ -1,3 +1,4 @@
+<!-- date: 2013-10-12T10:44:00-07:00 -->
 # Online Courses
 
 This was originally posted to [Coming down the Pipe on October 12, 2013](http://comingdownthepipe.blogspot.com/2013/10/online-courses.html).

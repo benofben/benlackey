@@ -1,3 +1,4 @@
+<!-- date: 2015-01-20T17:37:00-08:00 -->
 # Avoiding the Data Dumpster
 
 This was originally posted to [Coming down the Pipe on January 21, 2015](http://comingdownthepipe.blogspot.com/2015/01/avoiding-data-dumpster.html).  It was cross posted to [LinkedIn](https://www.linkedin.com/pulse/avoiding-data-dumpster-ben-lackey/).
