@@ -1,0 +1,13 @@
+{
+  "name": "benlackey-com",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "dependencies": {
+    "marked": "^15.0.0",
+    "sharp": "^0.34.0"
+  }
+}
