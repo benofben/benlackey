@@ -1087,6 +1087,55 @@ a:hover {
   cursor: pointer;
 }
 
+.feed-lightbox-nav {
+  position: fixed;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: #fff;
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  font-size: 1.5rem;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  user-select: none;
+}
+
+.feed-lightbox-nav:hover, .feed-lightbox-close:hover {
+  background: rgba(255, 255, 255, 0.24);
+}
+
+.feed-lightbox-prev {
+  left: 18px;
+}
+
+.feed-lightbox-next {
+  right: 18px;
+}
+
+.feed-lightbox-nav[hidden], .feed-lightbox-counter[hidden] {
+  display: none;
+}
+
+.feed-lightbox-counter {
+  position: fixed;
+  bottom: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #e2e8f0;
+  font-size: 0.82rem;
+  padding: 4px 12px;
+  border-radius: 999px;
+  pointer-events: none;
+}
+
 .site-footer {
   border-top: 1px solid var(--border-subtle);
   padding: 24px 20px;
@@ -1149,15 +1198,39 @@ a:hover {
 `;
 
 const CLIENT_JS = `(() => {
-  // Lightbox for gallery thumbs and inline prose images
+  // Lightbox for gallery thumbs and inline prose images with keyboard & button navigation
   const lightbox = document.getElementById('lightbox');
   const lightboxImg = document.getElementById('lightboxImg');
   const lightboxClose = document.getElementById('lightboxClose');
+  const lightboxPrev = document.getElementById('lightboxPrev');
+  const lightboxNext = document.getElementById('lightboxNext');
+  const lightboxCounter = document.getElementById('lightboxCounter');
 
-  function openLightbox(src, alt) {
-    if (!lightbox || !lightboxImg) return;
-    lightboxImg.src = src;
-    lightboxImg.alt = alt || '';
+  let gallery = [];
+  let currentIndex = 0;
+
+  function showSlide(idx) {
+    if (!gallery.length || !lightboxImg) return;
+    currentIndex = (idx + gallery.length) % gallery.length;
+    const item = gallery[currentIndex];
+    lightboxImg.src = item.src;
+    lightboxImg.alt = item.alt || '';
+    const multi = gallery.length > 1;
+    if (lightboxPrev) lightboxPrev.hidden = !multi;
+    if (lightboxNext) lightboxNext.hidden = !multi;
+    if (lightboxCounter) {
+      lightboxCounter.hidden = !multi;
+      lightboxCounter.textContent = (currentIndex + 1) + ' / ' + gallery.length;
+    }
+  }
+
+  function openLightbox(clickedImg) {
+    if (!lightbox || !lightboxImg || !clickedImg) return;
+    const scope = clickedImg.closest('.feed-card') || document;
+    const imgs = Array.from(scope.querySelectorAll('.prose img, .feed-media-thumb img'));
+    gallery = imgs.map((img) => ({ src: img.src, alt: img.alt || '' }));
+    const idx = Math.max(0, imgs.indexOf(clickedImg));
+    showSlide(idx);
     lightbox.classList.add('open');
     document.body.style.overflow = 'hidden';
   }
@@ -1172,12 +1245,12 @@ const CLIENT_JS = `(() => {
     const thumb = e.target.closest('.feed-media-thumb');
     if (thumb) {
       const img = thumb.querySelector('img');
-      if (img) openLightbox(img.src, img.alt);
+      if (img) openLightbox(img);
       return;
     }
     const proseImg = e.target.closest('.prose img');
     if (proseImg) {
-      openLightbox(proseImg.src, proseImg.alt);
+      openLightbox(proseImg);
     }
   });
 
@@ -1185,12 +1258,43 @@ const CLIENT_JS = `(() => {
     lightbox.addEventListener('click', (e) => {
       if (e.target === lightbox) closeLightbox();
     });
+    let touchStartX = null;
+    lightbox.addEventListener('touchstart', (e) => {
+      if (e.touches.length === 1) touchStartX = e.touches[0].clientX;
+    }, { passive: true });
+    lightbox.addEventListener('touchend', (e) => {
+      if (touchStartX === null || gallery.length <= 1) return;
+      const dx = e.changedTouches[0].clientX - touchStartX;
+      touchStartX = null;
+      if (Math.abs(dx) > 40) {
+        showSlide(currentIndex + (dx < 0 ? 1 : -1));
+      }
+    }, { passive: true });
   }
-  if (lightboxClose) {
-    lightboxClose.addEventListener('click', closeLightbox);
+  if (lightboxClose) lightboxClose.addEventListener('click', closeLightbox);
+  if (lightboxPrev) {
+    lightboxPrev.addEventListener('click', (e) => {
+      e.stopPropagation();
+      showSlide(currentIndex - 1);
+    });
+  }
+  if (lightboxNext) {
+    lightboxNext.addEventListener('click', (e) => {
+      e.stopPropagation();
+      showSlide(currentIndex + 1);
+    });
   }
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') closeLightbox();
+    if (!lightbox || !lightbox.classList.contains('open')) return;
+    if (e.key === 'Escape') {
+      closeLightbox();
+    } else if (e.key === 'ArrowRight' && gallery.length > 1) {
+      e.preventDefault();
+      showSlide(currentIndex + 1);
+    } else if (e.key === 'ArrowLeft' && gallery.length > 1) {
+      e.preventDefault();
+      showSlide(currentIndex - 1);
+    }
   });
 
   // Live filter on feed and archive pages
@@ -1330,7 +1434,10 @@ function renderLayout({
 
   <div id="lightbox" class="feed-lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
     <button id="lightboxClose" type="button" class="feed-lightbox-close" aria-label="Close image">&times;</button>
+    <button id="lightboxPrev" type="button" class="feed-lightbox-nav feed-lightbox-prev" aria-label="Previous image" hidden>&lsaquo;</button>
     <img id="lightboxImg" src="" alt="" class="feed-lightbox-img" />
+    <button id="lightboxNext" type="button" class="feed-lightbox-nav feed-lightbox-next" aria-label="Next image" hidden>&rsaquo;</button>
+    <div id="lightboxCounter" class="feed-lightbox-counter" hidden></div>
   </div>
 
   <script src="/app.js" defer></script>
