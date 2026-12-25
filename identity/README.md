@@ -7,7 +7,7 @@ Ben Lackey enjoys long walks on the beach, drinks in coconuts and ice cream pie.
 He lives in Tacoma with two Siamese cats, Ahi and Mahi, an Apple, an Olive and a Juniper.  You can follow him:
 
 * [Website](https://benlackey.com)
-* [Twitter](https://twitter.com/benofben)
+* [X](https://x.com/benofben)
 * [LinkedIn](https://www.linkedin.com/in/benlackey/)
 * [GitHub](https://github.com/benofben)
 * [Instagram](https://www.instagram.com/benofben)
