@@ -1528,11 +1528,18 @@ function renderPostPage(post, newerPost, olderPost, identity) {
 }
 
 function render404Page(posts, identity) {
-  // Map legacy /<folderName> URLs to new /posts/<slug>/ URLs so old shared links keep working
+  // Map legacy /<folderName>, /<title-slug>, and /posts/<title-slug> URLs to current /posts/<slug>/ URLs
   const legacyMap = {};
   for (const post of posts) {
     legacyMap[post.folderName.toLowerCase()] = post.url;
     legacyMap[post.slug.toLowerCase()] = post.url;
+    const strippedFolder = post.folderName.replace(/^\d{6}\s*-\s*/, '').trim();
+    const strippedSlug = slugify(strippedFolder);
+    if (strippedFolder) legacyMap[strippedFolder.toLowerCase()] = post.url;
+    if (strippedSlug) {
+      legacyMap[strippedSlug] = post.url;
+      legacyMap[`posts/${strippedSlug}`] = post.url;
+    }
   }
 
   const body = `
