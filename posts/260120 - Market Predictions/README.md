@@ -1,4 +1,4 @@
-# Market Predictions 2601
+# Market Predictions
 
 The most believable lens I've seen through which to view what is currently happening is [Dalio's How Countries Go Broke](https://www.amazon.com/Principles-Investment-Economic-Ray-Dalio/dp/1501124064/).  It takes his more broad characterization of short and long term economic cycles.  It then discusses how that framework applies to what is going on currently.
 

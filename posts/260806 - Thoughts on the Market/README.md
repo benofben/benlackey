@@ -1,4 +1,4 @@
-# Thoughts on the Market - 202608
+# Thoughts on the Market
 
 ## Tacoma
 
