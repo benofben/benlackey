@@ -743,12 +743,6 @@ a:hover {
   display: inline-flex;
 }
 
-.feed-count {
-  font-size: 0.85rem;
-  color: var(--text-secondary);
-  white-space: nowrap;
-}
-
 .feed-list {
   display: flex;
   flex-direction: column;
@@ -1300,7 +1294,6 @@ const CLIENT_JS = `(() => {
   // Live filter on feed and archive pages
   const input = document.getElementById('feedSearch');
   const clearBtn = document.getElementById('feedSearchClear');
-  const countEl = document.getElementById('feedCount');
   const emptyEl = document.getElementById('feedEmpty');
   const emptyQueryEl = document.getElementById('feedEmptyQuery');
 
@@ -1309,7 +1302,6 @@ const CLIENT_JS = `(() => {
       el,
       haystack: (el.textContent || '').toLowerCase(),
     }));
-    const total = items.length;
 
     function applyFilter() {
       const raw = input.value;
@@ -1321,7 +1313,6 @@ const CLIENT_JS = `(() => {
         if (match) shown++;
       }
       if (clearBtn) clearBtn.classList.toggle('visible', raw.length > 0);
-      if (countEl) countEl.textContent = 'Showing ' + shown + ' of ' + total;
       if (emptyEl) emptyEl.hidden = shown > 0;
       if (emptyQueryEl) emptyQueryEl.textContent = raw;
     }
@@ -1496,7 +1487,6 @@ function renderFeedPage(posts, identity) {
         <input id="feedSearch" type="text" class="feed-search-input" placeholder="Filter posts…" aria-label="Filter posts" />
         <button id="feedSearchClear" type="button" class="feed-search-clear" aria-label="Clear filter">&times;</button>
       </div>
-      <div id="feedCount" class="feed-count">Showing ${posts.length} of ${posts.length}</div>
     </div>
 
     <div class="feed-list">
@@ -1552,7 +1542,6 @@ function renderArchivePage(posts, identity) {
         <input id="feedSearch" type="text" class="feed-search-input" placeholder="Filter titles…" aria-label="Filter post titles" />
         <button id="feedSearchClear" type="button" class="feed-search-clear" aria-label="Clear filter">&times;</button>
       </div>
-      <div id="feedCount" class="feed-count">Showing ${posts.length} of ${posts.length}</div>
     </div>
 
     <ul class="archive-list">
