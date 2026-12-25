@@ -9,6 +9,7 @@ const POSTS_DIR = path.join(ROOT, 'posts');
 const IDENTITY_DIR = path.join(ROOT, 'identity');
 const DIST_DIR = path.join(ROOT, 'dist');
 const MEDIA_DIR = path.join(DIST_DIR, 'media');
+const OG_DIR = path.join(DIST_DIR, 'og');
 
 const SITE_URL = 'https://benlackey.com';
 const SITE_TITLE = 'Ben Lackey';
@@ -31,6 +32,104 @@ function escapeHtml(str) {
 
 function escapeXml(str) {
   return escapeHtml(str).replace(/'/g, '&apos;');
+}
+
+function cleanExcerpt(text, maxLen = 190) {
+  const clean = String(text ?? '').replace(/\s+/g, ' ').trim();
+  if (clean.length <= maxLen) return clean;
+  const cut = clean.slice(0, maxLen).replace(/\s+\S*$/, '').replace(/[,;:\-]+$/, '');
+  return `${cut}…`;
+}
+
+function wrapText(text, maxChars, maxLines) {
+  const words = String(text ?? '').split(/\s+/).filter(Boolean);
+  const lines = [];
+  let cur = '';
+  for (const word of words) {
+    const next = cur ? `${cur} ${word}` : word;
+    if (next.length > maxChars && cur) {
+      lines.push(cur);
+      cur = word;
+      if (lines.length === maxLines) break;
+    } else {
+      cur = next;
+    }
+  }
+  if (cur && lines.length < maxLines) lines.push(cur);
+  if (lines.length === maxLines && words.join(' ').length > lines.join(' ').length) {
+    lines[maxLines - 1] = lines[maxLines - 1].replace(/[.,;:\s]+$/, '') + '…';
+  }
+  return lines;
+}
+
+async function makeCircularAvatar(avatarPath, size) {
+  const mask = Buffer.from(
+    `<svg width="${size}" height="${size}" xmlns="http://www.w3.org/2000/svg"><circle cx="${size / 2}" cy="${size / 2}" r="${size / 2}" fill="#fff"/></svg>`
+  );
+  return sharp(avatarPath)
+    .rotate()
+    .resize(size, size, { fit: 'cover' })
+    .composite([{ input: mask, blend: 'dest-in' }])
+    .png()
+    .toBuffer();
+}
+
+async function generateTextOgCard({ outFile, avatarBuf, title, subtitle, excerpt }) {
+  const W = 1200;
+  const H = 630;
+  const titleLines = wrapText(title, 28, 3);
+  const excerptLines = excerpt ? wrapText(excerpt, 64, 3) : [];
+
+  const FONT = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif";
+  const titleStartY = 235;
+  const titleLineHeight = 68;
+  const titleSvg = titleLines
+    .map(
+      (line, i) =>
+        `<text x="80" y="${titleStartY + i * titleLineHeight}" font-family="${FONT}" font-size="56" font-weight="700" fill="#edf2f7">${escapeXml(line)}</text>`
+    )
+    .join('\n');
+
+  const excerptStartY = titleStartY + titleLines.length * titleLineHeight + 28;
+  const excerptSvg = excerptLines
+    .map(
+      (line, i) =>
+        `<text x="80" y="${excerptStartY + i * 38}" font-family="${FONT}" font-size="27" font-weight="400" fill="#94a3b8">${escapeXml(line)}</text>`
+    )
+    .join('\n');
+
+  const svg = Buffer.from(`<svg width="${W}" height="${H}" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#141e30"/>
+        <stop offset="100%" stop-color="#0a0f18"/>
+      </linearGradient>
+    </defs>
+    <rect width="100%" height="100%" fill="url(#bg)"/>
+    <rect x="0" y="0" width="1200" height="8" fill="#6ee7b7"/>
+    <rect x="44" y="44" width="1112" height="542" rx="20" fill="#111927" stroke="rgba(255,255,255,0.09)" stroke-width="2"/>
+    <text x="182" y="114" font-family="${FONT}" font-size="28" font-weight="700" fill="#edf2f7">Ben Lackey</text>
+    <text x="182" y="148" font-family="${FONT}" font-size="21" font-weight="500" fill="#6ee7b7">${escapeXml(subtitle)}</text>
+    ${titleSvg}
+    ${excerptSvg}
+  </svg>`);
+
+  const composites = avatarBuf ? [{ input: avatarBuf, left: 80, top: 82 }] : [];
+  await sharp(svg)
+    .composite(composites)
+    .jpeg({ quality: 88, mozjpeg: true })
+    .toFile(outFile);
+}
+
+async function generateImageOgCard(srcImgPath, outFile) {
+  await sharp(srcImgPath)
+    .rotate()
+    .resize(1200, 630, {
+      fit: 'contain',
+      background: { r: 12, g: 17, b: 27, alpha: 1 },
+    })
+    .jpeg({ quality: 86, mozjpeg: true })
+    .toFile(outFile);
 }
 
 function encodeGithubPath(p) {
@@ -305,14 +404,14 @@ async function loadPosts() {
     // Add loading="lazy" and lightbox trigger class to inline rendered images
     bodyHtml = bodyHtml.replace(/<img\b(?![^>]*loading=)/gi, '<img loading="lazy" ');
 
-    const excerpt = bodyMd
-      .replace(/<[^>]+>/g, ' ')
-      .replace(/!\[[^\]]*\]\([^)]+\)/g, '')
-      .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
-      .replace(/[*_`>#]/g, '')
-      .replace(/\s+/g, ' ')
-      .trim()
-      .slice(0, 220);
+    const excerpt = cleanExcerpt(
+      bodyMd
+        .replace(/<[^>]+>/g, ' ')
+        .replace(/!\[[^\]]*\]\([^)]+\)/g, '')
+        .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+        .replace(/[*_`>#]/g, ''),
+      190
+    );
 
     posts.push({
       slug,
@@ -324,6 +423,7 @@ async function loadPosts() {
       bodyHtml,
       galleryImages,
       firstImage: allImageUrls[0] || null,
+      firstImageSrcPath: imgFiles[0] ? path.join(postDir, imgFiles[0]) : null,
       excerpt,
       url: `/posts/${slug}/`,
       githubUrl: `${REPO_URL}/tree/${REPO_BRANCH}/posts/${encodeGithubPath(folderName)}`,
@@ -1117,11 +1217,21 @@ function renderGallery(images, postTitle) {
   return `<div class="${gridClass}">${thumbs}</div>`;
 }
 
-function renderLayout({ title, description, url, image, activeNav, identity, body }) {
+function renderLayout({
+  title,
+  description,
+  url,
+  image,
+  ogType = 'website',
+  publishedTime = '',
+  activeNav,
+  identity,
+  body,
+}) {
   const safeTitle = escapeHtml(title);
   const safeDesc = escapeHtml(description);
   const safeUrl = escapeHtml(url);
-  const safeImg = escapeHtml(image || identity.ogImageUrl);
+  const safeImg = escapeHtml(image || `${SITE_URL}/og/home.jpg`);
 
   return `<!doctype html>
 <html lang="en">
@@ -1132,12 +1242,18 @@ function renderLayout({ title, description, url, image, activeNav, identity, bod
   <meta name="description" content="${safeDesc}" />
   <link rel="canonical" href="${safeUrl}" />
   <link rel="alternate" type="application/rss+xml" title="${escapeHtml(SITE_TITLE)} RSS" href="/rss.xml" />
-  <meta property="og:type" content="website" />
+  <meta property="og:type" content="${escapeHtml(ogType)}" />
   <meta property="og:site_name" content="${escapeHtml(SITE_TITLE)}" />
   <meta property="og:title" content="${safeTitle}" />
   <meta property="og:description" content="${safeDesc}" />
   <meta property="og:url" content="${safeUrl}" />
   <meta property="og:image" content="${safeImg}" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="${safeTitle}" />${
+    publishedTime ? `\n  <meta property="article:published_time" content="${escapeHtml(publishedTime)}" />` : ''
+  }
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="${safeTitle}" />
   <meta name="twitter:description" content="${safeDesc}" />
@@ -1246,7 +1362,7 @@ function renderFeedPage(posts, identity) {
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
     url: `${SITE_URL}/`,
-    image: identity.ogImageUrl,
+    image: `${SITE_URL}/og/home.jpg`,
     activeNav: 'feed',
     identity,
     body,
@@ -1302,7 +1418,7 @@ function renderArchivePage(posts, identity) {
     title: `Archive — ${SITE_TITLE}`,
     description: `All ${posts.length} posts on benlackey.com.`,
     url: `${SITE_URL}/posts/`,
-    image: identity.ogImageUrl,
+    image: `${SITE_URL}/og/home.jpg`,
     activeNav: 'archive',
     identity,
     body,
@@ -1356,13 +1472,13 @@ function renderPostPage(post, newerPost, olderPost, identity) {
     </nav>
   </div>`;
 
-  const ogImage = post.firstImage ? `${SITE_URL}${post.firstImage}` : identity.ogImageUrl;
-
   return renderLayout({
     title: `${post.title} — ${SITE_TITLE}`,
     description: post.excerpt || `${post.title} — ${SITE_TITLE}`,
     url: `${SITE_URL}${post.url}`,
-    image: ogImage,
+    image: `${SITE_URL}/og/${post.slug}.jpg`,
+    ogType: 'article',
+    publishedTime: post.date,
     activeNav: '',
     identity,
     body,
@@ -1448,6 +1564,38 @@ async function main() {
 
   const identity = await loadIdentity();
   const posts = await loadPosts();
+
+  // Generate 1200x630 JPEG Open Graph social preview cards
+  fs.mkdirSync(OG_DIR, { recursive: true });
+  const avatarSrc = path.join(IDENTITY_DIR, 'benlackey.jpg');
+  const avatarBuf = fs.existsSync(avatarSrc) ? await makeCircularAvatar(avatarSrc, 84) : null;
+
+  await generateTextOgCard({
+    outFile: path.join(OG_DIR, 'home.jpg'),
+    avatarBuf,
+    title: 'benlackey.com',
+    subtitle: `${posts.length} posts · Wide Open Web feed`,
+    excerpt: SITE_DESCRIPTION,
+  });
+
+  for (const post of posts) {
+    const ogOut = path.join(OG_DIR, `${post.slug}.jpg`);
+    if (post.firstImageSrcPath && fs.existsSync(post.firstImageSrcPath)) {
+      try {
+        await generateImageOgCard(post.firstImageSrcPath, ogOut);
+        continue;
+      } catch {
+        // fall back to text card if image conversion fails
+      }
+    }
+    await generateTextOgCard({
+      outFile: ogOut,
+      avatarBuf,
+      title: post.title,
+      subtitle: `benlackey.com · ${post.dateShort}`,
+      excerpt: post.excerpt,
+    });
+  }
 
   // Write static assets
   fs.writeFileSync(path.join(DIST_DIR, 'styles.css'), CSS);
