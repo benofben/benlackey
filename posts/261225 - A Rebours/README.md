@@ -39,17 +39,17 @@ As with all things, I suspect this will move as a pendulum, the reflexivity of S
 
 ## Bayside
 
-We see this in Tacoma of course.  [11 years ago I walked down what turned out to be Garfield Gulch](https://www.facebook.com/groups/834573211571680/?multi_permalinks=1776128110749514&hoisted_section_header_type=recently_seen).  Since then I came to understand that trail was part of the [Bayside Trails](https://baysidetrails.org/), built in 1975.  They have been abandoned due to a catastrophic failure in public will.
+We see this in Tacoma of course. [11 years ago I walked down what turned out to be Garfield Gulch](https://www.facebook.com/groups/834573211571680/?multi_permalinks=1776128110749514&hoisted_section_header_type=recently_seen). Since then I came to understand that trail was part of the [Bayside Trails](https://baysidetrails.org/), built in 1975. They have been abandoned due to a catastrophic failure in public will.
 
-The result is people who want a 2 mile hike through the woods must look elsewhere.
+The result is people who want a 2-mile hike through the woods must look elsewhere.
 
-One place they can look is Point Defiance.  Though, Parks Tacoma has declared 5 mile drive a bike path.  The drive continues to deteriorate.  In fact, the declaration serves as an excuse to forgo maitenance.  NPS did something similar at Rainier, declaring the Carbon River Road a bike path 20 years ago. That has deteriorated to the point that it is now a mountain bike path and is on the way to being passable only by hiker. It will get worse as the Fairfax bridge has now failed due to a lack of regular painting.
+One place they can look is Point Defiance. Though Parks Tacoma has declared Five Mile Drive a bike path. The drive continues to deteriorate. In fact, the declaration serves as an excuse to forgo maintenance. NPS did something similar at Rainier, declaring the Carbon River Road a bike path 20 years ago. That has deteriorated to the point that it is now a mountain bike path and is on the way to being passable only by hiker. It will get worse as the Fairfax Bridge has now failed due to a lack of regular painting.
 
-The result is that outdoor experiences are increasingly available only to wealthy people with free time.  A drive to a typical hike is 90 minutes or more.  Numerous passes are required, often for $80/year or so.  In some cases high clearance vehicles are required.
+The result is that outdoor experiences are increasingly available only to wealthy people with free time. A drive to a typical hike is 90 minutes or more. Numerous passes are required, often for $80/year or so. In some cases high-clearance vehicles are required.
 
-## Pulling it Together
+## Pulling It Together
 
-At some point, I suspect, the pendulum will swing the other way — back toward L.L. Bean style "cheap and cheerful" shared experiences. A ski run with a Poma and cheap sticks. A fire road that can be ridden on a $200 bike with few gears and no suspension.  Or, a hike in town, 5 minutes from your house.
+At some point, I suspect, the pendulum will swing the other way — back toward L.L. Bean style "cheap and cheerful" shared experiences. A ski run with a Poma and cheap sticks. A fire road that can be ridden on a $200 bike with few gears and no suspension. Or a hike in town, 5 minutes from your house.
 
 With these things would come a greater love for the outdoors. Having many outdoor resources which are widely used ironically leads to a more protective environmental regime than walling off the outdoors to all but a small elite. People need to be able to enjoy things to care to protect them.
 
