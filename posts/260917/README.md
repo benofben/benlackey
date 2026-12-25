@@ -1,4 +1,4 @@
-# 260917
+# Post Scarcity, Fusion, Drones, and AI
 
 I was just listening to [this podcast](https://podcasts.apple.com/us/podcast/dwarkesh-podcast/id1516093381?i=1000790373289).
 

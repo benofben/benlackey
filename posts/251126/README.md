@@ -1,4 +1,4 @@
-# 251126
+# Getting Ready for Thanksgiving
 
 Some photos getting ready for Thanksgiving...
 
