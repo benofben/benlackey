@@ -15,11 +15,11 @@ Modern bikes can go on rough trails, off huge drops, and so on. All things the o
 
 The historical mountain bike is good for something — riding around town. That is, the bike that used to be used on the most rugged fire roads is now adequate for an urban environment. Meanwhile the definition of rugged road has been extended.
 
-Something similar has happened in skiing. Last week I skied a new "run" at Crystal Mountain. It was cleared a few years back by an on-resort avalanche. The middle of it has a deep gulch.
+Something similar has happened in skiing. Last week I skied a new "run" at Crystal Mountain. It was cleared a few years back by an on-resort avalanche. The middle of it has a deep gulley.
 
 It's perfectly skiable with modern equipment. It would have been pretty exciting with leather boots and Kandahar bindings.
 
-If that gulch had existed on a run circa 1980, I bet that during the summer the resort company would have taken a bulldozer and filled it in.
+If that gulley had existed on a run circa 1980, I bet that during the summer the resort company would have taken a bulldozer and filled it in.
 
 Similarly, many of the mountain bike trails we have today would not have been considered a finished trail in 1990, rather the start of a trail. Many trails in that period were still mixed-use with horses. The roots and rocks so prevalent today could lead to a bad fall for a horse or a hiker.
 
