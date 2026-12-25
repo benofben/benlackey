@@ -458,6 +458,8 @@ const CSS = `:root {
 html, body {
   margin: 0;
   padding: 0;
+  max-width: 100%;
+  overflow-x: clip;
   background: var(--bg-canvas);
   color: var(--text-primary);
   font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -552,6 +554,10 @@ a:hover {
   display: flex;
   align-items: flex-start;
   gap: 20px;
+}
+
+.identity-row > div {
+  min-width: 0;
 }
 
 .identity-avatar {
@@ -755,6 +761,9 @@ a:hover {
   border-radius: var(--radius-md);
   padding: 22px 24px;
   box-shadow: var(--shadow-panel);
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: break-word;
 }
 
 .feed-card[hidden] {
@@ -810,7 +819,8 @@ a:hover {
   font-size: 0.97rem;
   line-height: 1.7;
   color: #dbe4f0;
-  overflow-wrap: break-word;
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .prose > *:first-child {
@@ -879,6 +889,17 @@ a:hover {
   border: 1px solid var(--border-subtle);
   margin: 14px 0;
   cursor: zoom-in;
+}
+
+.prose iframe, .prose video, .prose embed, .prose object {
+  display: block;
+  max-width: 100%;
+}
+
+.prose table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
 }
 
 .prose a {
@@ -1081,6 +1102,27 @@ a:hover {
 }
 
 @media (max-width: 640px) {
+  .site-header-inner {
+    padding: 10px 14px;
+    gap: 8px;
+  }
+  .brand {
+    font-size: 0.92rem;
+    gap: 8px;
+  }
+  .nav-links {
+    gap: 2px;
+  }
+  .nav-link {
+    font-size: 0.82rem;
+    padding: 5px 7px;
+  }
+  .banner-inner {
+    padding: 22px 14px 20px;
+  }
+  .container {
+    padding: 18px 14px 48px;
+  }
   .identity-row {
     flex-direction: column;
     gap: 14px;
