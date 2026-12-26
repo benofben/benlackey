@@ -3,3 +3,5 @@
 # It snowed!
 
 It snowed!
+
+![](01.jpg)

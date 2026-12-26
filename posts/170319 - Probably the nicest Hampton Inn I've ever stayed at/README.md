@@ -3,3 +3,5 @@
 # Probably the nicest Hampton Inn I've ever stayed at
 
 Probably the nicest Hampton Inn I've ever stayed at...
+
+![](01.jpg)

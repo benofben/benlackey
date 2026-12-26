@@ -3,3 +3,5 @@
 # Tasty ma la burning
 
 Tasty ma la burning...
+
+![](01.jpg)

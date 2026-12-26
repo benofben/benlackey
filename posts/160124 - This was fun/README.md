@@ -3,3 +3,5 @@
 # This was fun
 
 This was fun.  Happy to be skiing in the US again as well...
+
+![](01.jpg)

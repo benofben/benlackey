@@ -3,3 +3,6 @@
 # Left Hilton Bali for an airbnb in Ubud
 
 Left Hilton Bali for an airbnb in Ubud.  Saw an interesting spiky plant too...
+
+![](01.jpg)
+![](02.jpg)

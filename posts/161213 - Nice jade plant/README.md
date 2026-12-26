@@ -3,3 +3,5 @@
 # Nice jade plant
 
 Nice jade plant.
+
+![](01.jpg)

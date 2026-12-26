@@ -3,3 +3,7 @@
 # Exploring the cafes of Le Puy
 
 Exploring the cafes of Le Puy.
+
+![](01.jpg)
+![](02.jpg)
+![](03.jpg)

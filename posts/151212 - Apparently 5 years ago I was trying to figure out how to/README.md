@@ -3,3 +3,5 @@
 # Apparently 5 years ago I was trying to figure out how to
 
 Apparently 5 years ago I was trying to figure out how to build a life in Dallas.  I also had a BlackBerry.  Huh.
+
+![](01.jpg)

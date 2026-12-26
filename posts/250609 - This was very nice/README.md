@@ -3,3 +3,9 @@
 # This was very nice
 
 This was very nice.  The food was great.  The staff pleasant.  A child played with Olive too.
+
+![](01.jpg)
+![](02.jpg)
+![](03.jpg)
+![](04.jpg)
+![](05.jpg)

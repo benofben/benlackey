@@ -3,3 +3,5 @@
 # When your hotel room is bigger than your home
 
 When your hotel room is bigger than your home...
+
+![](01.jpg)

@@ -3,3 +3,5 @@
 # Remote control race boats in the park
 
 Remote control race boats in the park
+
+![](01.jpg)

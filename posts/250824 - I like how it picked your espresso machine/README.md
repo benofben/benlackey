@@ -12,3 +12,6 @@ I like how it picked your espresso machine.
 ![](06.jpg)
 ![](07.jpg)
 ![](08.jpg)
+
+![](09.jpg)
+![](10.jpg)

@@ -3,3 +3,6 @@
 # Baked Alaska was amusing
 
 Baked Alaska was amusing.
+
+![](01.jpg)
+![](02.jpg)

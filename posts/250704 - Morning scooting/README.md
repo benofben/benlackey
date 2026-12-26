@@ -3,3 +3,6 @@
 # Morning scooting
 
 Morning scooting
+
+![](01.jpg)
+![](02.jpg)

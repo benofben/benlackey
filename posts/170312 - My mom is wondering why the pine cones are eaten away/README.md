@@ -3,3 +3,5 @@
 # My mom is wondering why the pine cones are eaten away
 
 My mom is wondering why the pine cones are eaten away here...
+
+![](01.jpg)

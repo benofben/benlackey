@@ -3,3 +3,5 @@
 # Valentine's Day off to a good start
 
 Valentine's Day off to a good start.  Steak and crab legs to come...
+
+![](01.jpg)

@@ -3,3 +3,7 @@
 # This was the last time I built a computer
 
 This was the last time I built a computer.  This, somewhat deafening, 4u Supermicro workstation had enough RAM to hold 1 minute bars for the universe of publicly traded US stocks.  It was how my volatility arbitrage program ran.
+
+![](01.jpg)
+
+![](02.jpg)

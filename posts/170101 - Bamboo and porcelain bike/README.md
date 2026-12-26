@@ -3,3 +3,5 @@
 # Bamboo and porcelain bike
 
 Bamboo and porcelain bike?
+
+![](01.jpg)

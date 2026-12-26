@@ -3,3 +3,5 @@
 # Times have changed
 
 Times have changed.  Can't imagine buying a 4u for my house now.
+
+![](01.jpg)

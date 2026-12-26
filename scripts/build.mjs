@@ -311,7 +311,7 @@ async function loadPosts() {
 
     // Process local images
     const imgFiles = dirFiles
-      .filter((f) => /\.(png|jpe?g|webp|gif)$/i.test(f))
+      .filter((f) => /\.(png|jpe?g|webp|gif|avif)$/i.test(f))
       .sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
 
     const outPostMediaDir = path.join(MEDIA_DIR, slug);

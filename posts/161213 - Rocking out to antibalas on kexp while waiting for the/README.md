@@ -3,3 +3,5 @@
 # Rocking out to antibalas on kexp while waiting for the
 
 Rocking out to antibalas on kexp while waiting for the bridge and on the way to seapine.  Life could be worse. Nice send off for 2016 Seattle.
+
+![](01.jpg)

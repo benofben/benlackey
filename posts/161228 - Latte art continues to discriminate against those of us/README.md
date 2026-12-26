@@ -3,3 +3,5 @@
 # Latte art continues to discriminate against those of us
 
 Latte art continues to discriminate against those of us who are left handed.
+
+![](01.jpg)
