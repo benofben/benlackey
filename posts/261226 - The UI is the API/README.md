@@ -35,7 +35,7 @@ In this environment it seems unlikely the world will open to MCP. But I don't th
 1. Existing walled gardens must let users browse to use their products.
 2. ⇒ They must let AI browse too.
 
-The walled gardens will try to keep the walls up. We live in a world where AI regularly solves Millennium Problems. The primary argument given why it hasn't expanded further outside of math and CS is lack of verifiability. I don't think a CAPTCHA is going to keep the mathematician who solves the Riemann Hypothesis out. Instead, the wall is the rather brittle guardrails.
+The walled gardens will try to keep the walls up. We live in a world where AI regularly solves Millennium Problems. The primary argument given why it hasn't expanded further outside of math and CS is lack of verifiability. I don't think a CAPTCHA is going to keep the mathematician who solves the Riemann Hypothesis out. The wall is brittle.
 
 It will be fascinating to see which companies overcome the Innovator's Dilemma, opening to AI and putting their existing revenue streams at risk for a chance at long-term survival. It will be similarly fascinating to observe an arms race between companies that close their estates to AI pretending to be human.
 
