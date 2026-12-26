@@ -1,6 +1,8 @@
 <!-- date: 2026-12-26T09:56:00-08:00 -->
 # The UI is the API
 
+![Evolution of software integration protocols: EDI, CORBA, SOAP, REST, MCP, and The UI](timeline.jpg)
+
 MCP is the current darling of the API world. This too will pass. EDI, CORBA, SOAP, and REST have all come and gone. MCP is in many ways a poorly designed REST. It doesn't matter. It has mindshare today.
 
 One might imagine a world where the momentum of MCP forces everyone to expose a full-featured MCP server with broad application support or be rendered irrelevant by AI. I don't think that will happen.
