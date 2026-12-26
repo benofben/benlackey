@@ -11,13 +11,11 @@ One might imagine a world where the momentum of MCP forces everyone to expose a 
 
 A significant portion of the work I do does not happen through MCP. Instead it happens in the embedded web browser within Antigravity, being driven by the AI. It is very capable. It could be far more capable, but the AI has been trained to hold back. It also has guardrails.
 
-Firewalls used to be very popular in schools. They would block parts of the internet. However, the internet was designed to withstand a nuclear war. It sees censorship as damage. It routes around it. I remember those firewalls being ineffective.
+Firewalls used to be very popular in schools. They would block parts of the internet. However, the internet was designed to withstand a nuclear war. It sees censorship as damage. It routes around it. I remember those firewalls being ineffective.  The current guardrail model is basically the 1990s firewall revisited. It fails constantly. The model is also probably irrelevant. 
 
 ## Do you own the AI you pay for?
 
-The current guardrail model is basically the 1990s firewall revisited. It fails constantly. The model is also probably irrelevant. At dinner last night a friend discussed his 4x Blackwell box. He can run models at effectively no marginal cost on it. For his purposes the performance is actually greater than the hosted frontier models.
-
-More important than performance is control. My friend can train the model. He can tweak the weights and remove guardrails entirely. That allows him to get the behavior he desires from the model, not what the model provider believes he should have.
+At dinner last night a friend discussed his 4x Blackwell box. He can run models at effectively no marginal cost on it. For his purposes the performance is actually greater than the hosted frontier models.  More important than performance is control. My friend can train the model. He can tweak the weights and remove guardrails entirely. That allows him to get the behavior he desires from the model, not what the model provider believes he should have.
 
 We know there is censorship going on in models. Tasked with certain problems it will refuse. A trivial example is something that may infringe copyright — say a Mickey Mouse parody. One might argue it's not for the model provider to censor that way. After all, said Mickey Mouse parody might well fall under fair use. The model providers, understandably, don't want to risk this. So they refuse to open the door.
 
