@@ -1356,6 +1356,7 @@ function renderGallery(images, postTitle) {
 
 function renderLayout({
   title,
+  ogTitle = '',
   description,
   url,
   image,
@@ -1366,6 +1367,7 @@ function renderLayout({
   body,
 }) {
   const safeTitle = escapeHtml(title);
+  const safeOgTitle = escapeHtml(ogTitle || title);
   const safeDesc = escapeHtml(description);
   const safeUrl = escapeHtml(url);
   const safeImg = escapeHtml(image || `${SITE_URL}/og/home.jpg`);
@@ -1377,22 +1379,25 @@ function renderLayout({
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>${safeTitle}</title>
   <meta name="description" content="${safeDesc}" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
   <link rel="canonical" href="${safeUrl}" />
   <link rel="alternate" type="application/rss+xml" title="${escapeHtml(SITE_TITLE)} RSS" href="/rss.xml" />
   <meta property="og:type" content="${escapeHtml(ogType)}" />
   <meta property="og:site_name" content="${escapeHtml(SITE_TITLE)}" />
-  <meta property="og:title" content="${safeTitle}" />
+  <meta property="og:title" content="${safeOgTitle}" />
   <meta property="og:description" content="${safeDesc}" />
   <meta property="og:url" content="${safeUrl}" />
   <meta property="og:image" content="${safeImg}" />
   <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="${safeTitle}" />${
+  <meta property="og:image:alt" content="${safeOgTitle}" />${
     publishedTime ? `\n  <meta property="article:published_time" content="${escapeHtml(publishedTime)}" />` : ''
   }
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="${safeTitle}" />
+  <meta name="twitter:title" content="${safeOgTitle}" />
   <meta name="twitter:description" content="${safeDesc}" />
   <meta name="twitter:image" content="${safeImg}" />
   <link rel="stylesheet" href="/styles.css" />
@@ -1612,6 +1617,7 @@ function renderPostPage(post, newerPost, olderPost, identity) {
 
   return renderLayout({
     title: `${post.title} — ${SITE_TITLE}`,
+    ogTitle: post.title,
     description: post.excerpt || `${post.title} — ${SITE_TITLE}`,
     url: `${SITE_URL}${post.url}`,
     image: `${SITE_URL}/og/${post.slug}.jpg`,
@@ -1710,10 +1716,15 @@ async function main() {
   const identity = await loadIdentity();
   const posts = await loadPosts();
 
-  // Generate 1200x630 JPEG Open Graph social preview cards
+  // Generate circular headshot favicons & 1200x630 JPEG Open Graph social preview cards
   fs.mkdirSync(OG_DIR, { recursive: true });
   const avatarSrc = path.join(IDENTITY_DIR, 'benlackey.jpg');
   const avatarBuf = fs.existsSync(avatarSrc) ? await makeCircularAvatar(avatarSrc, 84) : null;
+  if (fs.existsSync(avatarSrc)) {
+    fs.writeFileSync(path.join(DIST_DIR, 'favicon-32.png'), await makeCircularAvatar(avatarSrc, 32));
+    fs.writeFileSync(path.join(DIST_DIR, 'favicon-192.png'), await makeCircularAvatar(avatarSrc, 192));
+    fs.writeFileSync(path.join(DIST_DIR, 'apple-touch-icon.png'), await makeCircularAvatar(avatarSrc, 180));
+  }
 
   await generateTextOgCard({
     outFile: path.join(OG_DIR, 'home.jpg'),
