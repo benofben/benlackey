@@ -19,6 +19,7 @@ const REPO_RAW_BASE = 'https://raw.githubusercontent.com/benofben/benlackey/mast
 const REPO_BRANCH = 'master';
 const POSTS_PER_PAGE = 30;
 const BESPOKE_OG_LIMIT = 80;
+const LOCAL_MEDIA_POST_LIMIT = 150;
 const DIRECT_COPY_MAX_BYTES = 450 * 1024;
 
 marked.setOptions({
@@ -314,19 +315,51 @@ async function loadPosts() {
       .filter((f) => /\.(png|jpe?g|webp|gif|avif)$/i.test(f))
       .sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
 
+    // Defer image copying until after posts are sorted newest-first so only recent posts
+    // are copied into dist/media/ and older archive posts stream from raw.githubusercontent.com
+    posts.push({
+      slug,
+      folderName,
+      postDir,
+      dirFiles,
+      imgFiles,
+      md,
+      title,
+      date: dateIso,
+      year: new Date(dateIso).getUTCFullYear() || 2026,
+      dateShort: formatDateShort(dateIso),
+      dateLong: formatDateLong(dateIso),
+      url: `/posts/${slug}/`,
+      githubUrl: `${REPO_URL}/tree/${REPO_BRANCH}/posts/${encodeGithubPath(folderName)}`,
+    });
+  }
+
+  posts.sort((a, b) => b.date.localeCompare(a.date));
+
+  for (let idx = 0; idx < posts.length; idx++) {
+    const post = posts[idx];
+    const { slug, folderName, postDir, dirFiles, imgFiles, title } = post;
+    let { md } = post;
+
+    const useLocalMedia = idx < LOCAL_MEDIA_POST_LIMIT;
     const outPostMediaDir = path.join(MEDIA_DIR, slug);
     const imageMap = new Map();
     const allImageUrls = [];
 
     for (const imgFile of imgFiles) {
-      const outName = await processImage(path.join(postDir, imgFile), outPostMediaDir, imgFile);
-      const webUrl = `/media/${slug}/${encodeURIComponent(outName)}`;
+      let webUrl;
+      if (useLocalMedia) {
+        const outName = await processImage(path.join(postDir, imgFile), outPostMediaDir, imgFile);
+        webUrl = `/media/${slug}/${encodeURIComponent(outName)}`;
+      } else {
+        webUrl = `${REPO_RAW_BASE}/posts/${encodeGithubPath(folderName)}/${encodeURIComponent(imgFile)}`;
+      }
       imageMap.set(imgFile, webUrl);
       imageMap.set(imgFile.toLowerCase(), webUrl);
       allImageUrls.push(webUrl);
     }
 
-    // Map local video files to raw.githubusercontent.com so dist/ stays under GitHub Pages' 1 GB limit
+    // Map local video files to raw.githubusercontent.com so dist/ stays lean
     const videoFiles = dirFiles.filter((f) => /\.(mp4|mov|m4v|webm)$/i.test(f));
     const videoMap = new Map();
     for (const vf of videoFiles) {
@@ -343,7 +376,6 @@ async function loadPosts() {
     const referencedUrls = new Set();
     const galleryImages = [];
 
-    // Collect trailing standalone image lines into a responsive gallery grid
     const rawLines = md.split(/\r?\n/);
     let endIdx = rawLines.length - 1;
     const trailingImgs = [];
@@ -385,7 +417,6 @@ async function loadPosts() {
       bodyMd = md;
     }
 
-    // Rewrite inline Markdown images
     bodyMd = bodyMd.replace(/!\[([^\]]*)\]\((?!https?:\/\/|\/|data:)([^)]+)\)/g, (m, alt, ref) => {
       const mapped = resolveLocalImg(ref);
       if (!mapped) return m;
@@ -393,7 +424,6 @@ async function loadPosts() {
       return `![${alt}](${mapped})`;
     });
 
-    // Rewrite inline HTML <img>
     bodyMd = bodyMd.replace(
       /<img\b([^>]*?)src=["'](?!https?:\/\/|\/|data:)([^"']+)["']([^>]*?)>/gi,
       (m, before, ref, after) => {
@@ -406,7 +436,6 @@ async function loadPosts() {
       }
     );
 
-    // Rewrite local <video src="..."> to raw.githubusercontent.com
     bodyMd = bodyMd.replace(
       /<video\b([^>]*?)src=["'](?!https?:\/\/|\/)([^"']+)["']([^>]*?)>/gi,
       (m, before, ref, after) => {
@@ -434,27 +463,13 @@ async function loadPosts() {
       190
     );
 
-    const year = new Date(dateIso).getUTCFullYear() || 2026;
-
-    posts.push({
-      slug,
-      folderName,
-      title,
-      date: dateIso,
-      year,
-      dateShort: formatDateShort(dateIso),
-      dateLong: formatDateLong(dateIso),
-      bodyHtml,
-      galleryImages,
-      firstImage: allImageUrls[0] || null,
-      firstImageSrcPath: imgFiles[0] ? path.join(postDir, imgFiles[0]) : null,
-      excerpt,
-      url: `/posts/${slug}/`,
-      githubUrl: `${REPO_URL}/tree/${REPO_BRANCH}/posts/${encodeGithubPath(folderName)}`,
-    });
+    post.bodyHtml = bodyHtml;
+    post.galleryImages = galleryImages;
+    post.firstImage = allImageUrls[0] || null;
+    post.firstImageSrcPath = imgFiles[0] ? path.join(postDir, imgFiles[0]) : null;
+    post.excerpt = excerpt;
   }
 
-  posts.sort((a, b) => b.date.localeCompare(a.date));
   return posts;
 }
 
@@ -2007,7 +2022,9 @@ async function main() {
       post.ogImageWidth = 1200;
       post.ogImageHeight = 630;
     } else if (post.firstImage && /\.jpe?g$/i.test(post.firstImage)) {
-      post.ogImageUrl = `${SITE_URL}${post.firstImage}`;
+      post.ogImageUrl = post.firstImage.startsWith('http')
+        ? post.firstImage
+        : `${SITE_URL}${post.firstImage}`;
       post.ogImageWidth = null;
       post.ogImageHeight = null;
     } else {
