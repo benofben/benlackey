@@ -3,7 +3,7 @@
 
 ![Evolution of software integration protocols: EDI, CORBA, SOAP, REST, MCP, and The UI](timeline.jpg)
 
-About a year ago I tried to write a new social network. The idea was write once, post anywhere. I ran into issues where Facebook intentionally cripples their API.
+About a year ago I tried to write a [new social network](https://wideopenweb.com/). The idea was write once, post anywhere. I ran into issues where Facebook intentionally cripples their API.
 
 Fast forward to today and MCP is the current darling of the API world. This too will pass. EDI, CORBA, SOAP, and REST have all come and gone. MCP is in many ways a poorly designed REST. It doesn't matter. It has mindshare today.
 
