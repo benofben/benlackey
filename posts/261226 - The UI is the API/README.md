@@ -1,7 +1,7 @@
 <!-- date: 2026-12-26T09:56:00-08:00 -->
 # The UI is the API
 
-> "It is difficult to make predictions, especially about the future." — Danish proverb (often attributed to Niels Bohr)
+> "It is difficult to make predictions, especially about the future." — Niels Bohr
 
 ![Evolution of software integration protocols: EDI, CORBA, SOAP, REST, MCP, and The UI](timeline.jpg)
 
