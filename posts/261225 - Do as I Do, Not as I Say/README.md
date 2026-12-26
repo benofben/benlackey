@@ -1,6 +1,8 @@
 <!-- date: 2026-12-25T15:48:00-08:00 -->
 # Do as I Do, Not as I Say
 
+![](cover.jpg)
+
 I've been surprised at the backlash against AI. For some reason the anti-AI crowd has rallied around a water usage myth. In a recent [interview on Tetragrammaton](https://www.tetragrammaton.com/podcast/brian-chau), Brian Chau reviewed the origins of that and debunked it.
 
 The underlying reasons are, I think, more societal momentum. There are two examples I quite like.
