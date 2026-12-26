@@ -1,0 +1,15 @@
+<!-- date: 2025-08-31T14:43:06-08:00 -->
+
+# Kopachuck post remodel is cool
+
+Kopachuck post remodel is cool.  The baby walked nearly the whole way back up from the water too.
+
+![](01.jpg)
+![](02.jpg)
+![](03.jpg)
+![](04.jpg)
+![](05.jpg)
+![](06.jpg)
+![](07.jpg)
+![](08.jpg)
+![](09.jpg)

@@ -1,0 +1,9 @@
+<!-- date: 2018-10-06T14:56:42-08:00 -->
+
+# Oh the ridiculous Siamese tongue sticking out thing
+
+Oh the ridiculous Siamese tongue sticking out thing...
+
+![](01.jpg)
+![](02.jpg)
+![](03.jpg)

@@ -1,0 +1,22 @@
+<!-- date: 2026-08-16T12:24:22-08:00 -->
+
+# The gulch trail is doing its pretty well
+
+The gulch trail is doing its pretty well.  It’s getting overgrown in a couple places.  
+
+Someone has been down chainsawing logs to line the trail.  Good for them!
+
+We saw a trail runner out too.
+
+![](01.jpg)
+![](02.jpg)
+![](03.jpg)
+![](04.jpg)
+![](05.jpg)
+![](06.jpg)
+![](07.jpg)
+![](08.jpg)
+![](09.jpg)
+![](10.jpg)
+![](11.jpg)
+![](12.jpg)

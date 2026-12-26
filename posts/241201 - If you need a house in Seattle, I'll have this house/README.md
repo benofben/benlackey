@@ -1,0 +1,7 @@
+<!-- date: 2024-12-01T15:52:48-08:00 -->
+
+# If you need a house in Seattle, I'll have this house
+
+If you need a house in Seattle, I'll have this house going up soon.  Available Jan 1, $3600.   https://github.com/benofben/properties/blob/master/1122%2024th/README.md
+
+![](01.jpg)

@@ -1,0 +1,7 @@
+<!-- date: 2025-08-02T09:49:03-08:00 -->
+
+# This story is pretty good
+
+This story is pretty good.  I think it’s applicable to the Bayside Trails. The argument is that in LA the Zoo is failing because citizens don’t hold public employees accountable.  I think we lost the Bayside Trails for the same reason. 
+
+https://www.thefp.com/p/why-blue-states-cant-have-nice-things

@@ -1,0 +1,10 @@
+<!-- date: 2026-02-08T16:37:21-08:00 -->
+
+# Today's project, using the Swedish Stripper to get the
+
+Today's project, using the Swedish Stripper to get the fireplace cleanout working again.  We're back in business!
+
+![](01.jpg)
+![](02.jpg)
+![](03.jpg)
+![](04.jpg)

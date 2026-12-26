@@ -15,7 +15,11 @@ const SITE_URL = 'https://benlackey.com';
 const SITE_TITLE = 'Ben Lackey';
 const SITE_DESCRIPTION = 'The Wide Open Web (WOW) feed for Ben Lackey.';
 const REPO_URL = 'https://github.com/benofben/benlackey';
+const REPO_RAW_BASE = 'https://raw.githubusercontent.com/benofben/benlackey/master';
 const REPO_BRANCH = 'master';
+const POSTS_PER_PAGE = 30;
+const BESPOKE_OG_LIMIT = 80;
+const DIRECT_COPY_MAX_BYTES = 450 * 1024;
 
 marked.setOptions({
   gfm: true,
@@ -80,7 +84,8 @@ async function generateTextOgCard({ outFile, avatarBuf, title, subtitle, excerpt
   const titleLines = wrapText(title, 28, 3);
   const excerptLines = excerpt ? wrapText(excerpt, 64, 3) : [];
 
-  const FONT = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif";
+  const FONT =
+    "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif";
   const titleStartY = 235;
   const titleLineHeight = 68;
   const titleSvg = titleLines
@@ -115,10 +120,7 @@ async function generateTextOgCard({ outFile, avatarBuf, title, subtitle, excerpt
   </svg>`);
 
   const composites = avatarBuf ? [{ input: avatarBuf, left: 80, top: 82 }] : [];
-  await sharp(svg)
-    .composite(composites)
-    .jpeg({ quality: 88, mozjpeg: true })
-    .toFile(outFile);
+  await sharp(svg).composite(composites).jpeg({ quality: 88, mozjpeg: true }).toFile(outFile);
 }
 
 async function generateImageOgCard(srcImgPath, outFile) {
@@ -185,11 +187,15 @@ function slugify(str) {
 async function processImage(srcPath, outDir, filename) {
   fs.mkdirSync(outDir, { recursive: true });
   const ext = path.extname(filename).toLowerCase();
-  if (ext === '.gif') {
+  const stat = fs.statSync(srcPath);
+
+  // Fast path: keep animated GIFs and already-compact JPEGs/WebPs without re-encoding
+  if (ext === '.gif' || (/\.(jpe?g|webp)$/i.test(ext) && stat.size <= DIRECT_COPY_MAX_BYTES)) {
     const dest = path.join(outDir, filename);
     fs.copyFileSync(srcPath, dest);
     return filename;
   }
+
   const outName = `${path.parse(filename).name}.webp`;
   const dest = path.join(outDir, outName);
   try {
@@ -215,11 +221,15 @@ async function loadIdentity() {
   if (fs.existsSync(avatarSrc)) {
     fs.mkdirSync(path.join(DIST_DIR, 'identity'), { recursive: true });
     fs.copyFileSync(avatarSrc, path.join(DIST_DIR, 'identity', 'benlackey.jpg'));
-    const webpName = await processImage(avatarSrc, MEDIA_DIR, 'avatar.jpg');
-    avatarWebUrl = `/media/${encodeURIComponent(webpName)}`;
+    const outName = 'avatar.webp';
+    await sharp(avatarSrc)
+      .rotate()
+      .resize({ width: 256, height: 256, fit: 'cover' })
+      .webp({ quality: 84 })
+      .toFile(path.join(MEDIA_DIR, outName));
+    avatarWebUrl = `/media/${outName}`;
   }
 
-  // Extract bio paragraphs and social links from identity/README.md
   const lines = raw.split(/\r?\n/);
   const bioLines = [];
   const links = [];
@@ -243,7 +253,7 @@ async function loadIdentity() {
 
   return {
     avatarUrl: avatarWebUrl,
-    ogImageUrl: `${SITE_URL}/identity/benlackey.jpg`,
+    ogImageUrl: `${SITE_URL}/og/home.jpg`,
     bioHtml: bioLines.map((p) => `<p>${marked.parseInline(p)}</p>`).join('\n'),
     links,
   };
@@ -283,7 +293,6 @@ async function loadPosts() {
 
     let md = rawMd.replace(/<!--\s*date:[\s\S]*?-->\s*/i, '').trim();
 
-    // Extract title from leading H1 or folder name, stripping leading "YYMMDD - "
     let title = folderName.replace(/^\d{6}\s*-\s*/, '').trim();
     const h1Match = md.match(/^#\s+(.+?)\s*(?:\r?\n|$)/);
     if (h1Match) {
@@ -292,7 +301,6 @@ async function loadPosts() {
       md = md.slice(h1Match[0].length).trim();
     }
 
-    // Build URL-safe unique slug
     let baseSlug = slugify(folderName) || 'post';
     let slug = baseSlug;
     let n = 2;
@@ -301,7 +309,7 @@ async function loadPosts() {
     }
     usedSlugs.add(slug);
 
-    // Optimize local images in post directory
+    // Process local images
     const imgFiles = dirFiles
       .filter((f) => /\.(png|jpe?g|webp|gif)$/i.test(f))
       .sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
@@ -318,17 +326,24 @@ async function loadPosts() {
       allImageUrls.push(webUrl);
     }
 
+    // Map local video files to raw.githubusercontent.com so dist/ stays under GitHub Pages' 1 GB limit
+    const videoFiles = dirFiles.filter((f) => /\.(mp4|mov|m4v|webm)$/i.test(f));
+    const videoMap = new Map();
+    for (const vf of videoFiles) {
+      const rawUrl = `${REPO_RAW_BASE}/posts/${encodeGithubPath(folderName)}/${encodeURIComponent(vf)}`;
+      videoMap.set(vf, rawUrl);
+      videoMap.set(vf.toLowerCase(), rawUrl);
+    }
+
     const resolveLocalImg = (ref) => {
       const clean = decodeURIComponent(ref.trim()).replace(/^\.\//, '');
       return imageMap.get(clean) || imageMap.get(clean.toLowerCase()) || null;
     };
 
-    // Detect standalone HTML <p><img ...></p> or standalone Markdown ![](...) blocks at the end
-    // vs inline images interleaved with text.
     const referencedUrls = new Set();
     const galleryImages = [];
 
-    // First pass: collect trailing standalone image lines into a clean gallery grid
+    // Collect trailing standalone image lines into a responsive gallery grid
     const rawLines = md.split(/\r?\n/);
     let endIdx = rawLines.length - 1;
     const trailingImgs = [];
@@ -361,8 +376,6 @@ async function loadPosts() {
       break;
     }
 
-    // Only move trailing images to the gallery grid when there are 2+ images in a row
-    // (or 1 trailing image at the end of a short post)
     let bodyMd;
     if (trailingImgs.length >= 2) {
       galleryImages.push(...trailingImgs);
@@ -372,7 +385,7 @@ async function loadPosts() {
       bodyMd = md;
     }
 
-    // Rewrite remaining inline Markdown and HTML image references to optimized /media/<slug>/...
+    // Rewrite inline Markdown images
     bodyMd = bodyMd.replace(/!\[([^\]]*)\]\((?!https?:\/\/|\/|data:)([^)]+)\)/g, (m, alt, ref) => {
       const mapped = resolveLocalImg(ref);
       if (!mapped) return m;
@@ -380,20 +393,29 @@ async function loadPosts() {
       return `![${alt}](${mapped})`;
     });
 
+    // Rewrite inline HTML <img>
     bodyMd = bodyMd.replace(
       /<img\b([^>]*?)src=["'](?!https?:\/\/|\/|data:)([^"']+)["']([^>]*?)>/gi,
       (m, before, ref, after) => {
         const mapped = resolveLocalImg(ref);
         if (!mapped) return m;
         referencedUrls.add(mapped);
-        // Strip fixed width/height attributes so CSS handles responsive sizing cleanly
         const cleanBefore = before.replace(/\s*(width|height)=["'][^"']*["']/gi, '');
         const cleanAfter = after.replace(/\s*(width|height)=["'][^"']*["']/gi, '');
         return `<img${cleanBefore}src="${mapped}"${cleanAfter} loading="lazy">`;
       }
     );
 
-    // Any image files in the folder that were never referenced in README.md go into the gallery
+    // Rewrite local <video src="..."> to raw.githubusercontent.com
+    bodyMd = bodyMd.replace(
+      /<video\b([^>]*?)src=["'](?!https?:\/\/|\/)([^"']+)["']([^>]*?)>/gi,
+      (m, before, ref, after) => {
+        const clean = decodeURIComponent(ref.trim()).replace(/^\.\//, '');
+        const mapped = videoMap.get(clean) || videoMap.get(clean.toLowerCase());
+        return mapped ? `<video${before}src="${mapped}"${after}>` : m;
+      }
+    );
+
     for (const url of allImageUrls) {
       if (!referencedUrls.has(url)) {
         galleryImages.push({ src: url, alt: title });
@@ -401,7 +423,6 @@ async function loadPosts() {
     }
 
     let bodyHtml = bodyMd ? marked.parse(bodyMd) : '';
-    // Add loading="lazy" and lightbox trigger class to inline rendered images
     bodyHtml = bodyHtml.replace(/<img\b(?![^>]*loading=)/gi, '<img loading="lazy" ');
 
     const excerpt = cleanExcerpt(
@@ -413,11 +434,14 @@ async function loadPosts() {
       190
     );
 
+    const year = new Date(dateIso).getUTCFullYear() || 2026;
+
     posts.push({
       slug,
       folderName,
       title,
       date: dateIso,
+      year,
       dateShort: formatDateShort(dateIso),
       dateLong: formatDateLong(dateIso),
       bodyHtml,
@@ -743,10 +767,58 @@ a:hover {
   display: inline-flex;
 }
 
+.search-results {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.search-results[hidden] {
+  display: none;
+}
+
+.search-result-item {
+  display: block;
+  padding: 14px 18px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  color: var(--text-primary);
+  transition: border-color 0.15s ease;
+}
+
+.search-result-item:hover {
+  border-color: var(--accent);
+  text-decoration: none;
+}
+
+.search-result-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: baseline;
+  margin-bottom: 4px;
+}
+
+.search-result-title {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.search-result-excerpt {
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+}
+
 .feed-list {
   display: flex;
   flex-direction: column;
   gap: 20px;
+}
+
+.feed-list[hidden] {
+  display: none;
 }
 
 .feed-card {
@@ -888,6 +960,13 @@ a:hover {
 .prose iframe, .prose video, .prose embed, .prose object {
   display: block;
   max-width: 100%;
+  border-radius: var(--radius-sm);
+}
+
+.prose video {
+  max-height: 540px;
+  background: #000;
+  margin: 14px 0;
 }
 
 .prose table {
@@ -954,6 +1033,52 @@ a:hover {
   object-fit: cover;
 }
 
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.pagination[hidden] {
+  display: none;
+}
+
+.pagination-info {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.year-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 20px;
+}
+
+.year-pill {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.year-pill:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.archive-year-heading {
+  margin: 24px 0 10px;
+  font-size: 1.05rem;
+  color: var(--accent);
+  letter-spacing: 0.02em;
+}
+
 .archive-list {
   list-style: none;
   margin: 0;
@@ -968,7 +1093,7 @@ a:hover {
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  padding: 12px 16px;
+  padding: 10px 14px;
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-sm);
@@ -1192,7 +1317,7 @@ a:hover {
 `;
 
 const CLIENT_JS = `(() => {
-  // Lightbox for gallery thumbs and inline prose images with keyboard & button navigation
+  // Lightbox with keyboard arrow, button, and mobile swipe navigation
   const lightbox = document.getElementById('lightbox');
   const lightboxImg = document.getElementById('lightboxImg');
   const lightboxClose = document.getElementById('lightboxClose');
@@ -1291,37 +1416,103 @@ const CLIENT_JS = `(() => {
     }
   });
 
-  // Live filter on feed and archive pages
+  // Global search across all posts via /search-index.json
   const input = document.getElementById('feedSearch');
   const clearBtn = document.getElementById('feedSearchClear');
-  const emptyEl = document.getElementById('feedEmpty');
-  const emptyQueryEl = document.getElementById('feedEmptyQuery');
+  const resultsEl = document.getElementById('searchResults');
+  const feedListEl = document.getElementById('feedList');
+  const paginationEl = document.getElementById('feedPagination');
+  const archiveWrapEl = document.getElementById('archiveWrap');
 
-  if (input) {
-    const items = Array.from(document.querySelectorAll('[data-filterable]')).map((el) => ({
-      el,
-      haystack: (el.textContent || '').toLowerCase(),
-    }));
-
-    function applyFilter() {
-      const raw = input.value;
-      const q = raw.trim().toLowerCase();
-      let shown = 0;
-      for (const item of items) {
-        const match = !q || item.haystack.includes(q);
-        item.el.hidden = !match;
-        if (match) shown++;
+  if (input && resultsEl) {
+    let indexPromise = null;
+    function loadIndex() {
+      if (!indexPromise) {
+        indexPromise = fetch('/search-index.json')
+          .then((r) => r.json())
+          .then((arr) =>
+            arr.map((p) => ({
+              ...p,
+              haystack: (p.t + ' ' + p.d + ' ' + (p.s || '')).toLowerCase(),
+            }))
+          )
+          .catch(() => []);
       }
-      if (clearBtn) clearBtn.classList.toggle('visible', raw.length > 0);
-      if (emptyEl) emptyEl.hidden = shown > 0;
-      if (emptyQueryEl) emptyQueryEl.textContent = raw;
+      return indexPromise;
     }
 
-    input.addEventListener('input', applyFilter);
+    function esc(s) {
+      return String(s || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;');
+    }
+
+    let timer = null;
+    async function runSearch() {
+      const raw = input.value;
+      const q = raw.trim().toLowerCase();
+      if (clearBtn) clearBtn.classList.toggle('visible', raw.length > 0);
+
+      if (!q) {
+        resultsEl.hidden = true;
+        resultsEl.innerHTML = '';
+        if (feedListEl) feedListEl.hidden = false;
+        if (paginationEl) paginationEl.hidden = false;
+        if (archiveWrapEl) archiveWrapEl.hidden = false;
+        return;
+      }
+
+      const idx = await loadIndex();
+      const terms = q.split(/\\s+/).filter(Boolean);
+      const matches = [];
+      for (const item of idx) {
+        let ok = true;
+        for (const term of terms) {
+          if (!item.haystack.includes(term)) {
+            ok = false;
+            break;
+          }
+        }
+        if (ok) {
+          matches.push(item);
+          if (matches.length >= 100) break;
+        }
+      }
+
+      if (feedListEl) feedListEl.hidden = true;
+      if (paginationEl) paginationEl.hidden = true;
+      if (archiveWrapEl) archiveWrapEl.hidden = true;
+      resultsEl.hidden = false;
+
+      if (matches.length === 0) {
+        resultsEl.innerHTML = '<div class="feed-card empty-state">No posts match "' + esc(raw) + '".</div>';
+      } else {
+        resultsEl.innerHTML = matches
+          .map(
+            (m) =>
+              '<a class="search-result-item" href="' +
+              esc(m.u) +
+              '"><div class="search-result-top"><span class="search-result-title">' +
+              esc(m.t) +
+              '</span><span class="archive-date">' +
+              esc(m.d) +
+              '</span></div>' +
+              (m.s ? '<div class="search-result-excerpt">' + esc(m.s) + '</div>' : '') +
+              '</a>'
+          )
+          .join('');
+      }
+    }
+
+    input.addEventListener('input', () => {
+      clearTimeout(timer);
+      timer = setTimeout(runSearch, 120);
+    });
     if (clearBtn) {
       clearBtn.addEventListener('click', () => {
         input.value = '';
-        applyFilter();
+        runSearch();
         input.focus();
       });
     }
@@ -1360,6 +1551,8 @@ function renderLayout({
   description,
   url,
   image,
+  imageWidth = 1200,
+  imageHeight = 630,
   ogType = 'website',
   publishedTime = '',
   activeNav,
@@ -1371,6 +1564,10 @@ function renderLayout({
   const safeDesc = escapeHtml(description);
   const safeUrl = escapeHtml(url);
   const safeImg = escapeHtml(image || `${SITE_URL}/og/home.jpg`);
+  const imgDims =
+    imageWidth && imageHeight
+      ? `\n  <meta property="og:image:width" content="${imageWidth}" />\n  <meta property="og:image:height" content="${imageHeight}" />`
+      : '';
 
   return `<!doctype html>
 <html lang="en">
@@ -1390,9 +1587,8 @@ function renderLayout({
   <meta property="og:description" content="${safeDesc}" />
   <meta property="og:url" content="${safeUrl}" />
   <meta property="og:image" content="${safeImg}" />
-  <meta property="og:image:type" content="image/jpeg" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
+  <meta property="og:image:secure_url" content="${safeImg}" />
+  <meta property="og:image:type" content="image/jpeg" />${imgDims}
   <meta property="og:image:alt" content="${safeOgTitle}" />${
     publishedTime ? `\n  <meta property="article:published_time" content="${escapeHtml(publishedTime)}" />` : ''
   }
@@ -1442,7 +1638,7 @@ function renderLayout({
 `;
 }
 
-function renderFeedPage(posts, identity) {
+function renderFeedPage(pagePosts, totalPosts, pageNum, totalPages, identity) {
   const socialPills = identity.links
     .map(
       (l) =>
@@ -1450,10 +1646,10 @@ function renderFeedPage(posts, identity) {
     )
     .join('\n');
 
-  const cards = posts
+  const cards = pagePosts
     .map(
       (post) => `
-    <article class="feed-card" data-filterable>
+    <article class="feed-card">
       <header class="feed-card-header">
         <div class="feed-card-meta">
           ${CALENDAR_SVG}
@@ -1470,42 +1666,74 @@ function renderFeedPage(posts, identity) {
     )
     .join('\n');
 
-  const body = `
-  <section class="banner">
+  const prevUrl = pageNum > 1 ? (pageNum === 2 ? '/' : `/page/${pageNum - 1}/`) : null;
+  const nextUrl = pageNum < totalPages ? `/page/${pageNum + 1}/` : null;
+
+  const pagination =
+    totalPages > 1
+      ? `<nav id="feedPagination" class="pagination" aria-label="Feed pages">
+      ${prevUrl ? `<a href="${prevUrl}" class="btn">&larr; Newer</a>` : '<div></div>'}
+      <span class="pagination-info">Page ${pageNum} of ${totalPages}</span>
+      ${nextUrl ? `<a href="${nextUrl}" class="btn">Older &rarr;</a>` : '<div></div>'}
+    </nav>`
+      : '';
+
+  const banner =
+    pageNum === 1
+      ? `<section class="banner">
     <div class="banner-inner">
       <div class="identity-row">
         <img src="${escapeHtml(identity.avatarUrl)}" alt="Ben Lackey" class="identity-avatar" />
         <div>
           <h1 class="identity-title">Ben Lackey</h1>
-          <p class="identity-meta">${posts.length} posts · Open GitHub feed in <a href="https://wideopenweb.com/" target="_blank" rel="noreferrer">Wide Open Web</a> format</p>
+          <p class="identity-meta">${totalPosts.toLocaleString()} posts · Open GitHub feed in <a href="https://wideopenweb.com/" target="_blank" rel="noreferrer">Wide Open Web</a> format</p>
           <div class="identity-bio">${identity.bioHtml}</div>
           <div class="social-pills">${socialPills}</div>
         </div>
       </div>
     </div>
-  </section>
+  </section>`
+      : `<section class="banner">
+    <div class="banner-inner">
+      <div class="post-banner-inner">
+        <div>
+          <div class="post-badge">FEED · PAGE ${pageNum} OF ${totalPages}</div>
+          <h1 class="post-banner-title">Ben Lackey</h1>
+        </div>
+        <div class="post-banner-actions">
+          <a href="/" class="btn">&larr; Latest Posts</a>
+          <a href="/posts/" class="btn">Archive</a>
+        </div>
+      </div>
+    </div>
+  </section>`;
+
+  const body = `
+  ${banner}
 
   <div class="container">
     <div class="feed-toolbar">
       <div class="feed-search-wrap">
         ${SEARCH_SVG}
-        <input id="feedSearch" type="text" class="feed-search-input" placeholder="Filter posts…" aria-label="Filter posts" />
+        <input id="feedSearch" type="text" class="feed-search-input" placeholder="Search all ${totalPosts.toLocaleString()} posts…" aria-label="Search posts" />
         <button id="feedSearchClear" type="button" class="feed-search-clear" aria-label="Clear filter">&times;</button>
       </div>
     </div>
 
-    <div class="feed-list">
+    <div id="searchResults" class="search-results" hidden></div>
+
+    <div id="feedList" class="feed-list">
       ${cards}
-      <div id="feedEmpty" class="feed-card empty-state" hidden>
-        No posts match "<span id="feedEmptyQuery"></span>".
-      </div>
     </div>
+
+    ${pagination}
   </div>`;
 
+  const pageUrl = pageNum === 1 ? `${SITE_URL}/` : `${SITE_URL}/page/${pageNum}/`;
   return renderLayout({
-    title: SITE_TITLE,
+    title: pageNum === 1 ? SITE_TITLE : `Page ${pageNum} — ${SITE_TITLE}`,
     description: SITE_DESCRIPTION,
-    url: `${SITE_URL}/`,
+    url: pageUrl,
     image: `${SITE_URL}/og/home.jpg`,
     activeNav: 'feed',
     identity,
@@ -1514,14 +1742,30 @@ function renderFeedPage(posts, identity) {
 }
 
 function renderArchivePage(posts, identity) {
-  const items = posts
-    .map(
-      (post) => `
-    <li class="archive-item" data-filterable>
-      <a href="${escapeHtml(post.url)}" class="archive-title">${escapeHtml(post.title)}</a>
-      <time class="archive-date" datetime="${escapeHtml(post.date)}">${escapeHtml(post.dateShort)}</time>
-    </li>`
-    )
+  const byYear = new Map();
+  for (const post of posts) {
+    if (!byYear.has(post.year)) byYear.set(post.year, []);
+    byYear.get(post.year).push(post);
+  }
+  const years = Array.from(byYear.keys()).sort((a, b) => b - a);
+  const yearNav = years
+    .map((y) => `<a href="#y-${y}" class="year-pill">${y} (${byYear.get(y).length})</a>`)
+    .join('\n');
+
+  const sections = years
+    .map((y) => {
+      const items = byYear
+        .get(y)
+        .map(
+          (post) => `
+      <li class="archive-item">
+        <a href="${escapeHtml(post.url)}" class="archive-title">${escapeHtml(post.title)}</a>
+        <time class="archive-date" datetime="${escapeHtml(post.date)}">${escapeHtml(post.dateShort)}</time>
+      </li>`
+        )
+        .join('\n');
+      return `<h2 id="y-${y}" class="archive-year-heading">${y}</h2>\n<ul class="archive-list">${items}</ul>`;
+    })
     .join('\n');
 
   const body = `
@@ -1531,7 +1775,7 @@ function renderArchivePage(posts, identity) {
         <div>
           <div class="post-badge">ARCHIVE</div>
           <h1 class="post-banner-title">All Posts</h1>
-          <p class="identity-meta" style="margin:0">${posts.length} posts ordered newest first</p>
+          <p class="identity-meta" style="margin:0">${posts.length.toLocaleString()} posts ordered newest first</p>
         </div>
         <div class="post-banner-actions">
           <a href="/" class="btn">&larr; Back to Feed</a>
@@ -1544,22 +1788,22 @@ function renderArchivePage(posts, identity) {
     <div class="feed-toolbar">
       <div class="feed-search-wrap">
         ${SEARCH_SVG}
-        <input id="feedSearch" type="text" class="feed-search-input" placeholder="Filter titles…" aria-label="Filter post titles" />
+        <input id="feedSearch" type="text" class="feed-search-input" placeholder="Search all ${posts.length.toLocaleString()} posts…" aria-label="Search posts" />
         <button id="feedSearchClear" type="button" class="feed-search-clear" aria-label="Clear filter">&times;</button>
       </div>
     </div>
 
-    <ul class="archive-list">
-      ${items}
-    </ul>
-    <div id="feedEmpty" class="feed-card empty-state" style="margin-top:16px" hidden>
-      No posts match "<span id="feedEmptyQuery"></span>".
+    <div id="searchResults" class="search-results" hidden></div>
+
+    <div id="archiveWrap">
+      <div class="year-nav">${yearNav}</div>
+      ${sections}
     </div>
   </div>`;
 
   return renderLayout({
     title: `Archive — ${SITE_TITLE}`,
-    description: `All ${posts.length} posts on benlackey.com.`,
+    description: `All ${posts.length.toLocaleString()} posts on benlackey.com.`,
     url: `${SITE_URL}/posts/`,
     image: `${SITE_URL}/og/home.jpg`,
     activeNav: 'archive',
@@ -1620,7 +1864,9 @@ function renderPostPage(post, newerPost, olderPost, identity) {
     ogTitle: post.title,
     description: post.excerpt || `${post.title} — ${SITE_TITLE}`,
     url: `${SITE_URL}${post.url}`,
-    image: `${SITE_URL}/og/${post.slug}.jpg`,
+    image: post.ogImageUrl,
+    imageWidth: post.ogImageWidth,
+    imageHeight: post.ogImageHeight,
     ogType: 'article',
     publishedTime: post.date,
     activeNav: '',
@@ -1630,9 +1876,8 @@ function renderPostPage(post, newerPost, olderPost, identity) {
 }
 
 function render404Page(posts, identity) {
-  // Map legacy /<folderName>, /<title-slug>, and /posts/<title-slug> URLs to current /posts/<slug>/ URLs
   const legacyMap = {};
-  for (const post of posts) {
+  for (const post of posts.slice(0, 120)) {
     legacyMap[post.folderName.toLowerCase()] = post.url;
     legacyMap[post.slug.toLowerCase()] = post.url;
     const strippedFolder = post.folderName.replace(/^\d{6}\s*-\s*/, '').trim();
@@ -1666,7 +1911,7 @@ function render404Page(posts, identity) {
     title: `Not Found — ${SITE_TITLE}`,
     description: SITE_DESCRIPTION,
     url: `${SITE_URL}/`,
-    image: identity.ogImageUrl,
+    image: `${SITE_URL}/og/home.jpg`,
     activeNav: '',
     identity,
     body,
@@ -1704,10 +1949,12 @@ ${items}
 }
 
 async function main() {
+  const t0 = Date.now();
   fs.rmSync(DIST_DIR, { recursive: true, force: true });
   fs.mkdirSync(DIST_DIR, { recursive: true });
+  fs.mkdirSync(MEDIA_DIR, { recursive: true });
+  fs.mkdirSync(OG_DIR, { recursive: true });
 
-  // Copy CNAME for GitHub Pages custom domain
   const cnamePath = path.join(ROOT, 'CNAME');
   if (fs.existsSync(cnamePath)) {
     fs.copyFileSync(cnamePath, path.join(DIST_DIR, 'CNAME'));
@@ -1716,8 +1963,7 @@ async function main() {
   const identity = await loadIdentity();
   const posts = await loadPosts();
 
-  // Generate circular headshot favicons & 1200x630 JPEG Open Graph social preview cards
-  fs.mkdirSync(OG_DIR, { recursive: true });
+  // Generate circular headshot favicons & home OG card
   const avatarSrc = path.join(IDENTITY_DIR, 'benlackey.jpg');
   const avatarBuf = fs.existsSync(avatarSrc) ? await makeCircularAvatar(avatarSrc, 84) : null;
   if (fs.existsSync(avatarSrc)) {
@@ -1730,35 +1976,72 @@ async function main() {
     outFile: path.join(OG_DIR, 'home.jpg'),
     avatarBuf,
     title: 'benlackey.com',
-    subtitle: `${posts.length} posts · Wide Open Web feed`,
+    subtitle: `${posts.length.toLocaleString()} posts · Wide Open Web feed`,
     excerpt: SITE_DESCRIPTION,
   });
 
-  for (const post of posts) {
-    const ogOut = path.join(OG_DIR, `${post.slug}.jpg`);
-    if (post.firstImageSrcPath && fs.existsSync(post.firstImageSrcPath)) {
-      try {
-        await generateImageOgCard(post.firstImageSrcPath, ogOut);
-        continue;
-      } catch {
-        // fall back to text card if image conversion fails
+  // Assign OG images: bespoke 1200x630 cards for latest posts; direct lead JPEG or home.jpg for older archive
+  for (let i = 0; i < posts.length; i++) {
+    const post = posts[i];
+    if (i < BESPOKE_OG_LIMIT) {
+      const ogOut = path.join(OG_DIR, `${post.slug}.jpg`);
+      let generated = false;
+      if (post.firstImageSrcPath && fs.existsSync(post.firstImageSrcPath)) {
+        try {
+          await generateImageOgCard(post.firstImageSrcPath, ogOut);
+          generated = true;
+        } catch {
+          // fall back to text card
+        }
       }
+      if (!generated) {
+        await generateTextOgCard({
+          outFile: ogOut,
+          avatarBuf,
+          title: post.title,
+          subtitle: `benlackey.com · ${post.dateShort}`,
+          excerpt: post.excerpt,
+        });
+      }
+      post.ogImageUrl = `${SITE_URL}/og/${post.slug}.jpg`;
+      post.ogImageWidth = 1200;
+      post.ogImageHeight = 630;
+    } else if (post.firstImage && /\.jpe?g$/i.test(post.firstImage)) {
+      post.ogImageUrl = `${SITE_URL}${post.firstImage}`;
+      post.ogImageWidth = null;
+      post.ogImageHeight = null;
+    } else {
+      post.ogImageUrl = `${SITE_URL}/og/home.jpg`;
+      post.ogImageWidth = 1200;
+      post.ogImageHeight = 630;
     }
-    await generateTextOgCard({
-      outFile: ogOut,
-      avatarBuf,
-      title: post.title,
-      subtitle: `benlackey.com · ${post.dateShort}`,
-      excerpt: post.excerpt,
-    });
   }
 
-  // Write static assets
+  // Write static assets & search index
   fs.writeFileSync(path.join(DIST_DIR, 'styles.css'), CSS);
   fs.writeFileSync(path.join(DIST_DIR, 'app.js'), CLIENT_JS);
 
-  // Write main feed page
-  fs.writeFileSync(path.join(DIST_DIR, 'index.html'), renderFeedPage(posts, identity));
+  const searchIndex = posts.map((p) => ({
+    t: p.title,
+    d: p.dateShort,
+    u: p.url,
+    s: p.excerpt,
+  }));
+  fs.writeFileSync(path.join(DIST_DIR, 'search-index.json'), JSON.stringify(searchIndex));
+
+  // Write paginated feed pages (/, /page/2/, ...)
+  const totalPages = Math.max(1, Math.ceil(posts.length / POSTS_PER_PAGE));
+  for (let page = 1; page <= totalPages; page++) {
+    const slice = posts.slice((page - 1) * POSTS_PER_PAGE, page * POSTS_PER_PAGE);
+    const html = renderFeedPage(slice, posts.length, page, totalPages, identity);
+    if (page === 1) {
+      fs.writeFileSync(path.join(DIST_DIR, 'index.html'), html);
+    } else {
+      const pageDir = path.join(DIST_DIR, 'page', String(page));
+      fs.mkdirSync(pageDir, { recursive: true });
+      fs.writeFileSync(path.join(pageDir, 'index.html'), html);
+    }
+  }
 
   // Write archive page (/posts/index.html)
   const postsDistDir = path.join(DIST_DIR, 'posts');
@@ -1778,11 +2061,11 @@ async function main() {
     );
   }
 
-  // Write 404.html (with legacy /<folderName> redirects) and RSS feed
   fs.writeFileSync(path.join(DIST_DIR, '404.html'), render404Page(posts, identity));
   fs.writeFileSync(path.join(DIST_DIR, 'rss.xml'), renderRss(posts));
 
-  console.log(`Built benlackey.com static site: ${posts.length} posts rendered into dist/`);
+  const elapsed = ((Date.now() - t0) / 1000).toFixed(1);
+  console.log(`Built benlackey.com static site: ${posts.length} posts (${totalPages} pages) rendered into dist/ in ${elapsed}s`);
 }
 
 main().catch((err) => {

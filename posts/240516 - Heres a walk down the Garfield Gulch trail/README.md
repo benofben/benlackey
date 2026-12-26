@@ -1,0 +1,7 @@
+<!-- date: 2024-05-16T12:32:29-08:00 -->
+
+# Heres a walk down the Garfield Gulch trail
+
+Heres a walk down the Garfield Gulch trail. Today we’re going on the lower trail. Its a little muddy this time of year but quite passable. The grade is reasonable too. I walked down to Curran Coffee in Old Town Tacoma this way.
+
+https://www.tiktok.com/@benlackey/video/7369679790560808234
