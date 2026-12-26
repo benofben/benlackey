@@ -1,0 +1,7 @@
+<!-- date: 2015-05-09T23:34:51-08:00 -->
+
+# Will it blend
+
+Will it blend? I strongly suspect so.  Thanks mom!
+
+![Will it blend? I strongly suspect so.  Thanks mom!](01.jpg)
