@@ -6,4 +6,4 @@ This seems familiar.
 
 ![This seems familiar.](01.jpg)
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10102646292575363&set=a.10101130531502703).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02VWniprdgoFU8cjP18a1MdPEuMPt977itY3rQzjrKmLVoXkS9gxRN3PrRvApj7EQVl).*

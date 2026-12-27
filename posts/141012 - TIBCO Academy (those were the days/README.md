@@ -4,7 +4,7 @@
 
 TIBCO Academy (those were the days?  I guess?)
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10102646105285693&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0WiMf9BJHbmUmgdPPBD56pTNkdwXr5PdH93ztQem4P179G5B9fMeNY8C2TxWtNJPdl).*
 
 ![](01.jpg)
 ![](02.jpg)

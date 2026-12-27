@@ -6,4 +6,4 @@ Here's my contribution for Sunday.  I think @[46205379:2048:Debbie Welch] is get
 
 ![Here's my contribution for Sunday.  I think @ 46205379:2048:Debbie Welch  is getting some white and bubbly.  We got some cheese too.](01.jpg)
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10102366021725393&set=a.10101130531502703).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/10102366134095203).*

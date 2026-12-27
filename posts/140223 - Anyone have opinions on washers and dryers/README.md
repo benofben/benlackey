@@ -9,3 +9,5 @@ Your friend has shared a link to a Home Depot product they think you would be in
 5.2 DOE cu. ft. High-Efficiency Front Load Washer with Steam in Graphite, ENERGY STAR
 
 (null)
+
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02sg5m447GnBc1TiRhQurRRhAdf4BPCT5ZLnqenaaqF9SCCCDBZn3xatayx5ehvfadl).*

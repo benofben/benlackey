@@ -4,7 +4,7 @@
 
 Moving stuff off of my laptop.... some old pictures...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10102646085964413&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02VWniprdgoFU8cjP18a1MdPEuMPt977itY3rQzjrKmLVoXkS9gxRN3PrRvApj7EQVl).*
 
 ![](01.jpg)
 ![](02.jpg)

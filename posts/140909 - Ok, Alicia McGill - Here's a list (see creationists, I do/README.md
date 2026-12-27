@@ -16,3 +16,5 @@ A Tale for the Time Being - Ozeki
 Hardball - Chris Matthews
 
 As a bonus, if you're getting creationist inclinations (shudder), the Blind Watchmaker by Dawkins is probably a good inoculant..
+
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02JtQaGzuh5aCrFSmDBkrJkYU3zhNzKKQGikgmgXJuvEXhr153GkeYSzD1WzgjAuW5l).*
