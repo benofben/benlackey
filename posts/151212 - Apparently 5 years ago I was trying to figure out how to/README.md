@@ -4,6 +4,6 @@
 
 Apparently 5 years ago I was trying to figure out how to build a life in Dallas.  I also had a BlackBerry.  Huh.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=951856514853&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0iLqZucuHNYAc8RDtLvct4Qs8hX3KXjBoQYQsmaW6j6hVTWMtn4td6Tga1CZpsAwBl).*
 
 ![](01.jpg)

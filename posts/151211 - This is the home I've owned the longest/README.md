@@ -4,6 +4,6 @@
 
 This is the home I've owned the longest.  May have also slept in it the most.  Think I've had it since 1998 or so.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103627864467423&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0PBqv57d6uWtBpmuHfU87AUdcY7tdiHJEjo5vaN8uHe7anrEhiX1cDFXPam9EFwwhl).*
 
 ![](01.jpg)

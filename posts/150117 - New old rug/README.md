@@ -6,6 +6,6 @@ New old rug
 
 ![New old rug](01.jpg)
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10102891356071153&set=a.10101130531502703).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02YJxzHpR1Rexfw11s25r58yCT3JpJYy7Y5isY5bZeqbjXKi1P1NETgyraqdaFfYcHl).*
 
 ![](02.jpg)

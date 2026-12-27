@@ -4,7 +4,7 @@
 
 So happy I don't commute.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103583427748963&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid035NAitRFw2MiKDmLKdCF2Ew6uJx9ukvEmpDEX6fwuMnpmME1XiXPVsWGZFFadwBHFl).*
 
 ![](01.jpg)
 ![](02.jpg)

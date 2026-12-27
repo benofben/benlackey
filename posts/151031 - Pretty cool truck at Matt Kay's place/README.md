@@ -4,6 +4,6 @@
 
 Pretty cool truck at Matt Kay's place...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103549877848233&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid022pxJLSmu1qSGF2ez3u2E9Azwe5cy2HJH8FkY8PfLR22uHNjqaTWyTu54XsnZUTrJl).*
 
 ![](01.jpg)

@@ -9,3 +9,5 @@ A venture capitalist will, after all, be wearing a version of the same watch as 
 It is a product that cynically acknowledges the income disparity in a time of dystopian drift, and embraces it."
 
 http://motherboard.vice.com/read/the-apple-watch-is-the-perfect-wrist-piece-for-dystopia
+
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0g1W9S2DMeRXRCYMY45JaCaVJ5F66625fy2vyLWxWx8ng4K6QsK624V9dCYz6jSdl).*

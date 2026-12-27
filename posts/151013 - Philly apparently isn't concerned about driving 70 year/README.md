@@ -4,6 +4,6 @@
 
 Philly apparently isn't concerned about driving 70 year old museum pieces.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103518609170913&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0yL9h2rbKCC8o8ccZrdGJmVuPJuPTp6TsiUhEGvBUdsg9r87trEMnzp3CGnUb4rssl).*
 
 ![](01.jpg)

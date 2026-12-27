@@ -4,7 +4,7 @@
 
 Mushrooms!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103518221502803&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0dBVb5Lp8YtcX2Rb9CpUzvVcWfCZ4edXpmnEZdN2oMHpdP2jWJcFpz6vspG7hPsPql).*
 
 ![](01.jpg)
 ![](02.jpg)

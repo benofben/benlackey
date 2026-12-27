@@ -4,6 +4,6 @@
 
 Apparently Boulder still has a pay phone.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103552699059503&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02sXg2aSzdJ2iTeN4JmokSPstWxoUJ5CicogRMZaWLDikeJgUFMVB7byyZQKVGBWQJl).*
 
 ![](01.jpg)

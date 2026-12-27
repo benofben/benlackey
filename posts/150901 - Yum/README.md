@@ -6,7 +6,7 @@ Yum.
 
 ![Yum.](01.jpg)
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103434723363743&set=a.10101130531502703).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02gdnQEaTXuZ37EJqiYLi9V8FCha6MSqSNjS5HmR46s3RnkR2YN4i4xeGKkEZfWXU4l).*
 
 ![](02.jpg)
 ![](03.jpg)

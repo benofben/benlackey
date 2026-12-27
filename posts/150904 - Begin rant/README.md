@@ -16,3 +16,5 @@ One of the key goals of the Park Service needs to be ensuring as many citizens a
 If you're against regressive taxes, you should be very against park fees.  I'm also hugely against waiting lists, quotas,  most kinds of permits, etc.
 
 The Park Service needs to be taught that their purpose is not to close off public land to all but a privileged few, but to make it available to a wide and enduring audience.
+
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid04DzKr3gqJBSotvxow3YP9m448MsryPiq9EQJvJ58Kq7weuzK33BmzN9DvyjGhGZ8l).*

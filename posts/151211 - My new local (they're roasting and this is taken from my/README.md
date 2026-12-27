@@ -4,6 +4,6 @@
 
 My new local (they're roasting and this is taken from my seat in the cafe)
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103627395307623&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02sCLrPLmR8dBJ88bEJXgE7SmzJmGA4bcEjhYpQReqZ5GwkGMfBj6vDg78TswDDsX5l).*
 
 ![](01.jpg)
