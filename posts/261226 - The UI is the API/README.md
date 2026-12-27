@@ -9,7 +9,7 @@ MCP is the current darling of the API world. This too will pass. EDI, CORBA, SOA
 
 One might imagine a world where the momentum of MCP forces everyone to expose a full-featured MCP server with broad application support or be rendered irrelevant by AI. I don't think that will happen.
 
-A significant portion of the work I do does not happen through MCP. Instead it happens in the embedded web browser within Antigravity, being driven by the AI. That is, the AI is using the same UI a human would. It is very capable. It could be far more capable, but the AI has been trained to hold back. It also has guardrails.
+A significant portion of my work does not happen through MCP. Instead it happens in the embedded web browser within Antigravity, being driven by the AI. That is, the AI is using the same UI a human would. It is very capable. It could be far more capable, but the AI has been trained to hold back. It also has guardrails.
 
 Firewalls used to be very popular in schools. They would block parts of the internet. However, the internet was designed to withstand a nuclear war. It sees censorship as damage. It routes around it. I remember those firewalls being ineffective.  The current guardrail model is basically the 1990s firewall revisited. It fails constantly. The model is also probably irrelevant. 
 
