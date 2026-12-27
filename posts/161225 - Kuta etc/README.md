@@ -4,7 +4,7 @@
 
 Kuta etc.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104634857280753&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02ofgcSn2sCwjwsRawN5V4eLkCSgGtHxcpxbte62Yy8mSN4y4cTfP78Xa7mYygaWk5l).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,7 +4,7 @@
 
 I jumped off a 20ft cliff into the lake!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104179241892643&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0x4yozJZR2TbwYq47R8HMcY8c8egsr4DqDTtRnEstYWKFz2XVScNiLcheZxrUsTvvl).*
 
 ![](01.jpg)
 ![](02.jpg)

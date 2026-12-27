@@ -4,7 +4,7 @@
 
 Pictures from the last few weeks of hikes... Rampart Ridge and Grand Park
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104032976135393&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0nzv324134tQT1QHwUATAe4ZtCLzAHvd9RUaFF37TBTVBNJHzYjRtoyRGboNb4hHWl).*
 
 ![](01.jpg)
 ![](02.jpg)

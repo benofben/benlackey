@@ -2,7 +2,7 @@
 
 # Shelf Fungi on Bark
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104469130668213&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0rr2kesHVtRgMp3oNzRxGbpAGZswtQPTQ4mZnhSb528eCbVHehoHHntLzkQRaXWdql).*
 
 ![](01.jpg)
 ![](02.jpg)

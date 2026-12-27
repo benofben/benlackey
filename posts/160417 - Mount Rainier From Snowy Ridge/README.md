@@ -2,6 +2,6 @@
 
 # Mount Rainier From Snowy Ridge
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103926921709313&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0DJvmsvHQgUFtTVkBS5GdqJrAuG8CEbTRJdfGiJNLJEP2oqP4xBYUiXMdiJC7Ubjwl).*
 
 ![](01.jpg)

@@ -9,3 +9,5 @@ Similarly hoping that the electors would defect and pick Clinton instead was nev
 All this is a rounding error against those that didn't vote.  It seems pretty clear there is no mandate in any particular direction, but that's pretty normal. 
 
 Suggestions for next time - try to win both the popular and electoral vote.  Maybe spend four years eliminating the electoral college in the meantime....   Next time find a candidate people want rather than trying to squeak by with 50.1% of a dismal turnout...
+
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02y3SXRrrjZRzMRNuEqeBqvPcHTaKujHL9yKzdwuxkdtPxA9xgCqCS9ysAp8gubBDVl).*

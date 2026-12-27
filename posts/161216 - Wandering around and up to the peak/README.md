@@ -8,7 +8,7 @@ Wandering around and up to the peak...
 ![](02.jpg)
 ![](03.jpg)
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104608451977193&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0Bew2PmsWeGP6bEjzzNjfra3gB3BzddfozztaR482ww8QbF6LDtNKjR1t2vdZeUQRl).*
 
 ![](04.jpg)
 ![](05.jpg)

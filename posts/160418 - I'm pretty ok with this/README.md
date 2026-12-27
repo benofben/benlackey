@@ -4,6 +4,6 @@
 
 I'm pretty ok with this.  Flat roofs aren't all bad.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103928801567063&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0rT6aGJnpvsQ8KFirCZW9Jbti1WaeYpjLrkgaj1FHfyAJuSvRozPXfgp9Dcj6FHLSl).*
 
 ![](01.jpg)

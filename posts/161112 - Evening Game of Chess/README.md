@@ -2,6 +2,6 @@
 
 # Evening Game of Chess
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104490058783103&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0Aiew93mXFAHPvKMFkvBk6e7fVbKnseE6Vxm94MPVEwJHMdP8DtAedovgETAQTpXTl).*
 
 ![](01.jpg)

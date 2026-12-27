@@ -4,6 +4,6 @@
 
 Good place to spend the afternoon working...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103865248163593&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02UXtcPGR77fnz7MJztTcTYHx4caS8gsKnb7tMxDbBQExtEBBG9qsmKoTKXZqQdwJil).*
 
 ![](01.jpg)

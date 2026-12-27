@@ -2,6 +2,6 @@
 
 # Home Hot Pot Dinner Spread
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104016827462463&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0nU1TghQpLYrfNiC1idDTAd4ktthhwxJfdKZSrPp91haPLgxRa9DRnMEZEE71jpGrl).*
 
 ![](01.jpg)

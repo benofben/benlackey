@@ -2,6 +2,6 @@
 
 # Outdoor Barbecue and Beer
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104146388022063&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02gqgpxfiy6nu7De6CaGMUEvXTMP32SgeZX6tddkipf3XsBQMYCfbFiSSE1jbjJLnml).*
 
 ![](01.jpg)

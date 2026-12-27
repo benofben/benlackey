@@ -4,6 +4,6 @@
 
 Stay classy SJC
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103723184051213&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0XRXeTaqKbWwXc4ZaCFiGTZnfi5tzh6RVarYTQMuCZ7vSKxMhJeP1UDMtTVAe33Qcl).*
 
 ![](01.jpg)

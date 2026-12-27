@@ -4,6 +4,6 @@
 
 When your hotel room is bigger than your home...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104595983948223&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid024SmNAY6JV65yBggMJtSrHQ3PpCW8F5q9EVd8GGvwKUVCSfajxyXD4nYUQorpE6Nyl).*
 
 ![](01.jpg)

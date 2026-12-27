@@ -4,6 +4,6 @@
 
 And back again for dinner...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103929176261173&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02Hy7U2rxaCESa4piihaHFSWndSgsCumSjnAht5cJabGRT8AqKX39VCES3c8oKppfnl).*
 
 ![](01.jpg)

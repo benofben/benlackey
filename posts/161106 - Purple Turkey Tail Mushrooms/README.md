@@ -2,7 +2,7 @@
 
 # Purple Turkey Tail Mushrooms
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104468245287523&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid037giR4sTAwCaCirB5huKVqahjdGsGNaLmdDXfDZ2XBXxWj5m41kNqCAEcWsBVkrx7l).*
 
 ![](01.jpg)
 ![](02.jpg)

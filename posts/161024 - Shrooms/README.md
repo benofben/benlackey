@@ -4,7 +4,7 @@
 
 Shrooms
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104426842284473&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0DCp4Sa22gykGFJ6hixzJMBaFYTfawB8JLYN5fZbX7tDjSjVG4EyynbbqVzXJC9hgl).*
 
 ![](01.jpg)
 ![](02.jpg)

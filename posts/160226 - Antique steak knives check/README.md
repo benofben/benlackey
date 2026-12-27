@@ -4,6 +4,6 @@
 
 Antique steak knives check.  Now I need a grill and it to be summer.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103792046156003&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0Vmrsgp3eWCkbQgSi7bLNQoaSHUYoi2bAXC8MKixARBF8GN8kK5EaL9EPh3gEZr2el).*
 
 ![](01.jpg)

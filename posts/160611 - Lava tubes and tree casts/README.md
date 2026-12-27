@@ -4,7 +4,7 @@
 
 Lava tubes and tree casts
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104051177948813&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0KVMaF5KjbCidVrP2EdSbUfNNkkJLVFp3eZuQy9xSpBKXJAgPqiMqgDAxLkpbNaDjl).*
 
 ![](01.jpg)
 ![](02.jpg)

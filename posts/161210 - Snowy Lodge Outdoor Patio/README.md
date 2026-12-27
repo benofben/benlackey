@@ -2,7 +2,7 @@
 
 # Snowy Lodge Outdoor Patio
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104587719784673&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid033KZmj5yayXc1rQGLQcE8SiBAkXqUTgwqCA6a12AjC3HAJrgjwjSzFTQpGzH2BKyil).*
 
 ![](01.jpg)
 ![](02.jpg)

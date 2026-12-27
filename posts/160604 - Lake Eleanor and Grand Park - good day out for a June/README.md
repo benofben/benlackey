@@ -4,7 +4,7 @@
 
 Lake Eleanor and Grand Park - good day out for a June snowshoe with Debbie.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104032974338993&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02yYVPpXygfXqHLE4rUWTgg2so77t82H4W429sNunxkAfjmuHyk4qcTZYsYtSVyhE6l).*
 
 ![](01.jpg)
 ![](02.jpg)

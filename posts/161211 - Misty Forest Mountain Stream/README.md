@@ -6,7 +6,7 @@
 ![](02.jpg)
 ![](03.jpg)
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104591526540903&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid031Z8Jez2zATa37FCjYg9ureeCpxMvxeqww4ipvtBPU2CtmNNm6n4MgZqDJPQcGFRhl).*
 
 ![](04.jpg)
 ![](05.jpg)

@@ -4,6 +4,6 @@
 
 Any idea what this is?  It's not great.  Kind of bitter.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104016864642953&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid024ytcGJC54z9msAgMGubqXQLTRfSMfWp5ajGD5CvNynMGRhmcFTJ91aB4NJSkEZtcl).*
 
 ![](01.jpg)

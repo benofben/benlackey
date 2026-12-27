@@ -4,6 +4,6 @@
 
 Apparently I was in Paris for work seven years ago.  I still remember this meal.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=770679659723&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid03558bAoX6CXi7KutL3atpmidGx1w4NtL3Y3gFrKASUhSrFJzM15Gf22JmHWr5gi39l).*
 
 ![](01.jpg)

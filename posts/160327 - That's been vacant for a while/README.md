@@ -4,6 +4,6 @@
 
 That's been vacant for a while.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103873120607153&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0EjGkWjMUfn9RGH8opKE9EoeKJWSJXgnP3Gz1dJTHsVZjD46b6Jc7PRKfTLJGUQusl).*
 
 ![](01.jpg)

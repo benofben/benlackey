@@ -4,7 +4,7 @@
 
 Breakfast and one from late night.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104426376113683&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02dbjib7TwDWUofgy71exNSM9TWhsgfPcnQsM6caKh5jzsoR36B6m1kma1sfeA5qoxl).*
 
 ![](01.jpg)
 ![](02.jpg)

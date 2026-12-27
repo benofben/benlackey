@@ -4,6 +4,6 @@
 
 Amazed this is a thing.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103766376443313&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid033fScqCyfnDBZsoJpKyQqau1e24d4cwd6mxhRuqkrrWqCxbcJz25yvMSYwDhENDcrl).*
 
 ![](01.jpg)

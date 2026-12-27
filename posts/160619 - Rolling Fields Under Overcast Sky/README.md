@@ -2,6 +2,6 @@
 
 # Rolling Fields Under Overcast Sky
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104070011965293&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid027XsQXgDbArRzVvpknQxN6J9s5pDbBSjMgeEQCnG5GXTFRyecWkS3ESy4DYwHdbdMl).*
 
 ![](01.jpg)

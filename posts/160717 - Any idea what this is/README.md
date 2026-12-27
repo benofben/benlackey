@@ -4,6 +4,6 @@
 
 Any idea what this is?   Oregon grape in the background...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104146846603063&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid038FNLXU7nWxnpKefm2moeY7BfBT6asYkTfQbqLaonRLwyG65trgBvGbxNJHrPfvz7l).*
 
 ![](01.jpg)

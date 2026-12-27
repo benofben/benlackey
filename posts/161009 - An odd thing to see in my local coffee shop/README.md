@@ -4,6 +4,6 @@
 
 An odd thing to see in my local coffee shop.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104376831232023&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0Cjcr8769XbjinAMgU5pGAs5vwr5vdLAAG9DmV3Kv5GJmLbpufHHyZMmASY9kyuYJl).*
 
 ![](01.jpg)

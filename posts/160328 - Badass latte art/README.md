@@ -4,6 +4,6 @@
 
 Badass latte art.  Was talking with a barista about computer use in cafes and she made this.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103875448327383&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0p6Fs3bkKXKdiEeXBuXNUV63m8u9U5p7rWXAapqdcLkLj8y7tBoybjXHqBLd4VRoBl).*
 
 ![](01.jpg)

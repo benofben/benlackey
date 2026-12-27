@@ -4,7 +4,7 @@
 
 We saw a deer and a snake too.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104200441503453&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02LzPqS9JrEFCR1kbJ4YigsZ9SHqqoPFQghrhKFcySVC8FgGhPE3FvCUYyeeouUeLDl).*
 
 ![](01.jpg)
 ![](02.jpg)

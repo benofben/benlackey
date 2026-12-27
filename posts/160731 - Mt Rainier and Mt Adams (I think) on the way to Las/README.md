@@ -4,7 +4,7 @@
 
 Mt Rainier and Mt Adams (I think) on the way to Las Vegas...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104184478408623&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0SpcsT2d2paxXU9Zyo4ssgLTLd9DAYCQvqqMb7hpnuEtsP7MVFUY8aqRGPe1Hvu99l).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,6 +4,6 @@
 
 Debbie got carried away.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104368733674593&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid045oEhcSdqAEJ5YgaN9zVMPAaGmasRAQ4Zy1pSAeGtrQtpRAwc7T9Q2dLcpChiPtel).*
 
 ![](01.jpg)

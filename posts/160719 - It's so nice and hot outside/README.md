@@ -4,6 +4,6 @@
 
 It's so nice and hot outside.  Freezing inside.  I don't understand air conditioning.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104152199690433&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0CjwrGiMUK9aDpGSJm76SpPGQXhg84JUFmHzVbZRTBW6PSa5gE1gZAPURHMAvof9Nl).*
 
 ![](01.jpg)

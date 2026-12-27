@@ -4,6 +4,6 @@
 
 This is somewhat concerning: https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=super%20tuesday%20results  Makes me miss Romney.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103800677887943&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02LUUGYcWbrZX4Kepj1JEg4H1eejPJM6dhE8sV5Ksai9YRSYZLrqUk36ziT3Q5ur4ol).*
 
 ![](01.jpg)

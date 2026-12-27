@@ -4,7 +4,7 @@
 
 Post monkey afternoon wandering...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104641946698503&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02dPWGHBJ5Q3x9RH4RdVdXgQEgHReND4sXmyyPkoR5VjAScZiu1A6cFVHk1W9GW3Zsl).*
 
 ![](01.jpg)
 ![](02.jpg)

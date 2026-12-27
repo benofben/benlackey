@@ -4,6 +4,6 @@
 
 New arrivals...  Mushrooms demystified is huge.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104236991447073&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0tgqcUK4Bfy5FhSkf7JFQ8tK3UDisC1oHvtAbWnsPLcDxWNmEydtDkehXxVt1EpkUl).*
 
 ![](01.jpg)

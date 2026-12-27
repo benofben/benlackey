@@ -4,6 +4,6 @@
 
 Today on grand old crumbling mansions of tacoma
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103768442782353&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0Y6qxGYYBoqWJF2KTT9NapYe7fUoE7FduY7TJr4521c5SJXTxb1uot1TKREeCZ63cl).*
 
 ![](01.jpg)

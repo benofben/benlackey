@@ -2,6 +2,6 @@
 
 # Snowy Alpine Peaks and Ridges
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103926921574583&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0KDJRY3jmH9YzAvJ9Dg4uqRqfFpL2gjRL9pkP5BTGcHLvNaB7rioZy1maWu497mV1l).*
 
 ![](01.jpg)

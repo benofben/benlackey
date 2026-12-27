@@ -4,6 +4,6 @@
 
 That had some waterproofer on it...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103934662352003&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0PFSwhoXfYRN7oVRLcHNmY2zp569TGALiJBmR3F1YHTjXhQoc4KKNwuYzPRqzjZZsl).*
 
 ![](01.jpg)

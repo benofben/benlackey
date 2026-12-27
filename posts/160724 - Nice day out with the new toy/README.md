@@ -4,7 +4,7 @@
 
 Nice day out with the new toy.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104166295637043&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02DGrLhcQRmWAqJn3Cq5A2ZiPbEngMtgF53Kw39Pb4fiM7MFogYoVYxTi8DoFBVH9Nl).*
 
 ![](01.jpg)
 ![](02.jpg)

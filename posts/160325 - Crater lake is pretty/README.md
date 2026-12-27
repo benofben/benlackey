@@ -4,6 +4,6 @@
 
 Crater lake is pretty
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103866257460953&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02r2XM6iiUTQFtiCNYzCoVDWg2iMhb9P7AreFq63K6j5i5oAautjPrZLefdg8H83Kal).*
 
 ![](01.jpg)

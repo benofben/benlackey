@@ -9,7 +9,7 @@ Volcano hike.  The guide said he's only had three or four people do both the hik
 ![](03.jpg)
 ![](04.jpg)
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104622396337583&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0xjkRT1rJkrPErMBkQg9FeMbroDGuWBTG3Yy6vKiYbaiMyjYu7QvXPLwpwPz6XWwml).*
 
 ![](05.jpg)
 ![](06.jpg)

@@ -4,6 +4,6 @@
 
 This morning in questionable changes to the 'dent...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104268271805983&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02jGEx4ji1kVNLhJQ3CCLrKtt2vMG9LL9BV8LVA9tPpay2wWXFRXXLnkjbxDUwpEWVl).*
 
 ![](01.jpg)

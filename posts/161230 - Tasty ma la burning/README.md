@@ -4,6 +4,6 @@
 
 Tasty ma la burning...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104656108383373&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02zT8ULDm494JPPoeh2CuwGVKuxngs2RwHgRGkgrKU4LBCAUwkAm6DjNPZmR3EoapMl).*
 
 ![](01.jpg)

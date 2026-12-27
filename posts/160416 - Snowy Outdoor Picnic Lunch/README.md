@@ -2,6 +2,6 @@
 
 # Snowy Outdoor Picnic Lunch
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103924317373423&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid033HVStUGyB7cF4ptewyTW4xFye13kio8qymKhwCCpndFB4823TwLJbREq9aTrxVjNl).*
 
 ![](01.jpg)

@@ -2,6 +2,6 @@
 
 # Wooden Pier Over Calm Water
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103768605980303&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0vQz34vWR9aoRt8dyVC4ckwpasbJQTaGFkam2W7wfvb7mV1dyYTGUV5CMS6xop95cl).*
 
 ![](01.jpg)

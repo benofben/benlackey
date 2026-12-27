@@ -2,6 +2,6 @@
 
 # Korean Barbecue Dinner
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104554327777523&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0NUzuU5iHrakQHwZJMXkxnLRYLHEZQ46nCF4uoA6n4tVxznV74GQ3aUCTyNv2ntCzl).*
 
 ![](01.jpg)

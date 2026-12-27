@@ -4,7 +4,7 @@
 
 Mt Rose with Debbie Welch
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104035589533123&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02HU4aCxCXFHkt8hg4geB5ofdQ67Jt9VWSdPzKGXBUyjVhu2o7k6GdgoxAUSLrjQxil).*
 
 ![](01.jpg)
 ![](02.jpg)

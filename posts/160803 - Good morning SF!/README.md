@@ -4,6 +4,6 @@
 
 Good morning SF!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104190970553313&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0378ArRiBS84ohP38o9cLDs7o5ws1gwxr1dmR3K5PSD8AGbshmtKdxZbV31jrZEZMgl).*
 
 ![](01.jpg)

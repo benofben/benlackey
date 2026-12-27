@@ -4,7 +4,7 @@
 
 I can see my house from up here! (Also mt Shasta)
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104203003319553&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0tHo6hYojnXBbJAa6B5mF74zMMCoDNjSWgCt9XcWA64rRQnAB3C2fMfRHBqATRFbKl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,7 +4,7 @@
 
 Lena lake swim and some thimble berries
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104222191426433&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02P5qUYkDLR3EUaDfDdD94qgQSmvHq3xoNS7pn2AYrCdSbFtD2UvA4JBYjD9SUFnsul).*
 
 ![](01.jpg)
 ![](02.jpg)

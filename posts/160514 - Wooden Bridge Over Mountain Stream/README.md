@@ -2,6 +2,6 @@
 
 # Wooden Bridge Over Mountain Stream
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103984684686843&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02YsBYnNRRTGYzHRxro8SNUF8PeNZFevGGDhoepWRj439ZfMNUEkwEpGMoaivRYDeHl).*
 
 ![](01.jpg)

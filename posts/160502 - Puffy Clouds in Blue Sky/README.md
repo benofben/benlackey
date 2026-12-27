@@ -2,6 +2,6 @@
 
 # Puffy Clouds in Blue Sky
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103958906262013&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02DNy5aCJubdKQFuVMBr64ekcmYGEzKaTTPFs3hSACzRA7YFXsg7YYeZirTBL3eDHEl).*
 
 ![](01.jpg)

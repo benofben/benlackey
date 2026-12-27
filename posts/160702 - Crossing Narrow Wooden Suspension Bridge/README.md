@@ -2,6 +2,6 @@
 
 # Crossing Narrow Wooden Suspension Bridge
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104107546770243&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid07yeMmxsfYB8jx3HCUmbou1hp7WVF8v29fAfDxZMH1rnKbksTLk5XBdF1owdM8fD1l).*
 
 ![](01.jpg)

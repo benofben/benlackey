@@ -2,6 +2,6 @@
 
 # Ski Lift Selfie in Helmet
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103922059947323&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0BRPZVQeMggyyXXLDpevY6nvoRaqTW9wNDcLATTePGiv4mUcsaxBziZLayzunzBEGl).*
 
 ![](01.jpg)

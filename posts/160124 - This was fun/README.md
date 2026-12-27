@@ -4,6 +4,6 @@
 
 This was fun.  Happy to be skiing in the US again as well...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=811632794313&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0xBrs757DWi7wKB8E9DFywZsrHbdRrMW1t4NWHz7VpyaftMts8p4hR1wMSuuqxb2dl).*
 
 ![](01.jpg)

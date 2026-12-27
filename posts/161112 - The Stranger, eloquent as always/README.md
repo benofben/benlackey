@@ -4,6 +4,6 @@
 
 The Stranger, eloquent as always...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104488114324813&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0xxJsuZHVMow7NnwVsdoxdTL4tiFBRDBY3bfMjuoUo5w3vCvYbGYxpJTiu5ApwDwzl).*
 
 ![](01.jpg)

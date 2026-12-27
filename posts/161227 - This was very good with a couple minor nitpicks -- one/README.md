@@ -6,7 +6,7 @@ This was very good with a couple minor nitpicks -- one bad pairing and course si
 
 ![](01.jpg)
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104641943180553&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02nCHH6Hq7DmRuUZ7QTsQGYx4LbDniP4wXHFdVd6A7g9BwFZnhcDxcYs5emn9NNaMel).*
 
 ![](02.jpg)
 ![](03.jpg)

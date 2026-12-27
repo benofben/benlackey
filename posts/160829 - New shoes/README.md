@@ -4,6 +4,6 @@
 
 New shoes.  Weird.  But I think I like them.  I seem to be giving up on the cowboy motif.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104259563622253&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02zrPgJdA9itxxrsocpDvaq7uC2fPeXE2vxyUs732xMB1WY26VHjNzucUpYQXRwCFal).*
 
 ![](01.jpg)

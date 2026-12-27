@@ -4,6 +4,6 @@
 
 Sea bean!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104296080567003&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid023QvEPUVojj1uHDEQ2uJVMVoXzDceEkPsQpTxTATCowqP5F5P8z3AB8wG2hpJ8kU9l).*
 
 ![](01.jpg)

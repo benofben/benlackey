@@ -4,6 +4,6 @@
 
 Apparently I stuffed this guy in a tele boot for safe keeping about two years ago.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103690493408523&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02R9kPS3GmvdueW2nm91XWqgHq3ToQrBEm6r4E8HaFBu8ARQgqyKtABAmdDwf83NoBl).*
 
 ![](01.jpg)

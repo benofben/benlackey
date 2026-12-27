@@ -4,7 +4,7 @@
 
 Indian Henry's Hunting Ground and Rampart Ridge
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104029982120423&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0t8aChA6ZkKxuy3AUaDHr33vhEWq62X1E6a5gfYhnc7WkvSmg2raACE7k1dpDU8Bl).*
 
 ![](01.jpg)
 ![](02.jpg)

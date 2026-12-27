@@ -4,7 +4,7 @@
 
 Oysters w people.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104257927046963&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02ALNg9FGEatXcrZWuKVa25XcAt6givG5cAU4YNkZbHRd4vBgDJcshzDcGk3P99zgnl).*
 
 ![](01.jpg)
 ![](02.jpg)

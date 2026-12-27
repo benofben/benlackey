@@ -4,7 +4,7 @@
 
 Bend is pretty nice.  Grabbing a beer at Bend Brewing now.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104176236894683&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid07Pa6LjPytEafj7vwaJsu75bXoqHrvtmsCP3hbXfoSdpwNiyUAzHxeQ55Be8wgS8pl).*
 
 ![](01.jpg)
 ![](02.jpg)

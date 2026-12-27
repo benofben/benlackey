@@ -4,6 +4,6 @@
 
 Morning at the office == coffee shop
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104246860444523&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid035vbx9NmturGAjWga7k94CeAvFy7stfPTaNFjMVTWinsQYBy48rejQ7R5AeahChXEl).*
 
 ![](01.jpg)

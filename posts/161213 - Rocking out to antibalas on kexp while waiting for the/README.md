@@ -4,6 +4,6 @@
 
 Rocking out to antibalas on kexp while waiting for the bridge and on the way to seapine.  Life could be worse. Nice send off for 2016 Seattle.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104597552854123&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid026wFVcfc8idX65oeumnJYs3bdyJeAUcvPWC12Vp6U7tb73YJwznXVXPkBz99UYEWbl).*
 
 ![](01.jpg)

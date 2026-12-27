@@ -4,6 +4,6 @@
 
 A bit scary.  Somehow fb figured out I rented a Ford Fusion.  No idea how.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104253156337503&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0JZWpXAEquHAjar2EZLWwdqwapH4Xz7Pa3VVXPmpsb8PZnQ7H6MEtFxvQHYcoPJX1l).*
 
 ![](01.jpg)

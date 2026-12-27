@@ -2,7 +2,7 @@
 
 # Fresh Oysters on Ice
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104221399912633&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02b2ZCF2rhDtgKLaqSCGJ7U85ZTJFHk744D1CfYbV5RXCkWsnZechidHqdn54zyjKel).*
 
 ![](01.jpg)
 ![](02.jpg)

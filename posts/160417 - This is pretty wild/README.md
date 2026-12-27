@@ -4,6 +4,6 @@
 
 This is pretty wild.  I picked an outlier!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103925369470013&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid024U5MKjWVnZssBgdPR8yPLYuutNjvPuLn7w61H8Jvk71rczZfjZjSYHhjxWfW4Cgml).*
 
 ![](01.jpg)

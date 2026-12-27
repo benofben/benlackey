@@ -4,6 +4,6 @@
 
 High hopes for Tacoma....
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104319105494863&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0sEJxBStd7cC5RkWxvDSQjfBGY4Jv2KUo1qWUMdxkt29YJNmh1Rygp5FwwuqRn4tHl).*
 
 ![](01.jpg)

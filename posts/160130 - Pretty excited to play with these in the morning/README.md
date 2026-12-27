@@ -4,6 +4,6 @@
 
 Pretty excited to play with these in the morning. 9" at crystal....
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103734664244813&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0jjmE12oP8fPHkXPPe8ngNjeCD3qwZw96ScgukJ2ov4QPqyMBQHmoozkB7bs4qtuQl).*
 
 ![](01.jpg)

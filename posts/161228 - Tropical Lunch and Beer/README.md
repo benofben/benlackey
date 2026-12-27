@@ -2,6 +2,6 @@
 
 # Tropical Lunch and Beer
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104648637799483&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02nsNthcPKjv7EwNjtLVKDMg95nZkDUbh9KWCyAWnH3DEcuvTxmHfwMiV4HJFT4KEFl).*
 
 ![](01.jpg)

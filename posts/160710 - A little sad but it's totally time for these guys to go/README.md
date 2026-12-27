@@ -4,6 +4,6 @@
 
 A little sad but it's totally time for these guys to go to Good Will.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104125517102553&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02xLvYQfrM8n6RFXEnJKkyi1YZyiitzA9JPHuNCv4NV8nnUVjkQ4mEaPruiGh83abSl).*
 
 ![](01.jpg)

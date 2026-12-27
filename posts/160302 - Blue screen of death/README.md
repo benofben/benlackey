@@ -4,6 +4,6 @@
 
 Blue screen of death.  Another area where the TSA excels.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103802343006033&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02avfB1KjxvznVNyoZWTFSzCmgidvXezKu197k53AHx6hQRuLRkRL3v6orUQr656Zcl).*
 
 ![](01.jpg)

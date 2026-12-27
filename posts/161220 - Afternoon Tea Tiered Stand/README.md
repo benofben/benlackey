@@ -2,7 +2,7 @@
 
 # Afternoon Tea Tiered Stand
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104617934808523&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid025TQoJ8kBBECL5rmiY1iTu4WiumXbg1sWgtqNBZVVrZZDm4wo4VX4BfKgokBFr7aGl).*
 
 ![](01.jpg)
 ![](02.jpg)

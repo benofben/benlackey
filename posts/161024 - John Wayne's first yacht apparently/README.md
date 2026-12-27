@@ -4,6 +4,6 @@
 
 John Wayne's first yacht apparently.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104427470061403&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0e3WcxvqouMbZDApbHA3p3nQ75yUpaRUj8eBmBbAz2UbBiVxyihSLP4bs93oeFRtEl).*
 
 ![](01.jpg)

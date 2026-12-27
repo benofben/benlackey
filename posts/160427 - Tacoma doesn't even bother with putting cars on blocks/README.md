@@ -4,6 +4,6 @@
 
 Tacoma doesn't even bother with putting cars on blocks but block.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103948227307723&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0CgLpe2SugCfSWm3AStKRYZfPCjKMgEXBgX7dbTpY3rpMRb2EU8EyVH3HeKas7XKnl).*
 
 ![](01.jpg)

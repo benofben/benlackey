@@ -2,7 +2,7 @@
 
 # Fresh Halved Tropical Fruit
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104615050593513&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0axQZAZ5RNuxD31FVGY5b2o9CdVbVEfYEEVzX1aa8SKeTjLMxjHKUT8aYEo14QKgil).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,6 +4,6 @@
 
 Pretty happy with the new ride.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104180897799193&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02KtchK2BZu3vB3DmSJCfb4fbFwpSyf2hUvU563hBHmwvXEZ8JBLSsqZQQaU3sc66Fl).*
 
 ![](01.jpg)

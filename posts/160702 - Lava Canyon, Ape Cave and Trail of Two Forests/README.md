@@ -4,7 +4,7 @@
 
 Lava Canyon, Ape Cave and Trail of Two Forests
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104107546880023&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid022KMjbXEyRgo4WJQpR4AgWW54ptdncWX8dQiQm39ofi3hGdKL1eCuym9qaAr2JB5Al).*
 
 ![](01.jpg)
 ![](02.jpg)

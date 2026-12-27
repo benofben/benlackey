@@ -4,6 +4,6 @@
 
 Nice view from Lincoln Sq.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104196654522593&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02rYZFNTGVkr6NX9ukVWA8q1roqB6XYCFqAWAYuoqp9fk6kB8Ko4UF8kRug56dwJ9Rl).*
 
 ![](01.jpg)

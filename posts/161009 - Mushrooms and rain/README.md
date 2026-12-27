@@ -4,7 +4,7 @@
 
 Mushrooms and rain
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104378117145043&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02trSwFgw66bBUi6baFLq3vbGZCuWPQRLvA9SSXMvmwJUTKEMktr3HFp3u4cKYCSwml).*
 
 ![](01.jpg)
 ![](02.jpg)

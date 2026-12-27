@@ -2,7 +2,7 @@
 
 # Dim Sum Steamer Baskets
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104648866027113&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid021Msy8ZqTp8k22Phae3zTWg878fD8PJtupfx6TGgdkyP8JMgbuD2CuH58uTeEqyGDl).*
 
 ![](01.jpg)
 ![](02.jpg)

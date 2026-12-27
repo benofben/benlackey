@@ -4,7 +4,7 @@
 
 Finally made it to the top.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104489527153493&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02FFrEo297Lk464FpyTzyvWPTBa1ve2CwBCN9w91MEYs9u4a6UvkcXtUNUu3EvdrEal).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,7 +4,7 @@
 
 Little si redux.  No smart car.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104446219771833&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02Zbmt5QmXX2obSo8eSGLQ9UtbngMDZfGJMKqUuFVDZuX4s1oacV2Mm38xoC8wLr3ol).*
 
 ![](01.jpg)
 ![](02.jpg)

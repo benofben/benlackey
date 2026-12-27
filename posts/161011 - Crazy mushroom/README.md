@@ -4,7 +4,7 @@
 
 Crazy mushroom
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104385248758233&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0DgYwg3inVpJzyGYQxd6Vxvwgb4yVWrukC2W7A76eqAVzPLVKF6fk578cN5NxUA1Al).*
 
 ![](01.jpg)
 ![](02.jpg)

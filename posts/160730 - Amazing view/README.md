@@ -4,7 +4,7 @@
 
 Amazing view.  Tasty Pinot noir.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104181153826113&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0rsT6dW6ZxWkewKyhaV3XUr6MqMdaZTCKh8yadYyAjE2pZupvtyuNsCSZJHWswYMRl).*
 
 ![](01.jpg)
 ![](02.jpg)

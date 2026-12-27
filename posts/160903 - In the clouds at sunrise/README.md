@@ -4,7 +4,7 @@
 
 In the clouds at sunrise
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104276188690483&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02qGjLbT4rBR6K4kYQ7pjacTtZPGv8hi3sgWZRnnfRmr6uF633FiqGwSQ3EWSJ7LCNl).*
 
 ![](01.jpg)
 ![](02.jpg)

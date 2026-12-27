@@ -2,7 +2,7 @@
 
 # Cascading Mossy Waterfall
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104375474660603&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02SD1sBjgLjy3iprbSqoFyLSvyPZNvg5cANece8uw1cHSrJNpc52FCAeTZgrkyuinWl).*
 
 ![](01.jpg)
 ![](02.jpg)

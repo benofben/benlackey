@@ -2,6 +2,6 @@
 
 # Foraged Wild Mushroom Collection
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104468254813433&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0u84ou8Q88LbRzX2NkK2MmubkQQpX2NLqhWHPR7AtxoBCsNp12DkY15iXketteCsAl).*
 
 ![](01.jpg)

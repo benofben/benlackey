@@ -4,6 +4,6 @@
 
 It's cool that mamas is alive again.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104232172354573&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0dPPzNCSTuGZSw11gRXdyUdeiGVcHJNj5gygVEE6sdydmuKxqPCQM97Ug7o9Ta6ghl).*
 
 ![](01.jpg)

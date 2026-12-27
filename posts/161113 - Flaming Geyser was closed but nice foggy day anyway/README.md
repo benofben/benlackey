@@ -4,7 +4,7 @@
 
 Flaming Geyser was closed but nice foggy day anyway....
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104491794908893&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0B5QQSKXbo5sf6DNxg3L3F2oZz3L6j36MrHnT54CJ1DbgFzsBKipWPLeH2gYh8GYwl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -2,6 +2,6 @@
 
 # Snowy View of Mount Rainier
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103924317528113&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0MxkMsBHpYCHUBf5ipsu67sfd2BoKDPbMBgDuimcRxjbaCRTjqx7meSkBU22EFakLl).*
 
 ![](01.jpg)

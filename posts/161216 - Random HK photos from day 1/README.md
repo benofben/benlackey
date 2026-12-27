@@ -6,7 +6,7 @@ Random HK photos from day 1
 
 ![](01.jpg)
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104605183018213&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0Mv8LgKBEFx2VM67PRWMd9mvQUa26qbq7Lm7qeoXjcj4eGEsw5DSvZTXJoaFbqjFJl).*
 
 ![](02.jpg)
 ![](03.jpg)

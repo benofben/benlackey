@@ -4,6 +4,6 @@
 
 Good day at the office.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104062131702403&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid06gckMVjPuVnVaww1vEfGaTMKXaPRfsiwVAbLhvG24yunH3CBu3yw8vcLLCg2KgjHl).*
 
 ![](01.jpg)

@@ -4,7 +4,7 @@
 
 Narada Falls and Reflection Lake
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104092432055253&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid031ybBqcjbxfVAGCKgK9Eszxq1F9qvLp6tNvT1RNT52XBVF4VVugRdkWdUUpBsKiMsl).*
 
 ![](01.jpg)
 ![](02.jpg)

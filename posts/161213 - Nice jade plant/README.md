@@ -4,6 +4,6 @@
 
 Nice jade plant.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104596045125623&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02vxsap7dYe17bsYzK8CuiRwdQVymNR8z5y6jm3BdU2pGf1jheYgtHs6YCYeUGCkFWl).*
 
 ![](01.jpg)

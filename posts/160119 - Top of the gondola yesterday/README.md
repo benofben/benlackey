@@ -4,6 +4,6 @@
 
 Top of the gondola yesterday...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103709949134093&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid036gBKKUZ5Aj9YydcJD3smrFwsWTe7tzPRdFBtDSGBTHqaZh3ukNRU2kT1g7dohKTMl).*
 
 ![](01.jpg)

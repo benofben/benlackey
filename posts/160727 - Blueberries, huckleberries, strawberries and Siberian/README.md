@@ -4,7 +4,7 @@
 
 Blueberries, huckleberries, strawberries and Siberian miners lettuce today
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104174094662733&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0264uQi12vu9EmMZxz8mYEVLQgcSmvZmvRQdqFpLStebixg9jGbNvNyQGijYDpfrJhl).*
 
 ![](01.jpg)
 ![](02.jpg)

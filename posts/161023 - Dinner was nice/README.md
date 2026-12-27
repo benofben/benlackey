@@ -4,7 +4,7 @@
 
 Dinner was nice.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104424972606323&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02WhGEQhDH3SYZqiY76zpjiB2ggyqiHRr7qdsF62pm19wtRPKRm937nkVJpqoFzfQEl).*
 
 ![](01.jpg)
 ![](02.jpg)

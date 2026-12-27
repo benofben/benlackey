@@ -2,6 +2,6 @@
 
 # Open Countryside Under Blue Sky
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104071482563203&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0RMsZpzb2F4Yp9KvLrVf4vbsLHAKn2duaUvuAaa1te4XNdyRmmtTZhHWPW2oKCaMvl).*
 
 ![](01.jpg)

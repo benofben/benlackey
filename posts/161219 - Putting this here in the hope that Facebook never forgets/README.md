@@ -20,7 +20,7 @@ Grover Cleveland Mayne (February 4, 1885, Austin, TX – January 26, 1925, Wichi
 351 Veteran Avenue, Los Angeles, CA
 Carlie Louise Mayne
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104616540328073&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0dsFCystzdpoLnBnQQGFjL75H2DtqcghBLqFhguAKH3tMYU7rd4agCSrEKAvwSeF7l).*
 
 ![](01.jpg)
 ![](02.jpg)

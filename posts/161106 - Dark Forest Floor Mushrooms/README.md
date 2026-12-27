@@ -2,7 +2,7 @@
 
 # Dark Forest Floor Mushrooms
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104468248825433&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0Zg9Jrjrg5vH12t8VbeNVDeDnjsygUC8S4zuXRgFV9x5ciCnpsbsARZFeMkjvsLbil).*
 
 ![](01.jpg)
 ![](02.jpg)

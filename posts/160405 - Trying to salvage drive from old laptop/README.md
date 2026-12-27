@@ -4,6 +4,6 @@
 
 Trying to salvage drive from old laptop.  Wow.  No wireless....
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103899392972123&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02H6sjwdnF9J3WwUcCcAzz5QZNhPWk7xQv2cfKBPpCjXhhvoJG6veHR4YcmwSnwUybl).*
 
 ![](01.jpg)

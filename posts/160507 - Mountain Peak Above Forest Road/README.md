@@ -2,6 +2,6 @@
 
 # Mountain Peak Above Forest Road
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103969523430123&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02Hnjk6qu5qiH2L4UrrSM5aaKXLLXqUsKwKH8Lm8GFebfpyUug2ELwudF6pjdhrUHXl).*
 
 ![](01.jpg)
