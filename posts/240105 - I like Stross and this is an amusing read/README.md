@@ -7,3 +7,5 @@ I like Stross and this is an amusing read.  This is a take on sci fi but not the
 Adjusted slightly --- "We built the space elevator as described in The Fountains of Paradise.  Now the entire solar system is open for exploration!"
 
 https://www.antipope.org/charlie/blog-static/2023/11/dont-create-the-torment-nexus.html
+
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0d8YYJdo7ePkztcbY1hXVjC1bDFNePTycr5SejkF14xac5jYXwqBg5bBQca9SKA4Yl).*

@@ -4,6 +4,6 @@
 
 Just an artichoke in our garden…
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10110938345494843&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid023vd75N9QR1ziERvG7voGyTefgTdGyVUJZfjt546dw2GQyokANacCeNh3KecpWCuDl).*
 
 ![](01.jpg)

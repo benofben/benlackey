@@ -7,6 +7,6 @@ I'll have a house available on #Alki in #Seattle 10/1/24. This is a few hundred 
 More detail here:
 https://github.com/benofben/properties/blob/master/3019%2063rd/README.md
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10111065604806163&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02oomKLYF64svDDxwuek2Ui2VDDJAyqj4GXdy9iWkhbkFbMPDMP9PjpB6fzXqBEJfQl).*
 
 ![](01.jpg)

@@ -18,3 +18,5 @@ To me that sounds like exactly the sort of conservatism one would expect The Her
 If you're curious, you can flip through the full tome here:
 
 <https://static.project2025.org/2025_MandateForLeadership_FULL.pdf>
+
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02KYxWyJh2xHzuyCQ1FmAGkQaCt49pB1S7cx3mH964WhQA2xasinokEUoo54TpUtAXl).*

@@ -15,3 +15,5 @@ And because, why not..
 - Frank Herbert, Dune
 
 <https://www.goodreads.com/quotes/339261-i-mean-they-say-you-die-twice-one-time-when>
+
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02BRPW2BkCFj8fud6RHwGKUNvWEoRSGF9WK37EcM57uB7WbGWNsP4ugvvipica5hvdl).*

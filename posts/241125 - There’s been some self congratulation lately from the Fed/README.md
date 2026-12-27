@@ -17,3 +17,5 @@ I didn’t quite believe it when he said a 12 pack of Bounty costs $42.  While I
 https://www.officedepot.com/a/products/7217871/Bounty-Select-A-Size-2-Ply
 
 My guess is the CPI is just made up of things that we don’t buy.  So, "real" inflation, that we actually experience, is probably much higher than 2.6%.
+
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02PtgpLTMYr1XYtHg4z9prWkwGDLTDVcnW2uGrs6yMsUnsBWKbRitZWweTiN6B7YSwl).*

@@ -4,6 +4,6 @@
 
 Who do I vote for if I care about preserving access to public lands?
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10110951273247523&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid06PFdvWNL8xH5FZhpNTBCe9Spbhuw4PzEwRwW7dx1ny8atTLD9pS4aeyTH9eVyo7jl).*
 
 ![](01.jpg)

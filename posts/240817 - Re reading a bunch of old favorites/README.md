@@ -9,3 +9,5 @@ I read this in 2nd or 3rd grade.  It made me want to hurry up and be old enough 
 Just ordered this since my copy wandered off. https://www.amazon.com/Cathedral-Bazaar-Musings-Accidental-Revolutionary/dp/0596001088/
 
 A friend recommended this which strikes me as "all I have is a hammer" (crypto) so I'm going to hit everything with it.  Interesting nonetheless. https://www.amazon.com/Read-Write-Own-Building-Internet/dp/0593731387
+
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02kaUBpxsbutiRaGpkDiDo46uPr3crwa5W24FFHNxRSvRQFaFaUChHkJ7LmoczPeLol).*

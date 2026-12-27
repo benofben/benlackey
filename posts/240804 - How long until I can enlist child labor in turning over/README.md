@@ -4,7 +4,7 @@
 
 How long until I can enlist child labor in turning over the rentals?
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10110956594922843&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02KTc9DNi5TpXfunfX8rp2W2EamYcYJ1mASBXhBDBhCWFfX5N5Mp4caYaKcLG4ZnnQl).*
 
 ![](01.jpg)
 ![](02.jpg)

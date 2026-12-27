@@ -28,7 +28,7 @@ Some pictures attached, including one of me and my son.  I hope he gets to enjoy
 
 -Ben
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10111427956166133&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02nUmiTf9yZspLf1MHzMLxnFgchkFdVDEvjZEcKfnHNCojSzpaYDikNFHZhZMDdauUl).*
 
 ![](01.jpg)
 ![](02.jpg)
