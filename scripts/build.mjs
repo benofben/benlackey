@@ -1065,6 +1065,21 @@ a:hover {
   color: var(--text-muted);
 }
 
+.feed-scroll-status {
+  margin-top: 24px;
+  text-align: center;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+}
+
+.feed-scroll-status[hidden] {
+  display: none;
+}
+
+.feed-sentinel {
+  height: 1px;
+}
+
 .year-nav {
   display: flex;
   flex-wrap: wrap;
@@ -1437,7 +1452,80 @@ const CLIENT_JS = `(() => {
   const resultsEl = document.getElementById('searchResults');
   const feedListEl = document.getElementById('feedList');
   const paginationEl = document.getElementById('feedPagination');
+  const scrollStatusEl = document.getElementById('feedScrollStatus');
+  const sentinelEl = document.getElementById('feedSentinel');
   const archiveWrapEl = document.getElementById('archiveWrap');
+  let infiniteScrollActive = false;
+
+  // Endless scroll on feed pages (progressively enhances static /page/N/ pagination)
+  if (feedListEl && sentinelEl && 'IntersectionObserver' in window) {
+    const startPage = parseInt(feedListEl.dataset.page || '1', 10);
+    const totalPages = parseInt(feedListEl.dataset.totalPages || '1', 10);
+    let nextPage = startPage + 1;
+    let loading = false;
+
+    if (totalPages > startPage) {
+      infiniteScrollActive = true;
+      if (paginationEl) paginationEl.hidden = true;
+
+      async function loadNextPage() {
+        if (loading || nextPage > totalPages || feedListEl.hidden) return;
+        loading = true;
+        if (scrollStatusEl) {
+          scrollStatusEl.hidden = false;
+          scrollStatusEl.textContent = 'Loading older posts\u2026';
+        }
+        try {
+          const res = await fetch('/page/' + nextPage + '/');
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          const html = await res.text();
+          const doc = new DOMParser().parseFromString(html, 'text/html');
+          const newCards = doc.querySelectorAll('#feedList > .feed-card');
+          const frag = document.createDocumentFragment();
+          newCards.forEach((card) => frag.appendChild(document.importNode(card, true)));
+          feedListEl.appendChild(frag);
+          nextPage += 1;
+
+          if (nextPage > totalPages) {
+            observer.disconnect();
+            if (scrollStatusEl) {
+              scrollStatusEl.hidden = false;
+              scrollStatusEl.textContent = 'End of feed';
+            }
+          } else if (scrollStatusEl) {
+            scrollStatusEl.hidden = true;
+          }
+        } catch (err) {
+          if (scrollStatusEl) {
+            scrollStatusEl.hidden = false;
+            scrollStatusEl.innerHTML =
+              '<button type="button" class="btn" id="feedLoadMoreBtn">Load older posts</button>';
+            const retryBtn = document.getElementById('feedLoadMoreBtn');
+            if (retryBtn) retryBtn.addEventListener('click', loadNextPage, { once: true });
+          }
+        } finally {
+          loading = false;
+          // If sentinel is still within view after appending, keep filling
+          if (nextPage <= totalPages && !feedListEl.hidden) {
+            const rect = sentinelEl.getBoundingClientRect();
+            if (rect.top <= window.innerHeight + 800) {
+              loadNextPage();
+            }
+          }
+        }
+      }
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          if (entries.some((e) => e.isIntersecting)) {
+            loadNextPage();
+          }
+        },
+        { rootMargin: '800px 0px' }
+      );
+      observer.observe(sentinelEl);
+    }
+  }
 
   if (input && resultsEl) {
     let indexPromise = null;
@@ -1473,7 +1561,8 @@ const CLIENT_JS = `(() => {
         resultsEl.hidden = true;
         resultsEl.innerHTML = '';
         if (feedListEl) feedListEl.hidden = false;
-        if (paginationEl) paginationEl.hidden = false;
+        if (paginationEl) paginationEl.hidden = infiniteScrollActive;
+        if (scrollStatusEl && scrollStatusEl.textContent) scrollStatusEl.hidden = false;
         if (archiveWrapEl) archiveWrapEl.hidden = false;
         return;
       }
@@ -1497,6 +1586,7 @@ const CLIENT_JS = `(() => {
 
       if (feedListEl) feedListEl.hidden = true;
       if (paginationEl) paginationEl.hidden = true;
+      if (scrollStatusEl) scrollStatusEl.hidden = true;
       if (archiveWrapEl) archiveWrapEl.hidden = true;
       resultsEl.hidden = false;
 
@@ -1737,9 +1827,12 @@ function renderFeedPage(pagePosts, totalPosts, pageNum, totalPages, identity) {
 
     <div id="searchResults" class="search-results" hidden></div>
 
-    <div id="feedList" class="feed-list">
+    <div id="feedList" class="feed-list" data-page="${pageNum}" data-total-pages="${totalPages}">
       ${cards}
     </div>
+
+    <div id="feedScrollStatus" class="feed-scroll-status" hidden></div>
+    <div id="feedSentinel" class="feed-sentinel" aria-hidden="true"></div>
 
     ${pagination}
   </div>`;
