@@ -2,7 +2,7 @@
 
 # Purple Grapes in Tasting Cups
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106339533640663&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0Mu9LEVPFuGSyBUvxieGDu7LuCtidjQJnBrsk7NPcd4gVbyYes5MmQeYeD45jLFqzl).*
 
 ![](01.jpg)
 ![](02.jpg)

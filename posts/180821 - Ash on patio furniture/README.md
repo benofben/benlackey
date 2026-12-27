@@ -4,6 +4,6 @@
 
 Ash on patio furniture
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106378075542383&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02DuYekwdoYJjbLN531ZfS324isJMsyJ7e6A8G42LuYyav8RbiHKJ8u4vrU1EPuKcWl).*
 
 ![](01.jpg)

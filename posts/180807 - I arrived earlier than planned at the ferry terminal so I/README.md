@@ -6,7 +6,7 @@ I arrived earlier than planned at the ferry terminal so I took the slow ferry.  
 
 This is an interesting read on the ferry plans, including Kingston. http://www.kitsaptransit.com/uploads/pdf/pof-presentation-10-25-16.pdf
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106345667119123&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0TP489Dn6YbixbmQBBMbD8awrDz3SeLwaxiCNDhDDJebYKVUhkixqyeNhryD2gSbml).*
 
 ![](01.jpg)
 ![](02.jpg)

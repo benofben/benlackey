@@ -2,7 +2,7 @@
 
 # Weathered Sandstone Rock Cliff
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106129328872703&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0kaac7dAe7cp8H7j2ULG57BzDPm7cae8KoZDyxNVqU2pFC2QtumDZV3LQn65bjCLLl).*
 
 ![](01.jpg)
 ![](02.jpg)

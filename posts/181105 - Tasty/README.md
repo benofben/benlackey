@@ -4,7 +4,7 @@
 
 Tasty.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106537975451683&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0rQautt57RBKrieBwRTdrN6AUx89U1Kaobu3Wbz4Jbs5MuQGajsj2rbt2E2TjdQMgl).*
 
 ![](01.jpg)
 ![](02.jpg)

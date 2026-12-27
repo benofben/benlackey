@@ -4,6 +4,6 @@
 
 Found a spot in the sun...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106447735672923&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid024bPjyK5PzCchGxRxc7hhU53sjjP9gUKozutZABNodYXCmWFb3nXo5SBzL2kKxCUAl).*
 
 ![](01.jpg)

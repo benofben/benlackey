@@ -4,7 +4,7 @@
 
 Wandering around Narita...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106546105309383&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02jvTv3fs8gTVaGkfvJjmfnBdUHhKwpLmVBZDp55MrYC9pcgbvxeuXsrPHzwaBNhuFl).*
 
 ![](01.jpg)
 ![](02.jpg)

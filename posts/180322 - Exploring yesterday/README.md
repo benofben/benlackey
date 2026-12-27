@@ -6,7 +6,7 @@ Exploring yesterday.
 
 <video controls preload="metadata" src="video-01.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106040028386593&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0YMojiJwJzaFqSBEqGWD6fm4fKyUHFeFN1n4Qr2ZGH2JXKQzpZ41VkotfNDdJEoE4l).*
 
 ![](01.jpg)
 ![](02.jpg)

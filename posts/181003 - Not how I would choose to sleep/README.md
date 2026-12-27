@@ -4,6 +4,6 @@
 
 Not how I would choose to sleep... These guys become invertebrates when tired.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106468800249343&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0XSjKfp8qojLYzY4gbQNW2doP2kJt9WXD6GJx349gccffPHXWUqKXeNp5YvDnzwA1l).*
 
 ![](01.jpg)

@@ -2,7 +2,7 @@
 
 # Golden Fried Empanadas
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106188500826633&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02gndUEzbH7Azh5Xs4aVBBdyH5Npzw78QooUdUNUZ77XffXXuPtuAc4A1CRrzgSiUil).*
 
 ![](01.jpg)
 ![](02.jpg)

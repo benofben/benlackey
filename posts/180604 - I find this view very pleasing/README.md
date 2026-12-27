@@ -4,6 +4,6 @@
 
 I find this view very pleasing.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106205016943203&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02UBU6N8e9fuAPpQ3SJWrH9jKSgkkyzwfdwWRupMgoW71ADtEQP6CaGraSk5Q6rm7Vl).*
 
 ![](01.jpg)

@@ -2,7 +2,7 @@
 
 # Fried Fritters With Sauce
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106188476879623&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid08YjbL8vGzag8tKFtsp2kYLbaojGVvpGYyqiocNGiq7s3JZ2tb51xfypYBNxo1oy5l).*
 
 ![](01.jpg)
 ![](02.jpg)

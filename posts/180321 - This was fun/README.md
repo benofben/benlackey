@@ -6,7 +6,7 @@ This was fun.
 
 <video controls preload="metadata" src="video-01.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106036321465293&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid036gwdZfCPq66Ju1qSjifEigNa2Rc1n8DRpmTiJMx1rhyMwh5zGEj3AkAP2cD2VmAal).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -2,7 +2,7 @@
 
 # Key West Chickens Sign
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106181980498423&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02hLQk5Cro6i2j5FrLbeMk6Uguw628ZvunPvqWWHBMpm8CV1Bcr8abK7CoB6o5R7dPl).*
 
 ![](01.jpg)
 ![](02.jpg)

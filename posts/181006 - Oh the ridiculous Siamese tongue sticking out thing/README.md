@@ -4,7 +4,7 @@
 
 Oh the ridiculous Siamese tongue sticking out thing...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106475280477913&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0bx52ioDXPrFiFqSjVgL3wPhxioW3FRDanzkbkczSeUstiWod4EYEp4VbaBoCae5Sl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,6 +4,6 @@
 
 This was good.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106196645190263&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02Jovsagxw1ubFEctTFoQs9QLRBdbJS522dubXzH3kiaCFvZiVGEiRJufVPSryZ3YUl).*
 
 ![](01.jpg)

@@ -4,6 +4,6 @@
 
 Inspecting the aftermath
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106322757594993&set=a.10102263586206993).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0ZugkKsSjCmDiJr5xKafJyHXyyqdf2rfY2WwMhNBJ2FkMr4dh4e57yy9KKn9aDkUVl).*
 
 ![](01.jpg)

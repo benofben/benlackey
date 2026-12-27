@@ -4,7 +4,7 @@
 
 No nut cracker - crab cracker
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106637109750753&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0ddp8LBhpHamFA5sQWX6q9PgL3bJBRf9t2QNgxQAyU8N5XgQA1oHp86rJpsjDogrdl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,7 +4,7 @@
 
 20 miles of dirt road from Roseburg to Coos Bay
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106324250627943&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid036mRLFy99td7yBzdvkyJAQV3MmitWSgBdtFVfB75GtcuC5MvFMXqznMouMKLZ5upWl).*
 
 ![](01.jpg)
 ![](02.jpg)

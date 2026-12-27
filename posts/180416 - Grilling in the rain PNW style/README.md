@@ -4,6 +4,6 @@
 
 Grilling in the rain PNW style...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106105905403523&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid035LRMKwYSLGvoiuWthxKg2dT9Dy2pwozR37jUvaQWNQrwj8hMgWFimNnfuiCUAeK6l).*
 
 ![](01.jpg)

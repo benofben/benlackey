@@ -4,6 +4,6 @@
 
 Suspiciously quiet.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106445320173603&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0dS21Z4Z4BcA3kXifMBRQ75qt46e43pGB7GhjTvtRcnBNZnE4qF3WKuCNVm8cSdrcl).*
 
 ![](01.jpg)

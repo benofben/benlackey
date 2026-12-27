@@ -2,7 +2,7 @@
 
 # Signed Pizza Parchment Paper
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106297252657093&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0RaKe2rzEEt9UJweLNYWWcQnggoQcN2LmDoyfDCVSpa6jyHxvPpMpxuwYLmmPECp6l).*
 
 ![](01.jpg)
 ![](02.jpg)

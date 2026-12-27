@@ -4,6 +4,6 @@
 
 The Waldorf does lattes in nice teacups.  Of course.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105843593748183&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02XsC7wzJCL3jSQx6cVt51TaNMvns6u3vF6RUsLNBSX4MeAzpZXtWNHRwE7mupsgCSl).*
 
 ![](01.jpg)

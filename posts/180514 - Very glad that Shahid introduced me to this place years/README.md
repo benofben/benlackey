@@ -4,7 +4,7 @@
 
 Very glad that Shahid introduced me to this place years ago...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106161000257993&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid032cwUkvrXTiYvp7ewqUyXUoQwzaYPBakwLA2Vc7TVdZYtYDp9mowjpoikVNCXUM1sl).*
 
 ![](01.jpg)
 ![](02.jpg)

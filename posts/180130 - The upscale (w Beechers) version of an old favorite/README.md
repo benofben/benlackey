@@ -4,7 +4,7 @@
 
 The upscale (w Beechers) version of an old favorite...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105907111962173&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02czTkWR3dWnTRMq4RCPLhFrpdp4pongTfxskkzSmXCWYcUsDFZLYgbnE4uvkmQUmDl).*
 
 ![](01.jpg)
 ![](02.jpg)

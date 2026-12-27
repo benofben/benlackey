@@ -4,7 +4,7 @@
 
 Wynoochee Falls and berries
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106341711426363&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0tRf8puWQnjGsUH5dxqrNywbXTduvTTF2FmuYsgun2JSVH89Q8RWaKuAyZrZo2NbKl).*
 
 ![](01.jpg)
 ![](02.jpg)

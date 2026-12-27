@@ -6,6 +6,6 @@ You know, I once knew a carrot like you.  It had a luscious top that was three f
 
 This seems folksy ^^^
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106212768479063&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02di56nsEs4ZQXekuWcgDgDh7fgwQ8vvDs6cCiGi2nF6fSgMnHewstz6woDJ5GV2Hul).*
 
 ![](01.jpg)

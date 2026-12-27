@@ -4,7 +4,7 @@
 
 New bikes!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106173216756033&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0GvikFF8U5VyyHv4XKZT8wDspypz8jr1pKc1N9r1avCmNHXwGWj7g64e6dn1Y3PWol).*
 
 ![](01.jpg)
 ![](02.jpg)

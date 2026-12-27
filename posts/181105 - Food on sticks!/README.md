@@ -4,7 +4,7 @@
 
 Food on sticks!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106536171955903&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid034ZeMp5jwYBE2o6MEHK1c3ofpUbKy1zrj3fh4n5PSZYagKJMF1Nh4NvtAVPh14VUTl).*
 
 ![](01.jpg)
 ![](02.jpg)

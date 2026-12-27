@@ -4,6 +4,6 @@
 
 Leftover brisket...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106235871979463&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02MUF43pmNxs6Dn4KGmfLnu7X2J5tKwttJYgThGdKY5v1MBp3JPtP1GuADasEkAup1l).*
 
 ![](01.jpg)

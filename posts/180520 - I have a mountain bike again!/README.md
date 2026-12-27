@@ -4,6 +4,6 @@
 
 I have a mountain bike again!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106173008692993&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0ZA15CoYsrc3Aq7YtKMW5YYudJg1TU3Pe2nbxvxRxG5oFnc8vsgydJh6atbjfoAFkl).*
 
 ![](01.jpg)

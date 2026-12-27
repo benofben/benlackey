@@ -4,6 +4,6 @@
 
 I really like this thing.  About to flip the stem.  Derailleurs aren’t tuned and the front wasn’t even straight.  Nice to fiddle with though...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105889236554633&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0PNYfayb1tJ219KX1vEugxGofnADk6DoZYriV69XvRCaDeRvYZAtc9mdCMrZQRin8l).*
 
 ![](01.jpg)

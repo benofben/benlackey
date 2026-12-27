@@ -4,6 +4,6 @@
 
 Nice addition to the neighborhood.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106263614887453&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0obeHKGNGSyGrBzt9XHqw8b7nvEwRH3LgWKVjWo9NjUc7Bq4bTvEsg9WGBxA8oUexl).*
 
 ![](01.jpg)

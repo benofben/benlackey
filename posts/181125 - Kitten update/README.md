@@ -4,7 +4,7 @@
 
 Kitten update
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106577487858503&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0uQLaW6DScV8LB4ytKA4M4ocsBpnydS4xQVJKh5HJpvfLFn8MX6eAKNDasaoFVTZ3l).*
 
 ![](01.jpg)
 ![](02.jpg)

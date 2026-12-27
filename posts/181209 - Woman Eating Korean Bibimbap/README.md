@@ -2,7 +2,7 @@
 
 # Woman Eating Korean Bibimbap
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106606961667753&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0W4ThJrQVTRPrsbNrU1ubpbdA6x3AwqEtHJ13qCrDynSGjDdHFtUo3Ge89oMZBujql).*
 
 ![](01.jpg)
 ![](02.jpg)

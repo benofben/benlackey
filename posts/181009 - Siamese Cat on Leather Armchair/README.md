@@ -2,6 +2,6 @@
 
 # Siamese Cat on Leather Armchair
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106482111124243&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02z4CHwfGPBYY3UdHkJYCP3qx6SRHGdzyzP66DkNzdyymgQFYmhCGLeC3J8s37QJsNl).*
 
 ![](01.jpg)

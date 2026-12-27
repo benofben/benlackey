@@ -2,6 +2,6 @@
 
 # Siamese Cats in Yellow Bed
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106568712050293&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02JZWjchhadbWFdjmM5gj58P39EGbKddPDwCpnBJuWZ8ShPJSj6vcM6qeVZXK5xtDKl).*
 
 ![](01.jpg)

@@ -4,6 +4,6 @@
 
 This is my 2nd time buying a car in a random town on the Atlantic coast.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106124177126843&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02EyU8ora1vmtaB7z8gGkthebnmUQ9qzz5xosX7FQK14SFGTmYUrGh4dqA7GVojw25l).*
 
 ![](01.jpg)

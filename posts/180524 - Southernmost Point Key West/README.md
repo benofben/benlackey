@@ -2,6 +2,6 @@
 
 # Southernmost Point Key West
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106181271773713&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0saWkZhsq2E6B1VX7njQLuXm4fyvNZn55DhWtYFD3Y1RTGV5wnruVcZbfybqrLu9ql).*
 
 ![](01.jpg)

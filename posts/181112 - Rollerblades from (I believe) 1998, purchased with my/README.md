@@ -4,7 +4,7 @@
 
 Rollerblades from (I believe) 1998, purchased with my first paycheck.  Still fun. Not very good at it anymore...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106551493157093&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02HWuGADpfPNGvDdYiGvyPFM1sf8HM6d5Dq5fNgCKFzbdyn4yvcwjUms31GdsZQaowl).*
 
 ![](01.jpg)
 ![](02.jpg)

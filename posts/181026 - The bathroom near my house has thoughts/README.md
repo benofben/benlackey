@@ -4,7 +4,7 @@
 
 The bathroom near my house has thoughts.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106516317718953&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02hAgyZw3kdo3WK8ZfyXH7zuEKth48jY4uoT1GgQ2vnW6siJeAroQV7TZ2KJvU8r9Yl).*
 
 ![](01.jpg)
 ![](02.jpg)

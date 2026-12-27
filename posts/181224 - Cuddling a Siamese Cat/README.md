@@ -2,6 +2,6 @@
 
 # Cuddling a Siamese Cat
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106639283519503&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02pjw6eJEQNsLqp6qpBrrJNLeMj9h1VFC7A9Ak54dpvGb922kUvTPmitJ5b6heXuGvl).*
 
 ![](01.jpg)

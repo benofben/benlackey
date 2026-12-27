@@ -2,7 +2,7 @@
 
 # Man Eating at Counter
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106540480860823&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02UkLgb8pK7GTbexortx8FvBtiDeaz8NKnCqvc5gC9JTMNGGxHpeE3SLdoGBLWyyxFl).*
 
 ![](01.jpg)
 ![](02.jpg)

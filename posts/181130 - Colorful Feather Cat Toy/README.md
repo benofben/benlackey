@@ -2,7 +2,7 @@
 
 # Colorful Feather Cat Toy
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106588853656353&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0226ucXBZZkcBt6AXKL4EJPpPuV1no6wQNmvjUjuQNL3L3fXz3p5z3axzeNMNb8hozl).*
 
 ![](01.jpg)
 ![](02.jpg)

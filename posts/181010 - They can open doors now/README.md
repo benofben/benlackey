@@ -4,6 +4,6 @@
 
 They can open doors now.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106483211214653&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0HDRrP1xtHCVdCThZv1K3pC9dvUseF9PcnGDDustN71vjTRAeyqs3yM6kdS1qSRZ9l).*
 
 ![](01.jpg)

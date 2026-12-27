@@ -4,6 +4,6 @@
 
 I forgot how fun automatic car washes are.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106316442021453&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02pZffE1eVGeyrwkifPDZYK9GDgwKKFiN6iscMkMCPi2Q1mFGHUWJs9P65F54iAbQfl).*
 
 ![](01.jpg)

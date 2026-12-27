@@ -4,6 +4,6 @@
 
 This has a lot of wine in it.  It’s really good.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106017986024663&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02mxQqUYyjKTbWuZXB96dmx8uQSJk19vEdfaBXiqUqLWZUd3MnFFKACuRrB3rKKU8yl).*
 
 ![](01.jpg)

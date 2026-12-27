@@ -2,7 +2,7 @@
 
 # Posing With Bronze Statue
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106184404390923&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0Zp7jEmbKhMLSRHP267csZCiooRsB9HdyoBsu9XKULtNec8kfDT3133Mzz2ahvXbdl).*
 
 ![](01.jpg)
 ![](02.jpg)

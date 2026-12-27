@@ -4,7 +4,7 @@
 
 Trying all the snacks — this crepe thing is pretty tasty too and it actually came with fresh cabbage.  Fresh veggies seems rare.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105843658253913&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0kDB5efbiK7VakFYdF5FwNiKCwHBtYjgujnizhUrdhmSY5L1PZYh17XKV8H4dNE7Fl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -2,7 +2,7 @@
 
 # Restaurant Seafood Feast Spread
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106184785861453&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0K3FgKQJVsFzwbccEAUVaAc4jKZdkvgeAk6Gxpc3FeQYfvo8DgztTxp7AugWoYevNl).*
 
 ![](01.jpg)
 ![](02.jpg)

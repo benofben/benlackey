@@ -4,6 +4,6 @@
 
 Just another day in the neighborhood.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106105160221873&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid036iuftYRSNynPq9gdnSyEhzdvZiEXPjAk58BKm1zMNhQQrK6e1L6MVVC9R6QUtYyLl).*
 
 ![](01.jpg)

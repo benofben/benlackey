@@ -2,7 +2,7 @@
 
 # Driftwood on Misty Lake
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106259494494753&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0iBtBxEes5v38myYFymfvdt34rxUoYdz3PTqErHAXSjrJEMhzmLcRyPC2ksSXtoPjl).*
 
 ![](01.jpg)
 ![](02.jpg)

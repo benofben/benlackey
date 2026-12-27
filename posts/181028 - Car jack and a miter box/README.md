@@ -4,6 +4,6 @@
 
 Car jack and a miter box...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106520718230293&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02965UAKGXquXzxm9Rpgewc9kz41BZohLrdgi6fsRCcZcJEPWpkQyQ5svD4hzUdTFKl).*
 
 ![](01.jpg)

@@ -4,7 +4,7 @@
 
 Back home....
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105969294173523&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0wqSM5wLG4sR7dxjjfhGoLpgYUKpz9ZeDhqSnhZG9g9FX7MdxcARnx9TYe5YGMM9el).*
 
 ![](01.jpg)
 ![](02.jpg)

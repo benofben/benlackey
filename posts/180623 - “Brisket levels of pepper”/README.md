@@ -4,7 +4,7 @@
 
 “Brisket levels of pepper”
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106247292143363&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02ukYLrMwavtq4MxetErhk1pEM8tpuKNEs4NfaaVxXZHY1zNKzP6qD8iPV9xVi1k4ql).*
 
 ![](01.jpg)
 ![](02.jpg)

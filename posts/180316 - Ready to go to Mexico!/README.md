@@ -4,6 +4,6 @@
 
 Ready to go to Mexico!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106024238903843&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid025A9zp7VnVpNktQVFFi9Qbu39t11qzdm47FQDVHQLWTbP783kD7t4hGudWZNks6hTl).*
 
 ![](01.jpg)

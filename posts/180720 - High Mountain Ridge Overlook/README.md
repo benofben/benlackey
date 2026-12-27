@@ -2,7 +2,7 @@
 
 # High Mountain Ridge Overlook
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106306721925603&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02ixspCWhr9BPFc8W7Q4CZMjj1tFh3N3gnCZqfqR3CrL8FCBgUHyGwofEtCrF5tTcvl).*
 
 ![](01.jpg)
 ![](02.jpg)

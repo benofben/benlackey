@@ -4,7 +4,7 @@
 
 Evening industrial explorations
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106560176086433&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02Ao2DYhRF7C3YG7UvBMcnZrqBRczQuuXdvcNeVLotbjSJLVPnGDWca8jUjj2rNYxRl).*
 
 ![](01.jpg)
 ![](02.jpg)

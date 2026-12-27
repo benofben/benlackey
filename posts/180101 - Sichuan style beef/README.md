@@ -4,6 +4,6 @@
 
 Sichuan style beef. Lots of numbing peppercorns...  pretty tasty.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105827566252413&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid028mWf5rxr26ZbYD7D4ruQzgevj61sWWqrNrPaJqTRDh4VJew39vTNoGWQJLMfMZAol).*
 
 ![](01.jpg)

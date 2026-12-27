@@ -2,7 +2,7 @@
 
 # Cats Exploring Stacked Moving Boxes
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106486372863683&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid06HTuCXjB6SsiwTETmTW5SnpRAydNUj4EE1LVG1HPbxrw5AHR5NWJydxv5wnGX9jpl).*
 
 ![](01.jpg)
 ![](02.jpg)

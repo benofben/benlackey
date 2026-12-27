@@ -4,7 +4,7 @@
 
 Purr purr purr
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106471864159243&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02y2EpnPv7WP4wzrWpG7eSXbTMBsUpX5gxqMgrcLQkaaKmBgaFT8t7pF6caRQhxYStl).*
 
 ![](01.jpg)
 ![](02.jpg)

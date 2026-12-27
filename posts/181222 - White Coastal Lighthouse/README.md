@@ -2,7 +2,7 @@
 
 # White Coastal Lighthouse
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106634759395883&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0PR4KxQJjQAj6kdvPyzWhAokpwmDxyvkWsi4SbRmbEYfua66xjFr9KT8xq99Kwtasl).*
 
 ![](01.jpg)
 ![](02.jpg)

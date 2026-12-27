@@ -2,7 +2,7 @@
 
 # Tall Waterfall on Mossy Cliff
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106322211669033&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0Tzz6X8j3pa5THgSb6Lt7KcLPaBMp4YrLfhF2UBevGPG451Y2kJdNtZmj1ukdHzSJl).*
 
 ![](01.jpg)
 ![](02.jpg)

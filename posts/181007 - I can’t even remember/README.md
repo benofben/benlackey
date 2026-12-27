@@ -4,6 +4,6 @@
 
 I can’t even remember... which way is your painting supposed to go Linda?
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106477828361933&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02VJLdBkbNxgd1ym8eCRypjHfpuWygBebEo3QGPEdcgZ1AZVUnrDZeFFs2obDEps5tl).*
 
 ![](01.jpg)

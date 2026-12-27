@@ -4,7 +4,7 @@
 
 New toy is cool.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106125433753553&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid021Dgsz8bGM34o58U3j8DHvBHaG2AsNHmxgTDZUcGXinzZNvjLJ2aFcYxXjy2dVfaFl).*
 
 ![](01.jpg)
 ![](02.jpg)

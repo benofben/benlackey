@@ -2,6 +2,6 @@
 
 # Tower Lanes Bowling Sign
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106103697727723&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02JSJgMKtTMqzhVyr1MC3TzeVvpK4ik73SR2nvZeaz2ikWoauKha9ea1kk9PZNES2tl).*
 
 ![](01.jpg)

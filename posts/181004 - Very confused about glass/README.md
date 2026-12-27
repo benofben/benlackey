@@ -4,6 +4,6 @@
 
 Very confused about glass.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106471878265973&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0esnMbk5J5m9BEH6SzDytUUMJJE1dv66uErRgKXLP4oqpMCrd8kQUqUGyd87ePYHwl).*
 
 ![](01.jpg)

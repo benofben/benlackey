@@ -4,7 +4,7 @@
 
 All full of curry now and ready to sleep for 12 hours...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106533964379903&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid08TAaF34sVAFeYpGa8cCb7jsvBkAJgRtm1mjjsxVkQsUA2XqS8uYpbKfSZfjdD8Pel).*
 
 ![](01.jpg)
 ![](02.jpg)

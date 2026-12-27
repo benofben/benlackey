@@ -4,6 +4,6 @@
 
 See you next time Boulder!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105960360751173&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0UB2qjnAKEK3zyZyM5J3K6eYoL5WvzBrFXEeC5FoPsYeNbZihJTDBz5LfYbuvmRTbl).*
 
 ![](01.jpg)

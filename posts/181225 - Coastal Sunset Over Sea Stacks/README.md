@@ -2,7 +2,7 @@
 
 # Coastal Sunset Over Sea Stacks
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106640885179763&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0UGAYjJdirwHVeWf2EPos9yM9h4fSfGkDrVZEk5oeAZy67Dm5ow4XCe3URepJiCbzl).*
 
 ![](01.jpg)
 ![](02.jpg)

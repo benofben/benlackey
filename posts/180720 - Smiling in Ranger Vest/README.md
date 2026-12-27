@@ -2,6 +2,6 @@
 
 # Smiling in Ranger Vest
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106306732664083&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid03APpWWNqri7QDoZEpvBy1bYvfscs67XNt5zhGcAwMqyfyud2mUJyw36uMjQ3ubDul).*
 
 ![](01.jpg)

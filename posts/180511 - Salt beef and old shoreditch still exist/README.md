@@ -4,7 +4,7 @@
 
 Salt beef and old shoreditch still exist.  The communist book store is now a hair salon.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106154088823563&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02h7rK3u4iLdiPnsGXcbfSZaVbQcV4mVKkSJ9K8pCzpXV197bX3sxUDj3TW2xE75iHl).*
 
 ![](01.jpg)
 ![](02.jpg)

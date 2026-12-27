@@ -4,6 +4,6 @@
 
 Today in truck things...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106265613841533&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0qVBVhn1KSfPRRMSgNeqv7TgfaSBBVoMyobQUmg5mPdBxNbM618f9FfywMDBqGP3el).*
 
 ![](01.jpg)

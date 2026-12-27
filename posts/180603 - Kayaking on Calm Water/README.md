@@ -2,7 +2,7 @@
 
 # Kayaking on Calm Water
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106202716508293&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0CLo17kMFVq6RFFoac3BnaqZ9DtkH4HvhhNvUJC5qzW9uJv3vg6iUNuEM53edVKAtl).*
 
 ![](01.jpg)
 ![](02.jpg)

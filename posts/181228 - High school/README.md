@@ -4,6 +4,6 @@
 
 High school?  Am I drinking a coke?  Weird...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106647688470913&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid021jinFs9HeeGWrkBbXQWFQ6m6osj6YzBxbu6EUFdTFRnDv6koyfTNdLbQH66x9xVKl).*
 
 ![](01.jpg)

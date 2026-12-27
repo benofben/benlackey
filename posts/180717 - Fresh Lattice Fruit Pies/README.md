@@ -2,7 +2,7 @@
 
 # Fresh Lattice Fruit Pies
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106300602992993&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02tRmSB8188EkRwr3PGkFbFNs6AVm1ev4d6XPmJAviuJpEppBY9ea4eCcXuEayhLxql).*
 
 ![](01.jpg)
 ![](02.jpg)

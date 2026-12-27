@@ -4,6 +4,6 @@
 
 Two additions to the skyline I hadn’t noticed before...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106392139972153&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0FfmWXry1vnHXFq6WDuWVb8oY9KjNpBg1yejEpZrzfnY6udab23bv9yeaBsfQ3v3Al).*
 
 ![](01.jpg)

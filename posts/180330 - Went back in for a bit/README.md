@@ -4,6 +4,6 @@
 
 Went back in for a bit.  Really good.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106067273297573&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02ccHwEWUUtp5VsBrPbrtmYmuZz5R2LyX3b9ZVguDFzgErYcvXTdS3XXY4zevEGurBl).*
 
 ![](01.jpg)

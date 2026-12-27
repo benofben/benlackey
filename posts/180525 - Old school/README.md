@@ -4,7 +4,7 @@
 
 Old school
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106183266810643&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02ESftrhja8PNRiRPLoZ9JJv9wpfCwNNwwfB6Z6Fpa6C4w8NNFzp6gFwLiDLXkgc6xl).*
 
 ![](01.jpg)
 ![](02.jpg)

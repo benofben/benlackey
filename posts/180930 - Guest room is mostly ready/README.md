@@ -4,7 +4,7 @@
 
 Guest room is mostly ready...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106463168665083&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0Wj6cCsNSgv2wEAC5BviDbvQkZb4PSF2T2Vaj1nxDkCaeaBWEwbFAkseRAJMqeBBl).*
 
 ![](01.jpg)
 ![](02.jpg)

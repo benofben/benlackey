@@ -4,6 +4,6 @@
 
 The creepiest statue ever.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106068970336693&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0AyQ2PB1zjZuf333kdT7hwpRwjLjsALwZCYo6dgzSL4gRKgGtH5hPa7Lp8NBh5qvjl).*
 
 ![](01.jpg)

@@ -4,6 +4,6 @@
 
 Who knew peas were mammals?
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106592777023893&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0EvX9WNTATAFdEYjJw14zHKShmVDQ78ekv3cvLz16A535CQHV4naZSbe5Q39SNKv7l).*
 
 ![](01.jpg)

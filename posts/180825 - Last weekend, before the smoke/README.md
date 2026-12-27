@@ -4,7 +4,7 @@
 
 Last weekend, before the smoke
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106385771170283&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02otTgoFhPzFHEDf2EVEj1kMSUguWHbyDU8oB6dgUtJWM2y5n59ni5zcXW75Md3Qwkl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -2,7 +2,7 @@
 
 # Casual Japanese Restaurant Table
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106546115269423&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0ZVLFPun61q1Ga6baTRPaPgn5xxTmAJXQZEFdDbQnomLDg6Xd48E8dg8DsdmjvuRHl).*
 
 ![](01.jpg)
 ![](02.jpg)

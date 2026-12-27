@@ -2,6 +2,6 @@
 
 # Latte and Book on Table
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106619953986043&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02N6ihLkVCstRRYR68toasLoamWbwhznqdpc1ejZZEnAYtu7Zc8LWQFbrd9LUehpB5l).*
 
 ![](01.jpg)

@@ -4,7 +4,7 @@
 
 Elk just hanging out downtown
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106638648207673&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0qrNJXrnVi6WxCnc3tk8mAVukqse3wqN44vAMzSh7SGU1pjJGLhrSp6UnSJaHy2d4l).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,6 +4,6 @@
 
 BBQ
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106232078416793&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02DK9MjsFhGRtX6ktvdk2nayZKp6p3drBaZdzE8cKvmHRj7artMjYRgkZyXiFT98EVl).*
 
 ![](01.jpg)

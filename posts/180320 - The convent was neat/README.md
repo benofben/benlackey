@@ -4,7 +4,7 @@
 
 The convent was neat.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106035359253573&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02juhYw1wcLrt4KkXWY18Gvf47RjGvbCr33xNABzXS3ryno3y6yHifHtcfExhe9PPJl).*
 
 ![](01.jpg)
 ![](02.jpg)

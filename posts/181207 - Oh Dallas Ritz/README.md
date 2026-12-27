@@ -4,6 +4,6 @@
 
 Oh Dallas Ritz... you are so over the top
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106602573985703&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0QFf4jpoYMyvL5CXaQZv58mFXfaxmZBMA5hSmwDh6eZHTnxrJ2DF1Zt7WMnQurDSYl).*
 
 ![](01.jpg)

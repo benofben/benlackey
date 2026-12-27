@@ -2,7 +2,7 @@
 
 # Two Siamese Cats Lounging
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106620622032273&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid028h9HmkmrtKiz7zMSGZb4JBq4GZTeRtbEDwtWiULFBaWYm92Gm4EQEfDd1o76cQUel).*
 
 ![](01.jpg)
 ![](02.jpg)

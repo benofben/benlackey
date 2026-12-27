@@ -4,7 +4,7 @@
 
 Made it to Cancun.  Now off to Tulum...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106026661104733&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02xJxXX2GQRXQsth2tcdfr3rh9r9xXxCm8F2gsAQg6Mmwoc4z9n8giC6XSeqz5xwnLl).*
 
 ![](01.jpg)
 ![](02.jpg)

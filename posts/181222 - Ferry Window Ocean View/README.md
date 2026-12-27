@@ -2,7 +2,7 @@
 
 # Ferry Window Ocean View
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106634199547823&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid036dEGYmY4GGF4AkhyYPUVvkdT8Aimv6nEV3SXWRJ6Yb2yWBJqGBMGjXgesFpFVqmgl).*
 
 ![](01.jpg)
 ![](02.jpg)

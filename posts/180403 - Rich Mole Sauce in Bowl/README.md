@@ -2,6 +2,6 @@
 
 # Rich Mole Sauce in Bowl
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106076019749613&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid05d2HtRhc9NdFudnT6W2rPahvggKMAzyoNhEaz78P8c8DWNSpduHNqgF91UyNnbYvl).*
 
 ![](01.jpg)

@@ -4,7 +4,7 @@
 
 Cap’n Jack’s Seafood Deli
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106324251650893&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid037158YY85n8PBpkK5Jm7diCkdoxqZDYeL6QBRztujuULBXDmHZDU998Yf8HtozVj9l).*
 
 ![](01.jpg)
 ![](02.jpg)

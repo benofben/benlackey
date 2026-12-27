@@ -4,6 +4,6 @@
 
 The tide is high.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106581142669233&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0hp3KxU4qa8RiahrFY3fLcvURDQiVWRZamK42LfKGewEDDhy8ewh38LzdiMhVqMVQl).*
 
 ![](01.jpg)

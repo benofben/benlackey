@@ -4,6 +4,6 @@
 
 Made it home.  Cleaned a ridiculous number of bugs off.  Not particularly aerodynamic...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106140113350523&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02BhszG2MGH4J1tBcJrwrDsVWhY4bHGajCednweZcsaiZcVNaqfh9WExDJNpQMHqXYl).*
 
 ![](01.jpg)

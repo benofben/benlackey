@@ -4,6 +4,6 @@
 
 Kitten selfie
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106467692279723&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0jzQ1JBwBXrMPSqX8vJd5kQFtBidwbij9oZ72jq3cEh8RnHSdPsSVnwT1jwDCWXDyl).*
 
 ![](01.jpg)

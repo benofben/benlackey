@@ -4,7 +4,7 @@
 
 Just got the photos back for the 1414 N Oakes house.  They look pretty good.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106264541111293&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid038ALxv9Q9p7eMfiUWDNMyEkB44jrMinyrEYb6VB8WxQo2PHFQe7NypBjfQBjNWFYFl).*
 
 ![](01.jpg)
 ![](02.jpg)

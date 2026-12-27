@@ -4,7 +4,7 @@
 
 This is the spot.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106468654626173&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0baEAj2dVtAnp6CVrAmW2Je4SoDQ3Ndq6snVGn2zUQHDLovufv4SFGQTQUDFqhvUul).*
 
 ![](01.jpg)
 ![](02.jpg)

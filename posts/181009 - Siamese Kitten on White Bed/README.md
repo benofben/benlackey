@@ -2,7 +2,7 @@
 
 # Siamese Kitten on White Bed
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106482236657673&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0kzpo6cicDHoMAQzqy9k8AubTgcRiRtntkVS98gvNfMDQMBTvKF81FGTw73nLMgHdl).*
 
 ![](01.jpg)
 ![](02.jpg)

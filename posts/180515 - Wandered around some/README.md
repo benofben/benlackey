@@ -4,7 +4,7 @@
 
 Wandered around some.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106163006771923&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0jerALgCRWms1r545A7bFTcL1TdSGmWLipe8Fe8wjbSCUTmKDXudQa8LMt5yqceFjl).*
 
 ![](01.jpg)
 ![](02.jpg)

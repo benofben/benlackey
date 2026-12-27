@@ -4,7 +4,7 @@
 
 Ride!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105901825790703&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid03CMrqPbtQUyE4ac3nXEu48yrfgyrrYxoZ2RDZi6QKZBFmuKAbQB7z4gije6fsqSHl).*
 
 ![](01.jpg)
 ![](02.jpg)

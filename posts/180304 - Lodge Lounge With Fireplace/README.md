@@ -2,6 +2,6 @@
 
 # Lodge Lounge With Fireplace
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105991455981083&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02ia3wkvKrGhbiDNc2tebTRrRxFHedvV1GNsWX19kbkKkJ4HGd6CzGmDS8aAnaJZuUl).*
 
 ![](01.jpg)

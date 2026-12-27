@@ -2,7 +2,7 @@
 
 # Alpine Lake and Mountain Peaks
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106306739525333&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid09Qs1UPyvxRF6wqJAUrctm4rMrLdE1MeUTDypKtAQabUb4neDHyZ7RDFMHQ5GFgzel).*
 
 ![](01.jpg)
 ![](02.jpg)

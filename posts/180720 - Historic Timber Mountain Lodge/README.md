@@ -2,7 +2,7 @@
 
 # Historic Timber Mountain Lodge
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106306718437593&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0zVXtDuGFzmVkMGBhggUZVuNWwdGVhFyVg88o1pVoB8Yje6FQGE4W6pzrAKKuGhxfl).*
 
 ![](01.jpg)
 ![](02.jpg)

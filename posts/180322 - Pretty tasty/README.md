@@ -4,7 +4,7 @@
 
 Pretty tasty.  30 pesos.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106040324403373&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02J8isihNjtei9jNzJNNdLKy2e2id3oqyaRrY4aLjgYXSA2fwYmSTa1U7MJBPjQTs2l).*
 
 ![](01.jpg)
 ![](02.jpg)

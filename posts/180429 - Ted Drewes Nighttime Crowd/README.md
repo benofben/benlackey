@@ -2,6 +2,6 @@
 
 # Ted Drewes Nighttime Crowd
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106131472466923&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02ReacVYXH1mWw22WjiWbgKz94bmh3naXp4wK29WwR3nTZgdtyhFUEpwCAGsje8fBJl).*
 
 ![](01.jpg)

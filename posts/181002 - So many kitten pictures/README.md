@@ -4,6 +4,6 @@
 
 So many kitten pictures.  So hard to use my office chair.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106467284047823&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02U7yQ7eVMxp5eLbGw2snsBFU4QettUD26mxNoSxqdmtGxRb5ZNxqHRCNGpH5yq8mEl).*
 
 ![](01.jpg)

@@ -2,6 +2,6 @@
 
 # Banana Leaf Wrapped Burrito
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106031263401693&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02FSE1bWUoNvZLfytbgf3BjHoFfYBRuEgrS8pxsRoNzFCb2UnYTXHQ4i7kmnAAcAmbl).*
 
 ![](01.jpg)

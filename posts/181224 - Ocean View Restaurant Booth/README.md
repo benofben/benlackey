@@ -2,7 +2,7 @@
 
 # Ocean View Restaurant Booth
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106638404625813&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid08Fv9pAL5s7gWA9CmnpwSWi6UGM6dvuduEzZsw9Je9iWB3byqGqWCzxhMTUbPBtexl).*
 
 ![](01.jpg)
 ![](02.jpg)

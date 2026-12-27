@@ -4,6 +4,6 @@
 
 New toy secured...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106460510631803&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0jSqRfcpKEYMxisR37cpJxryDw6sWzGRLCqWAqUuY21GHNykmy5W1CeridzwNfKaEl).*
 
 ![](01.jpg)

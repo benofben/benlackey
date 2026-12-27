@@ -2,7 +2,7 @@
 
 # Small Town Classic Car Show
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106415229315923&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0NvfSRi5L2K3xFQN2k7o4YDtSoN5FKsxSi2VA5VZ5cnDtzPwwNKkrBCiAmZmXWszQl).*
 
 ![](01.jpg)
 ![](02.jpg)

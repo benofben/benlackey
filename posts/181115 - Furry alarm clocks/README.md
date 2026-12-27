@@ -4,6 +4,6 @@
 
 Furry alarm clocks
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106556755581153&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0iFVDavZRikFrKGaEdpqT33pfomkpwCSWtB4QNxenQdGeDCkhr3mSeBrCB2TMMibrl).*
 
 ![](01.jpg)

@@ -4,6 +4,6 @@
 
 Dinner with Devin Coughlin
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105966474104963&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid033pWLAnyrzYCFUkM8pi8odounJEKhcCuyomWaoMwizT4VNSzGaRp5Dkr7KnNLB5ypl).*
 
 ![](01.jpg)

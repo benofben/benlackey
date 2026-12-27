@@ -4,6 +4,6 @@
 
 Deer Truffle
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106291260315793&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid036kDf3jqdgRYxE5E3YjmeWRw79iWkhVTyhyJUogxJAV8KC6Ng3gapWQT2iNZ6hhY5l).*
 
 ![](01.jpg)

@@ -4,6 +4,6 @@
 
 Doing truck things with my truck.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106263846079143&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0CwdaoAUFoic3SJDJLuv9vkZKeSPyquvfkK64QFAq1xyP79PzompVdTPTY6FGwFz4l).*
 
 ![](01.jpg)

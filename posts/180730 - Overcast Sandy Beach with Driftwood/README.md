@@ -2,7 +2,7 @@
 
 # Overcast Sandy Beach with Driftwood
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106329032869293&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02ihhLZ7A5FpETU6VaVbKQqnh2d7zqKvE1d5RNZx6Z61dUWD4eiaHF2x6cgA44f4QNl).*
 
 ![](01.jpg)
 ![](02.jpg)

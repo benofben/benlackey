@@ -2,6 +2,6 @@
 
 # Coffee and Book Outside
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106214569784233&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0PDvGLxxpYbpbqiyYvNAZ7aQPGXLQGPdNXQZS3uvJF6dxRZa2Qm3xc7Jz6RsaGAbAl).*
 
 ![](01.jpg)

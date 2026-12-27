@@ -4,7 +4,7 @@
 
 It’s open!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106194319421123&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid022TDmisweRxUWRQEo54MFjQTTvTfqebeFZJGsTVPgdGbsyKz1qJTC1cFZC65PZkJkl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -2,7 +2,7 @@
 
 # Siamese Cats Side by Side
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106520717192373&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02ADPK5Wbm1UTVqUcat8dTWcaKBUhLR44Bwk9BQ4SeRkoz44hhqiYVf1exMfdRtZYCl).*
 
 ![](01.jpg)
 ![](02.jpg)

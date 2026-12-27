@@ -2,7 +2,7 @@
 
 # Fresh Oysters for Lunch
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106636645940233&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02zRi8Mawz5D7ZXiYtnw3dzAwy5GWefGS3yTcPKGjzfYPjZzZGWBHcnLVyua1Mot9Cl).*
 
 ![](01.jpg)
 ![](02.jpg)

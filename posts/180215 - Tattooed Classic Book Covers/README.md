@@ -2,6 +2,6 @@
 
 # Tattooed Classic Book Covers
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105948396028573&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid07wa1W7Xwu6Gm1M5aT9UZjQUipnEiFbLByw8bmZP6PHjb1dvdqkGkJYezfhXetASal).*
 
 ![](01.jpg)

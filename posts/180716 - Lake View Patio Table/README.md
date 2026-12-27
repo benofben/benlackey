@@ -2,7 +2,7 @@
 
 # Lake View Patio Table
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106299250049303&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0C4dX2X1WFwG631mPC4sM3krQiTtbh1KBUVW7KAPB2GUmodErBM69cryYHtZSbeMTl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -2,7 +2,7 @@
 
 # Towering Wooden Bookstore Aisles
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106385717507823&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0pzTc2UWbHKTCFczpY6AaKTgxzginDXBtRm7yF7LL9HwDagknUCAbBxm5sxzN59qol).*
 
 ![](01.jpg)
 ![](02.jpg)

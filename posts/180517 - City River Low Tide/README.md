@@ -2,6 +2,6 @@
 
 # City River Low Tide
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106166546258763&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02TQN6hfaL6MAcGxyTKFWnogwvQCqikyVv6Kd8i6USTSztofyNn5iRxAoUxuqeJsGCl).*
 
 ![](01.jpg)

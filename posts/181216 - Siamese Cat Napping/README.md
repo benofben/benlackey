@@ -2,7 +2,7 @@
 
 # Siamese Cat Napping
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106621713504953&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02EenxuxsTLQeycUg7qQcJHf9V4WAmeVS7bm4RydygrTRsyVftj1LHRyWrvLZNkpL5l).*
 
 ![](01.jpg)
 ![](02.jpg)

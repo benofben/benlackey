@@ -4,7 +4,7 @@
 
 Yay nyc.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106426584455133&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0j2bEgdGM8rzbU5FToTesSigGgvfhFZkSpBpzuG22fmL4KX4snBYWt2XJ54VPMQoyl).*
 
 ![](01.jpg)
 ![](02.jpg)

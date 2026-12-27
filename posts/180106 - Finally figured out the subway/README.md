@@ -4,7 +4,7 @@
 
 Finally figured out the subway.  It wasn’t hard.  Also spoke with a nice woman who’d studied in Birmingham.  She suggested Kuan Zhai Xiang Zi, which was an interesting tourist trap for Chinese tourists.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105838542875173&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid027ReMi8CSFcFVFYyh7TBVC4Wj6v2hh5L1EtNJuynHGJfVGQCMT2axofjt5QjVhR5Pl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,6 +4,6 @@
 
 Got home to find a new bike part on the porch!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106189534066013&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid023qARNU3mqQdND7GhiLruQdWRGxkJpBh1oZVhsR9A4Rb82q1XxYbzehD6SV9dwbYGl).*
 
 ![](01.jpg)

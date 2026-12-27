@@ -4,6 +4,6 @@
 
 Leftovers.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106248999806193&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02BcdwtJ85iWBeVGbaA14rFgoaMvtwxr57yHCdmNCA74cdGXCDaZanwYUk7ZSbJQbKl).*
 
 ![](01.jpg)

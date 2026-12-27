@@ -4,6 +4,6 @@
 
 Still a good view.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106467349446763&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0DyUiaE4kZ2y1V9sQGyHrr9874LpKcXZT6E7kpT2DqoP1nAJc3vk2ZKGQFyL7CEUVl).*
 
 ![](01.jpg)

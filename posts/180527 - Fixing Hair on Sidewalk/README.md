@@ -2,7 +2,7 @@
 
 # Fixing Hair on Sidewalk
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106186154823043&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0T4GfjbbxhpnbhZGYAHriUS26gw1LRgkZs7CMfcwLwAio5rp8LJMwnLXJ6cJ61Rtml).*
 
 ![](01.jpg)
 ![](02.jpg)

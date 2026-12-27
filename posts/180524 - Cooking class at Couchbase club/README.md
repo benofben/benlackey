@@ -4,6 +4,6 @@
 
 Cooking class at Couchbase club.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106181163380933&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0K3ui3rUFHAdqaToW9tuoGMmTTM1ZAGow9EtEZjiUBCVdgSSdMHBmFjQf67p5Hyh4l).*
 
 ![](01.jpg)

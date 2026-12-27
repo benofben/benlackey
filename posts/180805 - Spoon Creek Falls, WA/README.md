@@ -6,7 +6,7 @@ Spoon Creek Falls, WA
 
 <video controls preload="metadata" src="video-01.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106341713073063&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0Rdvh6nXtiVdBNh86cs3M36H433ttyyNfpDpxFMqACZGAm7Ba4nV94DgXHne6ogTJl).*
 
 ![](01.jpg)
 ![](02.jpg)

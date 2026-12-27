@@ -4,6 +4,6 @@
 
 Breakfast at the ferry terminal.  Cold and wet but nice.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106472519979973&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02KyRNihkYuerQkwYZKHeGyYExWDE3UAAUqeWbkQtGe4Gfqok7hHqqxQscoPHuZ1ebl).*
 
 ![](01.jpg)

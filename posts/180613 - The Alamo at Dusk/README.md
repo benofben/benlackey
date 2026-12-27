@@ -2,6 +2,6 @@
 
 # The Alamo at Dusk
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106223728400293&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid026ReuSWS7HpdcDVaRZ8mmCkTvEP2QXC2HynPnSkk8NbAkRaGhcgMohGo7GZv5bd1Ml).*
 
 ![](01.jpg)

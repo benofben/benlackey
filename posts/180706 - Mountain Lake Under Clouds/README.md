@@ -2,6 +2,6 @@
 
 # Mountain Lake Under Clouds
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106277945443903&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0aQJL4CpnGueCTKxqKk8CK7kkZQbRXK8FdkSuxjQcdbMdTkDYkepPN8YqJd3CYb7Ul).*
 
 ![](01.jpg)

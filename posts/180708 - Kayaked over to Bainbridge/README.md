@@ -4,7 +4,7 @@
 
 Kayaked over to Bainbridge.  New paddles are fancy.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106282024828783&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid05RzYDxUNP2PSt7Hb96J3nc8Q49vomNFQcw87gfeMBkkhRS57onwfGfpVsMaDVUEKl).*
 
 ![](01.jpg)
 ![](02.jpg)

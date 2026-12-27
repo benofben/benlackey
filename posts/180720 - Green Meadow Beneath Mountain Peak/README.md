@@ -2,7 +2,7 @@
 
 # Green Meadow Beneath Mountain Peak
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106306726735963&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02bDUcXJLA4MXH6BeuHHsRheg7bbNSprXdDiMd2KGyEouWbeGLHy15NWGBxKmYDchTl).*
 
 ![](01.jpg)
 ![](02.jpg)

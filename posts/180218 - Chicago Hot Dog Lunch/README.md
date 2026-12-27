@@ -2,6 +2,6 @@
 
 # Chicago Hot Dog Lunch
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105954929620203&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0NmvjEjLTbTZGYZpqtvP8nXGsXTdKsCxs1VE9SqHcUdLz82UUcDhC64aoGGK8Ec1ul).*
 
 ![](01.jpg)

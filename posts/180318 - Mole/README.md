@@ -4,7 +4,7 @@
 
 Mole.  Nopal.  Pickled garlic.  Sopa Azteca.  Pretty good.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106029590613973&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02GRERz4p49PYScPfVqCDUXB95zmhr6u8c1hcSZQDN4EEjTUEuuNR5HTUYd8CW7Wzfl).*
 
 ![](01.jpg)
 ![](02.jpg)

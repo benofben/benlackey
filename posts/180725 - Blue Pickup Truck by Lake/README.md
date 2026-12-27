@@ -2,7 +2,7 @@
 
 # Blue Pickup Truck by Lake
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106318366774233&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid042da2yCGkFMaTVDWTG2TTzenGj8NoedYTjHmuRGuY7oo63qdE8FjodWxLpdbtW2Dl).*
 
 ![](01.jpg)
 ![](02.jpg)

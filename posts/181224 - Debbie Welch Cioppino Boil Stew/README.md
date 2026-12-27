@@ -4,7 +4,7 @@
 
 Debbie Welch Cioppino Boil Stew
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106639242416873&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid029QeFoXw7pw7WFM5NW6idY3CxD5dbFAg8UxPGzLFsZJhpCGmwE9nypax8ofQNmHUdl).*
 
 ![](01.jpg)
 ![](02.jpg)

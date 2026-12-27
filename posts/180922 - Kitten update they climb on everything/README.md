@@ -6,7 +6,7 @@ Kitten update: they climb on everything.  Two pictures of their parents too...
 
 <video controls preload="metadata" src="video-01.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106444947450543&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0PU7gg5SRPpt6Qytb2d6f5xjBPhZ22Q1mZ5mdUP1AcBrH2v11N4o8MRMYyHQaSDkPl).*
 
 ![](01.jpg)
 ![](02.jpg)

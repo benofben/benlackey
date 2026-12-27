@@ -4,6 +4,6 @@
 
 Dinersaurs!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106128600951463&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0gCLbWaWD2cgx7tmbMTDvxmUd5vJGtM6kBdFyA5cBYTLiRuhnDivuardro29fPzSbl).*
 
 ![](01.jpg)

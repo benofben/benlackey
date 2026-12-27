@@ -4,6 +4,6 @@
 
 This is a serious contender for my favorite toy.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106263338715903&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0wjRzU2Tkr3uKM5uCTPt4yAyduiXcDEUNqKx7bLoEDjUyiHSqxutc2qzGyFqa5wX4l).*
 
 ![](01.jpg)

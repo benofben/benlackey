@@ -2,7 +2,7 @@
 
 # Japanese Street Food Stall
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106544102617793&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0ooYjUbGoUwmshquJP5w8AzNYJeiU6wQ9XzykK7UTn9h9nVpPZB6s2CLrNwgozZikl).*
 
 ![](01.jpg)
 ![](02.jpg)

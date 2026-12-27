@@ -4,7 +4,7 @@
 
 Good but they didn’t have the Sichuan ramen anymore....
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106538252726023&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0PoZCFPRQV1zinA4bp2EfdThDCnqysRgDkDYQAmJd6L5newBMRLkCNfciVmerBgD3l).*
 
 ![](01.jpg)
 ![](02.jpg)

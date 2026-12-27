@@ -4,6 +4,6 @@
 
 Pretty good.  Could smoke longer though.  I usually over do it...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106067128777193&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0i8PUGWryY3RUwigkHxQVv9CQtwHB7JqhNEgsK5fE8K4FQ81gj8efDy4H32MMo2zsl).*
 
 ![](01.jpg)

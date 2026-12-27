@@ -4,7 +4,7 @@
 
 Spicy mushrooms and “three cup sauce” octopus.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105835676888633&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid08y698Zs7rjFBpEyXhw7EHJ79oSPCRSUgMvFpbC6Jb2LVWSm2o9g27sLE5ALz5futl).*
 
 ![](01.jpg)
 ![](02.jpg)

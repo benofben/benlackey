@@ -4,6 +4,6 @@
 
 Antelope, mole and a rabbit enchilada... still good.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106602839488633&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0X4zo4FJbDmx8pXyjeYPYW8KfWeFDpLDE1f9iiEBkLPJXfXaWGJVoioBTfENzJR3Yl).*
 
 ![](01.jpg)

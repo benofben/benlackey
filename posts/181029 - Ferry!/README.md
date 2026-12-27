@@ -4,7 +4,7 @@
 
 Ferry!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106521271506523&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02c5VhHMe36JzHBy2WfmhbaBLf3tZvBFK72pvffUfctMLLg8hVz3NcVpthX77hFtYMl).*
 
 ![](01.jpg)
 ![](02.jpg)

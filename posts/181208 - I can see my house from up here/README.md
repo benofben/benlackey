@@ -4,6 +4,6 @@
 
 I can see my house from up here.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106605096700163&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0fb4gJMN71H9veEKeyetGAzEYvPAwuuF9HR1fpUg8NtbZasUeZueYij1ikuXG1Dnql).*
 
 ![](01.jpg)

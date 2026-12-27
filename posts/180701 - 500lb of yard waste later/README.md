@@ -4,7 +4,7 @@
 
 500lb of yard waste later...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106266619141903&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0jaG8GAVtXMq3Zy5WQ7Uh8fLd36vXUKV6pKzQMxkSqqy5dURGQdLXS3iUXwzY3cCml).*
 
 ![](01.jpg)
 ![](02.jpg)

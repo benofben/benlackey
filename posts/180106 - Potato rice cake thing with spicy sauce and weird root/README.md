@@ -4,7 +4,7 @@
 
 Potato rice cake thing with spicy sauce and weird root vegetable.  It was tasty.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105841022161663&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0wD54cT1JvR7AgFSFMaNZJrcojv9FcVvmaiSHrQGE4TH1Z3K9odCNiQxGh3es8ptcl).*
 
 ![](01.jpg)
 ![](02.jpg)

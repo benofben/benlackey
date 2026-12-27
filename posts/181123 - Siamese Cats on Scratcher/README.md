@@ -2,6 +2,6 @@
 
 # Siamese Cats on Scratcher
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106573239018213&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02JTWNznq5QgZTtXBHLKP2MNTEG3pEQUoN8Y8YULZty62UBMXvkxSViidTPL43v9GVl).*
 
 ![](01.jpg)

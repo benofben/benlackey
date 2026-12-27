@@ -4,6 +4,6 @@
 
 Probably the first time I’ve seen a map with Iceland at the center of the world...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106169793097073&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02FjhTQhbe5JcHNiGGLUxN6qQ5fAV3r5hUbgzDqJdYoWcoG5qNYcLVvk9fLuzmdDYml).*
 
 ![](01.jpg)

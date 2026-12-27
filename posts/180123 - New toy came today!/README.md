@@ -4,6 +4,6 @@
 
 New toy came today!  15.6lb
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105883085561273&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0a8aBVnW8kWhriR72o6SWaRijoaYqtNxBWvHEZRAWKJ4xCbGgjJgvg2EuFTtDiNRFl).*
 
 ![](01.jpg)

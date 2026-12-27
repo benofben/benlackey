@@ -4,7 +4,7 @@
 
 Outfitters Corral, Montana
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106306734794813&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0DFyj7DGPmmZuhB7Wdqd6P4jgif1Fj8iuHZ5nY32XdQU5XgGFbjvquMDxA7AFLMvVl).*
 
 ![](01.jpg)
 ![](02.jpg)

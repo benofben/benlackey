@@ -2,7 +2,7 @@
 
 # Siamese Cat Sleeping With Toy
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106588287999933&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid032Nk2zajpmne8H5qTCLnxcaApXoDWaaimavVSmHPydCSLD1BRWzFz2dSBqefigEzrl).*
 
 ![](01.jpg)
 ![](02.jpg)

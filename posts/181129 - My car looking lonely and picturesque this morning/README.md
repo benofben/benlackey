@@ -4,6 +4,6 @@
 
 My car looking lonely and picturesque this morning...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106585372293033&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0cDMpKAsyNFthXabUNdGwBeHQEAH2NnEEuzX53mY9dZ9782rXNHE1j1RL9TcxERTXl).*
 
 ![](01.jpg)

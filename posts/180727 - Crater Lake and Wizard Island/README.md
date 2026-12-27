@@ -2,7 +2,7 @@
 
 # Crater Lake and Wizard Island
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106322216773803&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02Ez89756fVnKJXvGEFQNmAEDysjqFhqS4xKmQ7kmbL4rRaEaYZAuHLJA4HvqiAD6Gl).*
 
 ![](01.jpg)
 ![](02.jpg)

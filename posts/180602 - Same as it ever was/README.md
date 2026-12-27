@@ -4,6 +4,6 @@
 
 Same as it ever was.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106199336975903&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02UWFbeE6VC4s3urQD5x9AjEiEUfEhk2EVrZhYByjsaD3UTupyG5RqxYxyH3vgmTPKl).*
 
 ![](01.jpg)

@@ -4,6 +4,6 @@
 
 America!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106322805194603&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0sX8PhRUpF4X1jgRyF91LrnErgdmBTK7EhFnwUXKitTANbxF82oiomh2RUZKKghEol).*
 
 ![](01.jpg)

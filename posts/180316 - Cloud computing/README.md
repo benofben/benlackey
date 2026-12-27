@@ -4,6 +4,6 @@
 
 Cloud computing.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106023668746443&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02kPz8Wk4LdYEjjYJWfbwwKFXRX8faPQE6TrivQNyrgoeRAkeCBhjWtg8JaaiQ9yCSl).*
 
 ![](01.jpg)

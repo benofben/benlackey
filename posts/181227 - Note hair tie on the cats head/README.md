@@ -4,6 +4,6 @@
 
 Note hair tie on the cats head.  I didn’t put it there.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106645077149023&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02YDccXtS3wEk9K1vaHABZ1uLMKUc9DntTWxBtCy4E1k8pnFH7S8U22JmCNGqmmodMl).*
 
 ![](01.jpg)

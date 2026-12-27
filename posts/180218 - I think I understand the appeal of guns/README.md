@@ -14,3 +14,5 @@ This obsession with killing at a distance is an attempt to cover up weakness, po
 (2) Remove the motivation to kill
 
 1 is simpler - ban guns.  2 is more permanent but requires education and socialization.  Both should be attempted in parallel.
+
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0YLiPtHPZiCnPdGd9sF5MFVYKaAAijWMp2FNVJhpw6fTfNCX3stN7B6Y8xy4Dkkual).*

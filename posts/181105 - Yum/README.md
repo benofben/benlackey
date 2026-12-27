@@ -6,7 +6,7 @@ Yum.
 
 <video controls preload="metadata" src="video-01.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106536127629733&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02y5xBoHaT55aJtEy6exL4ZgTgDteXspGCuaRo2R7KrjMC5Z2JniT29q8ggWMqHJBYl).*
 
 ![](01.jpg)
 ![](02.jpg)

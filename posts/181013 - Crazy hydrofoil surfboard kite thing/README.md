@@ -4,6 +4,6 @@
 
 Crazy hydrofoil surfboard kite thing
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106489397537213&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0YBky4Rrwk5Dfg2FHxSHJmzW777EWXvdc8PweFMobkSZoPufFjMmQJ2dzu1cVkmjCl).*
 
 ![](01.jpg)

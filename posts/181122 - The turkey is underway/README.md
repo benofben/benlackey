@@ -4,6 +4,6 @@
 
 The turkey is underway...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106570493041173&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0BEUAeNozgqaVUEtcpmx3RpjqDWyJhb4UmKgAw6CLCwHv3dYsjFQxiTz39UtKAwfgl).*
 
 ![](01.jpg)

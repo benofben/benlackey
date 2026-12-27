@@ -2,7 +2,7 @@
 
 # Siamese Cat on Patterned Rug
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106605738044903&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0uc8hHDNCiVe3iYGaSPnJPYWY1qSgf6eNNawAz87e7Tza4R5X1jQ39cGqi84dPPiFl).*
 
 ![](01.jpg)
 ![](02.jpg)

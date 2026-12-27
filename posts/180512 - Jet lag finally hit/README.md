@@ -4,7 +4,7 @@
 
 Jet lag finally hit.  Slept till 5pm.  Wandered around in the rain.  Turbine room is empty.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106156664032823&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid035kzYTYMjDK47NLjXq8SEqrGHK2RCgoWrgf8AfmWeBG6R6NeqzEKMe9qPvaeJHWehl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,6 +4,6 @@
 
 I made it a whole ten feet before I capsized.  This thing is tippy.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106461131996583&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02Q8EFoawbxveotGaouTsvvRghwSKtBN9EZDU3vUxzBx7DGvxk2NkbTwvCaKNba1uel).*
 
 ![](01.jpg)

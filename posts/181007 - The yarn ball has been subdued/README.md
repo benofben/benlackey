@@ -4,7 +4,7 @@
 
 The yarn ball has been subdued.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106478385949523&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0254axHn1H9bfjsHjQcw5d7V4kf5ngyUeWLFAar3mrnLNFzdos3wNXqnzSXP7P8DU6l).*
 
 ![](01.jpg)
 ![](02.jpg)

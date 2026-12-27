@@ -4,6 +4,6 @@
 
 Doing truck things with my truck.  So much easier than with a convertible...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106172928388923&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0nTCJ9upHsZAcrxeduu4WzASqdkT8C9GLvRjCg4NttfVA7nRJN5V73zHK4MEaooZl).*
 
 ![](01.jpg)

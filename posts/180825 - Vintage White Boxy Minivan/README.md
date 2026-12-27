@@ -2,7 +2,7 @@
 
 # Vintage White Boxy Minivan
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106385774518573&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02oJpktqEp3nijPyV8aYVrTN6UyB35mJN93hJAV1ZHk9NtQnwkcsSiebBitkxCm8R4l).*
 
 ![](01.jpg)
 ![](02.jpg)

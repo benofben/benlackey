@@ -4,7 +4,7 @@
 
 Trying out this whole fast ferry thing.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106343208246723&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0igVip6kiUb8xypBKo9diGoAGo3rxtw6d76mjpFbvQp46oq88dciRB7r6qP47XWFBl).*
 
 ![](01.jpg)
 ![](02.jpg)

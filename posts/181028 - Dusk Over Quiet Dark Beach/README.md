@@ -2,6 +2,6 @@
 
 # Dusk Over Quiet Dark Beach
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106520718923903&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid031UkwLsr12ePj71vkmGnsZcULz92oTs2W5Fee32D5MuvYJCKsheEhqLT9trbvMTknl).*
 
 ![](01.jpg)

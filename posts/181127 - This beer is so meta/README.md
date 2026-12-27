@@ -4,7 +4,7 @@
 
 This beer is so meta.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106582280963083&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02ywRaD6UMdAk1dFjNogT74oe3bdiqam8u7t7SFbrMCnw4HWuywqSCJ2nSGMf4asYjl).*
 
 ![](01.jpg)
 ![](02.jpg)

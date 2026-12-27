@@ -2,6 +2,6 @@
 
 # Blue Sky Over the Sound
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106482013055773&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0UYYg9hqv7mZTqi41d3b6MEcwTBPBuSehZDad6vPVMRjZWjWRgubDHEB8HYJYRgjtl).*
 
 ![](01.jpg)

@@ -4,6 +4,6 @@
 
 Yum
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106427577085893&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02aF8AzitT27yU21WTVRhpA7Rzfqp1TPDXytzQipQAEmN1eTChuxnuuJBJDpiLbCNxl).*
 
 ![](01.jpg)

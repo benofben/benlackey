@@ -2,6 +2,6 @@
 
 # Morning Coffee Latte Art
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106127108766813&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid07rKy8PJmLSg4sVVW3PxJxtb7sKDLY9RrjT9JmGheJC3Xbn8NWu8xWmeQTVx2fjj2l).*
 
 ![](01.jpg)

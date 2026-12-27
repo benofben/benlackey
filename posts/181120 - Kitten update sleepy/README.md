@@ -4,6 +4,6 @@
 
 Kitten update: sleepy
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106567735078153&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02PMTErVW1LCn4oScAPnMmeb38wzB6d7e2AwErzUNixnFJ5hW73ccFPrvFto9AEsGml).*
 
 ![](01.jpg)

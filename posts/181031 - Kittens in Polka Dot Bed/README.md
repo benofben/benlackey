@@ -2,7 +2,7 @@
 
 # Kittens in Polka Dot Bed
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106526754139283&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02pt88vGCQAchncLgQXSTN5vik4BBcprEmQmyh5ebQStwsYsqNFGfg7t2FuFL7YhSjl).*
 
 ![](01.jpg)
 ![](02.jpg)

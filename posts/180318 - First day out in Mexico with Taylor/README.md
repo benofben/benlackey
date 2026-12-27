@@ -6,7 +6,7 @@ First day out in Mexico with Taylor.  We got burritos and met some guy who recom
 
 <video controls preload="metadata" src="video-01.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106029233559513&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0Q6oyJB2hKwM635FJq15hJ34UmEAJDn1DAQ5sgAWjDRzzW943RYPxjUWu5WwRGQH3l).*
 
 ![](01.jpg)
 ![](02.jpg)

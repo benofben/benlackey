@@ -4,6 +4,6 @@
 
 When in Texas...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106223705396393&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0LKQcgFQa52fzkANvkT1NkosaViFaygRBV4ZgFPF5vRecPpX8bkaS8mHos88GrRdNl).*
 
 ![](01.jpg)

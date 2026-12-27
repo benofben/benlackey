@@ -2,7 +2,7 @@
 
 # Outdoor Cafe Table and Newspaper
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106040509876683&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0bVyAEMqPWk68tuT4LoR43VPz4D5e54dZpopygh2VwUAD1pMjg4zib5DKDd9mkvFWl).*
 
 ![](01.jpg)
 ![](02.jpg)

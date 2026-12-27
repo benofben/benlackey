@@ -4,6 +4,6 @@
 
 Same old same old.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106495865200963&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02QELyEwCyxGfBUCcJQqvXihw86dgTYPJAMTfaj6K32XPicVxRuJHe6Nh33c9qzfVQl).*
 
 ![](01.jpg)

@@ -4,7 +4,7 @@
 
 Biking!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106216987064983&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02h6Kdh4VsLjRZKhN8xqo1w7FfMjeegjogxnNvujMEHQygpbVD6cXejrrW9eUSWayml).*
 
 ![](01.jpg)
 ![](02.jpg)

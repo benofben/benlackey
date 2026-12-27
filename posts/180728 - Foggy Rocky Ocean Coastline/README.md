@@ -2,7 +2,7 @@
 
 # Foggy Rocky Ocean Coastline
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106324557113743&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02apYS8jqV6zaQVonFZWapygYUwFA1AHBRqwkWKYeEPZV3UyxmZj5bUgmJbt2bMFtkl).*
 
 ![](01.jpg)
 ![](02.jpg)

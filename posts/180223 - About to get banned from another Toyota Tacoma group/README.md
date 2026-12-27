@@ -4,6 +4,6 @@
 
 About to get banned from another Toyota Tacoma group....
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105969100696253&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02mcXzNRyeWrWA6TCqSbHVQqre6r6B15e8QB75fbM8LMB52FZJ3GyYGNUtfbSYythLl).*
 
 ![](01.jpg)

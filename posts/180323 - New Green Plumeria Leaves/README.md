@@ -2,7 +2,7 @@
 
 # New Green Plumeria Leaves
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106043136932043&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02ierebqXw7ujSTK3GPLs2u6S9TYst5E4ifj9pH1cU7M2S2d3r9poFSuajPMBqmdhul).*
 
 ![](01.jpg)
 ![](02.jpg)

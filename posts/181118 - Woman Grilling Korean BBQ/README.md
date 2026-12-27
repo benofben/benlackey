@@ -2,6 +2,6 @@
 
 # Woman Grilling Korean BBQ
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106563780932293&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0XaV3rCiqihzqfqGRo7uHzYLnTh9eGZJieoZCcwYiBB9YWxx5RYLxMunSYo26SdRql).*
 
 ![](01.jpg)

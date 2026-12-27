@@ -4,7 +4,7 @@
 
 Wandering around Bremerton some more
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106245937388303&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02fD17WC1U3QnT8ScekNSS8QW7ZV34waWNMC9ey8Tqp5jkMDzxo6V4YiFzqZrGtdjpl).*
 
 ![](01.jpg)
 ![](02.jpg)

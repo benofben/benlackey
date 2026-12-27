@@ -4,7 +4,7 @@
 
 Not a bad place to code.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106496119172003&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid054NLzbPtixdQZQd7UEUcAuCXK1EfqPwSXGAz4eedicq8VkWc9T9EByXEPFV67NbWl).*
 
 ![](01.jpg)
 ![](02.jpg)

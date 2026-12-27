@@ -4,6 +4,6 @@
 
 This is a nice coffee shop.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106572680901683&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0Bt38L6SU3enr3AjzVuG7TUmnKtRMPsYP4JRRYMvUfUjth4bZVeyuvYL2K4uhgezel).*
 
 ![](01.jpg)

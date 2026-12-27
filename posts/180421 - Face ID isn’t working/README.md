@@ -4,6 +4,6 @@
 
 Face ID isn’t working.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106115421468253&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0PB5aPhLgQhhNLr1882CE4TfHQmjfmmyZJ9w2RLsky67aa19D3Wa4f9qMWBk7QHYcl).*
 
 ![](01.jpg)

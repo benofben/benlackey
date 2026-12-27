@@ -4,6 +4,6 @@
 
 Miata - an excellent snowshoeing vehicle.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105857199172803&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02zWjVxufcn6fct3nWAdPJq5BZYE54JzYQAGpxxp9rdwb3kAk1VpERBsu2QdrYRTDrl).*
 
 ![](01.jpg)

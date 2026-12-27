@@ -2,7 +2,7 @@
 
 # Misty Coastal Cliffs and Cove
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106324555072833&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0hfXG6fCRA5WtSoKUY7ssFt149f5kpeerUrcPXyh6KodzSBywzfygLp2i1BsGYdUjl).*
 
 ![](01.jpg)
 ![](02.jpg)

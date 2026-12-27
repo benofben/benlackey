@@ -4,7 +4,7 @@
 
 Fuzz balls.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106516347269733&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0ruxosQ6V9YB6KkAbMCWfxf7GuKx4kEcXddXspqXGjgKfSvsyJHGnVJKPDYvv5fHBl).*
 
 ![](01.jpg)
 ![](02.jpg)

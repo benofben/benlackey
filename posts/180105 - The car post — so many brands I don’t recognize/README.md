@@ -4,7 +4,7 @@
 
 The car post — so many brands I don’t recognize, including what appears to be a blatant Land Rover rip off.  Neat electric cars too...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105838246104903&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0296P5hCKbBU8RYutM5x5mQFrRQG9Kte1tHLXAurxe93Q9aPJeC5KFtNYYCbz27Ncl).*
 
 ![](01.jpg)
 ![](02.jpg)

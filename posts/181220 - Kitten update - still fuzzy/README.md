@@ -4,7 +4,7 @@
 
 Kitten update - still fuzzy
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106630238266263&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid026XmcsrhVH3TLKzp93qZ78qPmKdrp6dENPiwXH5LJ4geMc6eQCHZp3qsxXjVnF7cel).*
 
 ![](01.jpg)
 ![](02.jpg)

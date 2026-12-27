@@ -4,7 +4,7 @@
 
 11 years ago I was living in a rent controlled apartment in Alphabet City.  According to my twitter feed Azure started 10 years ago. Lots of change...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10102646096413473&set=a.10102646096248803).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02HTdEg9BRY3zLLH4VCE5HnxkWrZTP2vty8CkTpde2YMJ1cAzEELFgXNh7yzPR96XKl).*
 
 ![](01.jpg)
 ![](02.jpg)

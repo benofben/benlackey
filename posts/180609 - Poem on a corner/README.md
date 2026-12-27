@@ -4,6 +4,6 @@
 
 Poem on a corner.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106215422265853&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02scb4oZxV4vX5E5SKdbiNXLEf3JWef1Lw2MSzTXRc1HF6mGdgtA5zRTqLXfWw5qkZl).*
 
 ![](01.jpg)
