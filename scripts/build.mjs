@@ -376,6 +376,17 @@ async function loadPosts() {
     const referencedUrls = new Set();
     const galleryImages = [];
 
+    // Extract "*Originally posted on ...*" line so it always renders at the very bottom
+    // (below both prose and any photo gallery) and stays out of excerpts.
+    let originHtml = '';
+    const originMatch = md.match(/^\*Originally posted on [^\n]+\*\s*$/m);
+    if (originMatch) {
+      originHtml = marked.parseInline(originMatch[0].trim());
+      md = (md.slice(0, originMatch.index) + md.slice(originMatch.index + originMatch[0].length))
+        .replace(/\n{3,}/g, '\n\n')
+        .trim();
+    }
+
     const rawLines = md.split(/\r?\n/);
     let endIdx = rawLines.length - 1;
     const trailingImgs = [];
@@ -464,6 +475,7 @@ async function loadPosts() {
     );
 
     post.bodyHtml = bodyHtml;
+    post.originHtml = originHtml;
     post.galleryImages = galleryImages;
     post.firstImage = allImageUrls[0] || null;
     post.firstImageSrcPath = imgFiles[0] ? path.join(postDir, imgFiles[0]) : null;
@@ -1063,6 +1075,22 @@ a:hover {
 .pagination-info {
   font-size: 0.85rem;
   color: var(--text-muted);
+}
+
+.post-origin {
+  margin: 14px 0 0;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.post-origin a {
+  color: var(--text-secondary);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.post-origin a:hover {
+  color: var(--accent);
 }
 
 .feed-scroll-status {
@@ -1767,6 +1795,7 @@ function renderFeedPage(pagePosts, totalPosts, pageNum, totalPages, identity) {
       <h2 class="feed-card-title"><a href="${escapeHtml(post.url)}">${escapeHtml(post.title)}</a></h2>
       ${post.bodyHtml ? `<div class="prose">${post.bodyHtml}</div>` : ''}
       ${renderGallery(post.galleryImages, post.title)}
+      ${post.originHtml ? `<p class="post-origin">${post.originHtml}</p>` : ''}
     </article>`
     )
     .join('\n');
@@ -1945,6 +1974,7 @@ function renderPostPage(post, newerPost, olderPost, identity) {
     <article class="feed-card">
       ${post.bodyHtml ? `<div class="prose">${post.bodyHtml}</div>` : ''}
       ${renderGallery(post.galleryImages, post.title)}
+      ${post.originHtml ? `<p class="post-origin">${post.originHtml}</p>` : ''}
     </article>
 
     <nav class="feed-post-nav" aria-label="Adjacent posts">
