@@ -4,7 +4,7 @@
 
 Nice day out.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105229247737513&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02F1eo2g2QezrfgHduY4rbiUUvWVukNR3YhKyTw8at6KjkxFhscGmVeakHsxvcsy8jl).*
 
 ![](01.jpg)
 ![](02.jpg)

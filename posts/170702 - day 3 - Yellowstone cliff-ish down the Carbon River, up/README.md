@@ -4,7 +4,7 @@
 
 day 3 - Yellowstone cliff-ish down the Carbon River, up Ipsuit Pass (that was hard) and then back to Mowich Lake
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105288227027543&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02Xu3oTS8N7TdtC9kRgyAZ1zCxet47ERnSYZhm49V54wxhjyKtDKG4Kb7F56ze4xful).*
 
 ![](01.jpg)
 ![](02.jpg)

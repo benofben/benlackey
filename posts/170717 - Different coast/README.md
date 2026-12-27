@@ -4,6 +4,6 @@
 
 Different coast.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105346276950033&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02LwfUs5SV1y9C3aUr24Bw2g5Gjfm372kDFKd2L9u2VQi5HyPYFoYZd8Tedc8MCzUjl).*
 
 ![](01.jpg)

@@ -4,6 +4,6 @@
 
 This stuff is persistent.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105476527791303&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02EXUbhcweyUxXgn3mUDGeoQzvjV3R3eKAsEPDWey3Aqno8QaGw6JzTDPzrBAAAgjcl).*
 
 ![](01.jpg)

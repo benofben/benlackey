@@ -2,7 +2,7 @@
 
 # Ocean Surf and Clouds
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104922583490123&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02BUzZ67HrjJESWCtC9Sp1ZbdwsZHFeKEcnPADWQhMHCDjyb9Q4WZ1FdQkXApzNKmml).*
 
 ![](01.jpg)
 ![](02.jpg)

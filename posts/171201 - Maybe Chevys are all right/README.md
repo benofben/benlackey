@@ -4,6 +4,6 @@
 
 Maybe Chevys are all right....
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105742160271683&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0CwCFGMTA6RqWoA1ADZXq9GjHgqJFgG5UPxu5tYz93YoDrUbpY5xjQRJtqUsmGygGl).*
 
 ![](01.jpg)

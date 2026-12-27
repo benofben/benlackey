@@ -4,6 +4,6 @@
 
 Also feat JFK
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104736932690813&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02yEMvGth6ZFswHSx35mPhttnzry9FRVdeqiA1GPZe5YNKJMNFTQcUuM74JJ1qufNDl).*
 
 ![](01.jpg)

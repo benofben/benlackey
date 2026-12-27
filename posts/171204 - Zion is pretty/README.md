@@ -8,7 +8,7 @@ Zion is pretty.
 
 <video controls preload="metadata" src="video-02.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105751936350343&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid024ViPW1UDYqsqXBfXZWaRm1tDDr3L1cBpASMWVFFKyXtV3hSDMXiMMUSMUy3usZJvl).*
 
 ![](01.jpg)
 ![](02.jpg)

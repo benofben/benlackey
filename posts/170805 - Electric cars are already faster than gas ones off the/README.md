@@ -5,3 +5,5 @@
 Electric cars are already faster than gas ones off the line.  I hope car culture stays interesting and we don't end up in boring self driving boxes. Something was probably lost with the move from horses to cars too.
 
 <https://cleantechnica.com/2017/06/02/videos-tesla-model-s-p100d-killing-drag-race-competition-drivers-whining/>
+
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0LJXwcdNNeRfw37WNuvL71jo8HpvWtkgdEjSFNuDXNadK8LPQEszBfKYzDJmoTEyKl).*

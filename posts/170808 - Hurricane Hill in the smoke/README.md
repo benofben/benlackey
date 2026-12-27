@@ -4,7 +4,7 @@
 
 Hurricane Hill in the smoke.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105419040925443&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02uDR6kbqpM3to1erZm8FS9WnFsVYq4kUPASZjXLXwWDBGN1Hoycd3tTyQgg6sGJBtl).*
 
 ![](01.jpg)
 ![](02.jpg)

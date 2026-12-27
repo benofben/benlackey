@@ -4,6 +4,6 @@
 
 This city has a mountain too.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105778088730763&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02aXcdoKrRCtPysQuiK1ySH5MjFJYXCBDR6X5PGFhtGCXqk7LcrmHo3uULPg4fQmFMl).*
 
 ![](01.jpg)

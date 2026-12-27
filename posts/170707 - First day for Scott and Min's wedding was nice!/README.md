@@ -4,7 +4,7 @@
 
 First day for Scott and Min's wedding was nice!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105305851667623&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02xqD6ZAKyafoW8d1aoox7eZco6TPngwCRhCYSHjj6f1kFU8itWa4Ki9Y7YVKrFDUJl).*
 
 ![](01.jpg)
 ![](02.jpg)

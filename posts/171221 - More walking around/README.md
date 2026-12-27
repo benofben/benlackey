@@ -4,7 +4,7 @@
 
 More walking around.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105797922922883&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0cHQBUfodiTGza5AymHBaTxnun5eUX7mqfsMohuBR12rtMtxHAwfSEMtNBh6LbzBVl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,7 +4,7 @@
 
 Snowy hike and waterfall
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105691383977783&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0s4UrHyKoiqzs3xFh4u9A3HkqYfWk8YSykH6bVYfzVUPWWKpi3zY21rZzMJ5HzFiXl).*
 
 ![](01.jpg)
 ![](02.jpg)

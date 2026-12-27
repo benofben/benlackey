@@ -4,7 +4,7 @@
 
 Debbie likes Dango
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105787738712123&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02u72v8iPtBU9jYndbEDV3SiJ3vFEiMDyX4K269i6vntzBtQTipLTxDJakbUEwHXbl).*
 
 ![](01.jpg)
 ![](02.jpg)

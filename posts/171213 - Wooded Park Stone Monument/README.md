@@ -2,6 +2,6 @@
 
 # Wooded Park Stone Monument
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105779335008213&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid026dT2DdasPo6NWrcek7F7BXwCh2C8jLNZp1CzGRWqKEAc6AUaWHdyoqx7uK2A4CHtl).*
 
 ![](01.jpg)

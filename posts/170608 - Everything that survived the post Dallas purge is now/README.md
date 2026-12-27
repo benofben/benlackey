@@ -4,6 +4,6 @@
 
 Everything that survived the post Dallas purge is now unpacked!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105197698761913&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid022euXgZhXmQRyu4gjUwsSGqZZGadZqAJqdZqcmLiLqhSLwmNJiMW4HozkzwB9MYaPl).*
 
 ![](01.jpg)

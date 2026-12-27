@@ -4,6 +4,6 @@
 
 Flight to San Diego was cancelled.  So we’re now flying business class direct to Tokyo.  Thanks Alaska!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105774704427933&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0CiJqXg2rPLTzxYv1Ryv1kZyNHrBTH3qhgL4pxckKPyAWSZGnMmh4umLhwXSwDB9ml).*
 
 ![](01.jpg)

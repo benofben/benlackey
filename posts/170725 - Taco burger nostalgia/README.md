@@ -4,6 +4,6 @@
 
 Taco burger nostalgia
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105376069460603&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02EYEwP3E5UNYA5HbAMBMFb9gf6TMNQx4bhVG9zasXhvsvz8tKpg1z5KqwAmRvc9utl).*
 
 ![](01.jpg)

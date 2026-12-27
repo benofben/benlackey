@@ -2,7 +2,7 @@
 
 # Hillside Stairs Above Coastal Town
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105469253229583&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0dwHa9NpezC1cpEL2Gpt25HbFNhxNVwobeDqu3ABtAvbGvGGmUpPuK8zw3UAZV8m9l).*
 
 ![](01.jpg)
 ![](02.jpg)

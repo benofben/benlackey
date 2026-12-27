@@ -4,6 +4,6 @@
 
 I think I like boots again.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105759178357303&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02z1nwXCfLm1WSzZqfDyTBcvGKYYiog6saTWjtnP35xs6EoxRjJb6tub7HtdefWFL2l).*
 
 ![](01.jpg)

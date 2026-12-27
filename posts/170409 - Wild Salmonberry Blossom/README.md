@@ -2,7 +2,7 @@
 
 # Wild Salmonberry Blossom
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104995940207673&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02ejhYNHgi7Px4753jATGEWF3hWYFecUe5MaA786WfZiit33sHvvfH3mC8kKfF4C9Rl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,6 +4,6 @@
 
 I’d heard about the fancy designer ugly sport shoe trend, but had never seen it in person.   Wow.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105739284060633&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0Uk86jBr2XX2DrbuUq7kxvwxt1KY3tDM87T1rXK9jkGpUrErfAT412qcgDCxmDXLHl).*
 
 ![](01.jpg)

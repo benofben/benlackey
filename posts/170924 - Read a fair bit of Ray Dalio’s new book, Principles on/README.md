@@ -4,6 +4,6 @@
 
 Read a fair bit of Ray Dalio’s new book, Principles on the plane.  The bar seems impossibly high.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105555076668723&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0JKD1wNjGStXBqqNoajYSTZNJXd9xQdK6w6Y8y6W32BvogLtF2BFcyEmrRQ33yp7Rl).*
 
 ![](01.jpg)

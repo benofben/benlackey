@@ -4,6 +4,6 @@
 
 What's this?
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105125623656003&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02Uc9cswDDUrTjm3D1nzz4eP1aR27QzypQa69v31mHvcRHZvCfAajcUU8oFdwgPQLxl).*
 
 ![](01.jpg)

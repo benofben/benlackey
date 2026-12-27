@@ -4,6 +4,6 @@
 
 I like Sportivas.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105521123511123&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0ThWdGhy7HGPsWsGD2gMoCeKjRAxwGmE7HgG1MqacKBEp4vSQJ2gKuWa9qWy5ymghl).*
 
 ![](01.jpg)

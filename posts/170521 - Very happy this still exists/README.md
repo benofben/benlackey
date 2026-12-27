@@ -4,6 +4,6 @@
 
 Very happy this still exists.  Mm anchovies...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105134894951253&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0P9Ysbd8ja17vrzkFGMEQ2nV7UQbQDNaV4BkepDxMpvKnZU65hpXvEH7SAaNMvqf6l).*
 
 ![](01.jpg)

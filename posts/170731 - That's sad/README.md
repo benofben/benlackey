@@ -4,6 +4,6 @@
 
 That's sad.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105394692245393&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid037C6rmmiDhhxnzuadKAQa5hm63Lk3yvFBfxS7WTe4PDL9ftzXkDe5bRhXR8JiSESml).*
 
 ![](01.jpg)

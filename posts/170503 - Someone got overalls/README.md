@@ -4,6 +4,6 @@
 
 Someone got overalls...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105076448119173&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02erubdfVqPBgm41KZrJiTF9pYcMQNxPWShfSkgfDPFN1VSQLX5jVKkvpCv4nwix3rl).*
 
 ![](01.jpg)

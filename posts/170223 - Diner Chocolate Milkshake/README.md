@@ -2,6 +2,6 @@
 
 # Diner Chocolate Milkshake
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104849859519543&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02eszwTh3afkQoUJyCVMsfUGhbxAHTHYJ2EPkQifjmnumUv7UDRHfqG6JcKdfUBtg6l).*
 
 ![](01.jpg)

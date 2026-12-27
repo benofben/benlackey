@@ -4,7 +4,7 @@
 
 Also talked with a guy who was using a lurk.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104815933153253&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02EvjnEnheiX8tsFjWuz9HUxBJQGR1TLBsE5e2KxTSs1N4YYrY49thcHvQzNoHtGcel).*
 
 ![](01.jpg)
 ![](02.jpg)

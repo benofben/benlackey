@@ -4,7 +4,7 @@
 
 This is a serious contender for the craziest hike I’ve ever done. 2.5 Miles up to an exposed rock outcrop overlooking Zion...  lots of chains to hold onto while scrambling along the ridge...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105757040032523&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0kEGRUh9TbbTPYefqjYwRhfQqQrDXAkJXJx635VhkEmFHU2nB63YPQMgceRCz7WS7l).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -2,7 +2,7 @@
 
 # Autumn Alpine Meadow Stream
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105593068732323&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02ZDVjRJSbyBBG9ZEQVkjfv8uL8QZxcHACzrmNrCA4UjouEjjv6mUFQox3LN2F6vgul).*
 
 ![](01.jpg)
 ![](02.jpg)

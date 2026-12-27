@@ -4,6 +4,6 @@
 
 Today in heavy purring lumps on my lap:
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105412412468923&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02npsELBfcDzfWyHu3VaCQyocjvLZrqMhTK5rqtHeMWGErUGw3WuEb6vRqJNxQTB3kl).*
 
 ![](01.jpg)

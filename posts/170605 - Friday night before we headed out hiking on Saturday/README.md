@@ -4,7 +4,7 @@
 
 Friday night before we headed out hiking on Saturday.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105184915689293&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid08sr6kqdwJG6HtEfVQmUYGdDECeBDyYxMYn6CpxpjhwWAe7ZuHGmXw9zW8G9etUYwl).*
 
 ![](01.jpg)
 ![](02.jpg)

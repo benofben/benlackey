@@ -4,6 +4,6 @@
 
 Two RFPs I’m glad I’m not working on...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105599366686173&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105599366686173).*
 
 ![](01.jpg)

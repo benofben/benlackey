@@ -2,6 +2,6 @@
 
 # Relaxing in Leather Armchair
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105410636632713&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0WBtRLdjAar8mbqV8HkfjYtSaAordeXgdHyknf1ZnKUioBXn9JX4sFM82WM2Bzwxtl).*
 
 ![](01.jpg)

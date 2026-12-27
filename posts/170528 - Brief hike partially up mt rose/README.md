@@ -4,6 +4,6 @@
 
 Brief hike partially up mt rose
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105158817076123&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02sGGubsaQPjnMxrgYeMfUp2HjQDxTzv1mXgYPAd5NerKDXjFHAmBBYTUjBsXcSrHAl).*
 
 ![](01.jpg)

@@ -2,6 +2,6 @@
 
 # Sanding the Front Porch
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105542305262723&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02bhSBxRBZZYVXZdDsrP7hH1FM1WvtbWye1VeKdX9QDdgsGrzAZESeVcxg1tSfDHtrl).*
 
 ![](01.jpg)

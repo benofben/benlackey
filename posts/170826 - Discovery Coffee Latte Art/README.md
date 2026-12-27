@@ -2,6 +2,6 @@
 
 # Discovery Coffee Latte Art
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105471092872923&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02QK9g5rR4oR3BigtPZ1J3g3TLDzWhS1TRoYcwGgopGFscNw9gmvoiUytQV25mBWEkl).*
 
 ![](01.jpg)

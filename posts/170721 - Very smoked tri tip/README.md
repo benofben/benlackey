@@ -4,6 +4,6 @@
 
 Very smoked tri tip
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105360280696413&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid034rF8Zepap1wcQeGa9xBxFW3mrcydjFF43RgGMa9mmPPvbkqpcR2sgHM97SXjbqDgl).*
 
 ![](01.jpg)

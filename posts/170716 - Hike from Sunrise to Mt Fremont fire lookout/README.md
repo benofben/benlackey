@@ -4,7 +4,7 @@
 
 Hike from Sunrise to Mt Fremont fire lookout. Nice view of totally melted Grand Park too.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105343031543853&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02KuVNNeDmKqr8ZvmuJsNGDVSwSnwKPPyR7CTzhi7yN6p3g9A3CiiKitEyK1D3DRgzl).*
 
 ![](01.jpg)
 ![](02.jpg)

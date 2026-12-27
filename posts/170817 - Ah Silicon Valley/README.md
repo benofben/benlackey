@@ -4,6 +4,6 @@
 
 Ah Silicon Valley...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105445145776113&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02xp7kj8nEJKCwLUTuuUc7gDYWch1jSTUBTBoyMoXvDUTDK3WC5ACmjHMz9mRRsqiul).*
 
 ![](01.jpg)

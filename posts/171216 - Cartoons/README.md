@@ -4,7 +4,7 @@
 
 Cartoons
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105787548298713&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0hi2yLZCLMEskEc7YBogbBNQdicCPovDHVkjCFxBDvLZkKTodp3ojNbv4rmfrcN9Ll).*
 
 ![](01.jpg)
 ![](02.jpg)

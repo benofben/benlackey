@@ -2,7 +2,7 @@
 
 # Shelf Mushroom on Bark
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105534657264373&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0NyB9fc5FDX97iwdXmniYiSTKHSjrA8WhZYFRUpD4vuJZQe1ftSaGHUTnirX2XjuVl).*
 
 ![](01.jpg)
 ![](02.jpg)

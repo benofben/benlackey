@@ -6,7 +6,7 @@ Shasta, SF and a particle accelerator.... always nice traveling to the Bay...
 
 ![](01.jpg)
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104772526360813&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02Cz9EZqa1Zyu1c1UzszzFWA5TYkkogLmCQptGfcAf9HpYifLDhfdxMB2ccAasBaj5l).*
 
 ![](02.jpg)
 ![](03.jpg)

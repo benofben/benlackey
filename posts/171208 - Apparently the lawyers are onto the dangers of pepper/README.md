@@ -4,6 +4,6 @@
 
 Apparently the lawyers are onto the dangers of pepper flakes.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105763944505903&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02hxtMvtwXB81ccq7JdYerbfW1MPMa8MfuHFDyCyQeaVa8w1eWVb9RhbmrvphiAbiDl).*
 
 ![](01.jpg)

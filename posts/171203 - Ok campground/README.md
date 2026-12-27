@@ -4,7 +4,7 @@
 
 Ok campground.  It seems like there’s better stuff right outside the park.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105748450396223&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02WnqJNGLtEN6NRTsXG3nf7uhQ2TWuj5pCvTQNDxPt5VNKqbpCBZLg8sKL7TCkuXaul).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,7 +4,7 @@
 
 I'm in Texas.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105023010927733&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid04hBWjGycd5CUNXJT5rWgW2k3WitQiJ3swJGPjUV8p2LTgjyee8KBNEfhYewwcKXUl).*
 
 ![](01.jpg)
 ![](02.jpg)

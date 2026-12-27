@@ -4,6 +4,6 @@
 
 Today's weather - smoke and ash
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105500422605903&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0YXXUnM7FcsQ9uzWX2sqxQpY5jDcpnKSG5S6ZhfrwPksyAihNHTRzHmNdXjeDLLMZl).*
 
 ![](01.jpg)

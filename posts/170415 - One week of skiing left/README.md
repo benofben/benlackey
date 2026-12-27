@@ -4,7 +4,7 @@
 
 One week of skiing left....
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105018581259823&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid08wtTvLZbeUWT9gqbZZCsQGExyrHjeihTkYVb8SD4g3WNKEke22uN8gRQATR5ogLAl).*
 
 ![](01.jpg)
 ![](02.jpg)

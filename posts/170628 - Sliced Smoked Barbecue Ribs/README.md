@@ -2,6 +2,6 @@
 
 # Sliced Smoked Barbecue Ribs
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105274242188273&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0P7arhyYnrv3XMi1mXFuArfxgiSS2AnmbDGj8TEdLsDEVtjyzdP77cYZE7Cbbxm6Tl).*
 
 ![](01.jpg)

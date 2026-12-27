@@ -4,6 +4,6 @@
 
 The cat seems reasonably happy with life.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105609640696973&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105609640696973).*
 
 ![](01.jpg)

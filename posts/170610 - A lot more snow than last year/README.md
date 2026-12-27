@@ -4,7 +4,7 @@
 
 A lot more snow than last year.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105204694502393&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0TaxaJYgdaUKbZqrkSn6b3ebGx9ekRhQAUYFqjysV9te9YfQ4fhfJ3uHSur6n8bEhl).*
 
 ![](01.jpg)
 ![](02.jpg)

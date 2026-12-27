@@ -4,6 +4,6 @@
 
 Improves most any day...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104763652074953&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid03486AEf8gJPVtPnQXv5eEsyBqTaHXR2TWLKhD1zngs15FZgdY1nLTUWf9q8vMPEKcl).*
 
 ![](01.jpg)

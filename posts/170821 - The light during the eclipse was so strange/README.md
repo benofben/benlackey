@@ -4,7 +4,7 @@
 
 The light during the eclipse was so strange.  Also should perhaps hold back a bit when off roading the Miata (tore off a plastic panel).
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105457147389783&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0DbraDLGUaXjJpf7cgPHqSexKVDPWEmevCoBJhzJoRjEyu45NzezyJRzxQ3fEA3Pbl).*
 
 ![](01.jpg)
 ![](02.jpg)

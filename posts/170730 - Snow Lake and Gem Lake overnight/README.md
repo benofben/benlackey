@@ -4,7 +4,7 @@
 
 Snow Lake and Gem Lake overnight
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105391589298723&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0CntrAx6HYBATfvhFmpYHscz4mHzTLu9jJnUiKj4tA9XjWZAdzXoZNrVZPVCPFMtvl).*
 
 ![](01.jpg)
 ![](02.jpg)

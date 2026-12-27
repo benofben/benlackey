@@ -4,7 +4,7 @@
 
 Flaming Geyser is sort of an overstatement.  Dying salmon were really neat though.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105707065516853&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid08E4SsUrpEvXauTUDCUJpMpe3QhdYcVFu55mKRY5REVCVUK9asTPGhWBHYvFYLeZtl).*
 
 ![](01.jpg)
 ![](02.jpg)

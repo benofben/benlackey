@@ -2,6 +2,6 @@
 
 # Hikers on Mountain Summit
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105493910571073&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid035E5zZRQcKnWjbPpVPVC8Q7oD9qqbJPguYma9tySuHrjh7AfYYTmb5efgf46SjF86l).*
 
 ![](01.jpg)

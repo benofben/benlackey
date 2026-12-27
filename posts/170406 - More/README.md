@@ -4,6 +4,6 @@
 
 More...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104983571334993&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0MUnnS4SR2wYuzByNnrrLfZSWmHUMYvdjzzq2kR3B9j9VyXiNs5UMm6aS92RH2uuJl).*
 
 ![](01.jpg)

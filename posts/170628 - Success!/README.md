@@ -4,6 +4,6 @@
 
 Success!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105275024265983&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0g2wrb9bbBtBECix4jWdV36BwMDW64DC17Zm1g7EY2BxhbE2JYk9xtCTxgB8QzCWSl).*
 
 ![](01.jpg)

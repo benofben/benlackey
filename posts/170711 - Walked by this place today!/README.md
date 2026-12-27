@@ -4,6 +4,6 @@
 
 Walked by this place today!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105321313921143&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02pbXNAh7ktkGvsa429USBSoEKmP8Q6tKKnnBZSLS2RqiVc215hxjMHMhzcf9UZUjDl).*
 
 ![](01.jpg)

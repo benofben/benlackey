@@ -4,6 +4,6 @@
 
 Went for a swim!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105158812056183&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02TB3KzwVpqLSaoxHcFCXX226EC56Qg7Nx4GcdHWd1yLWDa3CqP43EW7ojoC2h4Vv9l).*
 
 ![](01.jpg)

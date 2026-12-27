@@ -4,7 +4,7 @@
 
 Sea lion redux
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104925467435673&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0JA9HAZ5yPn4Z7Pqs2NNTzcNe4qpSwvXMkLHQXgXRajBJVessUiMJQyz2VSMg1tTKl).*
 
 ![](01.jpg)
 ![](02.jpg)

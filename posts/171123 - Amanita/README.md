@@ -4,7 +4,7 @@
 
 Amanita?
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105720340179323&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0spbtP5srd31nSEXEhLWG27aqdomw8juHxPgJBLjCYbUyXWKu17LJavWPpuGPeaBRl).*
 
 ![](01.jpg)
 ![](02.jpg)

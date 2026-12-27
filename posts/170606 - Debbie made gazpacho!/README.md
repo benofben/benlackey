@@ -4,6 +4,6 @@
 
 Debbie made gazpacho!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105190509938373&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02U3H2ew343aVgfhp8tYNaZVuQs4EctVpHBXsMeoezTnQHsgd52iVQ6WM1B5GHTX9Gl).*
 
 ![](01.jpg)

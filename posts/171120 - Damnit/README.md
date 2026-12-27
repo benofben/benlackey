@@ -4,6 +4,6 @@
 
 Damnit.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105712350610483&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0w2hLgRwpZd2cGUmxr7d1eDwxcsYzBqNLroFnmRgCUBc8Bi4UBePvqj7RD1jN4UqYl).*
 
 ![](01.jpg)

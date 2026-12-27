@@ -4,6 +4,6 @@
 
 New camera is pretty good.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105717114872863&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid037rKpkhsLdazsQzJDjzNJrkDS1Wk8A2aqFLwzpd1QymKaboZP6WHHd7jAuKr74atzl).*
 
 ![](01.jpg)

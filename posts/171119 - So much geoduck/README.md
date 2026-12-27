@@ -4,6 +4,6 @@
 
 So much geoduck
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105709889143283&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02aew3t94RF87atSpESFdCqMDMGT2NnVhDdQFbSNUXQfPE8Pa8bnCRoPhsK3suCGVRl).*
 
 ![](01.jpg)

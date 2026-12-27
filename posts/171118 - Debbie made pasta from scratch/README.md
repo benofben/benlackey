@@ -4,6 +4,6 @@
 
 Debbie made pasta from scratch.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105707157387743&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0GyzmjKmhvqbsAsJWiiXq5ZWKVEHkVgJPSP58mp6zozod8VwKLCmjv9QVpEE3ff3Gl).*
 
 ![](01.jpg)

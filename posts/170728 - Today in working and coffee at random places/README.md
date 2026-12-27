@@ -4,6 +4,6 @@
 
 Today in working and coffee at random places.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105385681483033&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02nBJGeU38sFNe4fZpBWYrAZqQYPzYib3HAWHJUPUefdPW3dUqzTbXmNLpAUzG6gCMl).*
 
 ![](01.jpg)

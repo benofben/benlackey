@@ -4,7 +4,7 @@
 
 Day 1 - park was “full” so camping in BLM land.  Permit required for fires, but plenty of gun shells.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105744826618303&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0batB2FA9T8mrVJNFWtpTTmoyC8bzTVshPjGUArp1Qt6aGeuekAot7PvDxyRD5DZjl).*
 
 ![](01.jpg)
 ![](02.jpg)

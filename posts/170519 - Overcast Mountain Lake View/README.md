@@ -2,6 +2,6 @@
 
 # Overcast Mountain Lake View
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105128280047573&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0Yv8f2JLbntxxEjphJkdUwmb33PhqM8GboYLwqeZLHHWw4KaJ4mXP9qWkUeNewb4gl).*
 
 ![](01.jpg)

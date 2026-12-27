@@ -4,7 +4,7 @@
 
 Cat cafe
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105787550179943&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid033hqyFfaiCcVEVmxsP5XM2PHPSh77vZSRbbx5XH79DuwhH5jjE1oU8hBPDuTEfaFzl).*
 
 ![](01.jpg)
 ![](02.jpg)

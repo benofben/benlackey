@@ -2,6 +2,6 @@
 
 # Kalispell Antiques Market Bench
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105378643247713&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02qgsCCEs3MB2mNg4qrK1dWPHxSmnqJkGmzymbitPo9e8Zpc2ZvGgpZp9KkearjYaCl).*
 
 ![](01.jpg)

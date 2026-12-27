@@ -2,6 +2,6 @@
 
 # Latte by Cafe Window
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104921878892143&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid022nsx4bSBNicUzfstsqxtfCvdNKxhDEbpjne1BqqRdsbUaZQiEP1oJU2kYj3W4roDl).*
 
 ![](01.jpg)

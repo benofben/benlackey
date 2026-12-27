@@ -4,7 +4,7 @@
 
 Lena Lake hike
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105769003802033&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02Gy83CUqM51tr9hECECLjbpVXfn6bRPvXL1ZTidgMCpR8asNaUEooXt2U168hT3dwl).*
 
 ![](01.jpg)
 ![](02.jpg)

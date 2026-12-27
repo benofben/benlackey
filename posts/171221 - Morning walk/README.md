@@ -4,7 +4,7 @@
 
 Morning walk.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105800184231203&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid027DxdBg5eky3fZKTzAk5p6EiUnuePK8BUQtdMdAQZAcnrmw2vVYmzop7VvthNgu3Bl).*
 
 ![](01.jpg)
 ![](02.jpg)

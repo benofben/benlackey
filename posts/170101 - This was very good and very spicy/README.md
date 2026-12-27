@@ -4,7 +4,7 @@
 
 This was very good and very spicy.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104661230089433&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid05J8TE8VVhYGWJxCnDCZdebzwxdVvp4FMq7VQxJkvhVKYr1uYoZVRqejHsT4goaoml).*
 
 ![](01.jpg)
 ![](02.jpg)

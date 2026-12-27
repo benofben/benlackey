@@ -4,6 +4,6 @@
 
 Crazy.  I guess this is a scam.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105541932090563&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02CdHQT8R4FPvFXjxHoSrG5LCHBfA2YaTVhCbfHsp3nGBH84K1nnyjcyDGv8XvhzcQl).*
 
 ![](01.jpg)

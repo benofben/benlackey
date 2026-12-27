@@ -4,6 +4,6 @@
 
 Obligatory Red Rock
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105577383660333&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0es8MJXYeWeM68VJxnLVrdiKTAK5RtKjnBhHgSMRC3GYBTC4b4noRHtFttfTZEBcEl).*
 
 ![](01.jpg)

@@ -13,3 +13,5 @@ From the article...
 Wojcicki also directly addressed the engineer's dismissal. “As a company that has long supported free expression, Google obviously stands by the right that employees have to voice, publish or tweet their opinions,” she wrote. “But while people may have a right to express their beliefs in public, that does not mean companies cannot take action when women are subjected to comments that perpetuate negative stereotypes about them based on their gender.”
 
 https://www.washingtonpost.com/news/on-leadership/wp/2017/08/09/one-of-googles-highest-ranking-women-has-answered-that-controversial-memo-with-a-very-personal-essay/?utm_term=.10abd37d02fe
+
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02Q1TZWFngF8u5tTyodDzkk7HQTxjHJyuqJebn5N28ChL44JD7g6NCRghaYAg26VD6l).*

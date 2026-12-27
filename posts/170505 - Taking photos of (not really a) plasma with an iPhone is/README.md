@@ -4,6 +4,6 @@
 
 Taking photos of (not really a) plasma with an iPhone is hard.  Getting ready for cinco de mayo...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105083408620273&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0ApmeaQ2uENi2zLoLhp2vJiMxREtSi7f8sjp1sEfFPabXhmxjoFq1aY1pPCZL9YRPl).*
 
 ![](01.jpg)

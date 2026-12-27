@@ -2,6 +2,6 @@
 
 # Spaghetti Meatballs and Wine
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105579829004843&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02X6dkL4j3iZG6Z2MWz6CjSHKLh7SYk6iFCkaNjpDUx8Wysx4aUSHWKA8QKjtsQAGpl).*
 
 ![](01.jpg)

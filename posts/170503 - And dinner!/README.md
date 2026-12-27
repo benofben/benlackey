@@ -4,6 +4,6 @@
 
 And dinner!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105076973166973&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0SEYdT2nT1X39qB2fbHFNH7YfY375eRB3wd3ATuqTUrmGavfPJGAr9tMvcsgNbXRXl).*
 
 ![](01.jpg)

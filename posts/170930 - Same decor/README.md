@@ -4,6 +4,6 @@
 
 Same decor.  Upscale menu.  Weird.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105570716271833&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0dM6yKwbCQXSCropk8xaCCRysknxKoH3LTyAivq24YZVNkygKptKv59PARmU9fUkcl).*
 
 ![](01.jpg)

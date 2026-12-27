@@ -4,7 +4,7 @@
 
 Nice snow lake hike.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105709893689173&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0KAa4xysQ4tgANukyyQswUXwF7C9YvkQGKk2tGm1d5J9wXZUAfRVjQcGUrgULCkaLl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,7 +4,7 @@
 
 Wondering a bit if we have a cat now.  This one has been coming by for weeks and is really skinny.  She now seems intent on making herself at home.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105409425759313&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0BNzEWBgR6inQ8AThJtktnpWzoinnaJfFuvHZu2kkmnDQjeEYoKX59w3V2VBfHap4l).*
 
 ![](01.jpg)
 ![](02.jpg)

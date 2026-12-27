@@ -2,7 +2,7 @@
 
 # Overcast Winter Forest Valley
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105755589494413&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0PS3MqTjobSNtqqkSujB9kU2McJsumA6Y36WwuohYjG8kEbbdPRnDLvG9FTxQB6tRl).*
 
 ![](01.jpg)
 ![](02.jpg)

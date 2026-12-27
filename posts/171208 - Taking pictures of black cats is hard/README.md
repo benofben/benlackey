@@ -4,6 +4,6 @@
 
 Taking pictures of black cats is hard.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105764724173443&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0pgf7CCrE7pLnyQPzBb16zns689CERbZsMnLGyycJ1z6TEeGtVVRDJoHn28VYBmxDl).*
 
 ![](01.jpg)

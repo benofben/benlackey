@@ -4,6 +4,6 @@
 
 Don't have to imagine.  Already done it.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105421332093923&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0Uj96HN44ApukLW8UVXNiPdNSHdoy1HEd3DLSLm9ucS3twhNcs4zkbS26u1df2biQl).*
 
 ![](01.jpg)

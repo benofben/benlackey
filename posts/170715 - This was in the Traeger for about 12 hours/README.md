@@ -4,6 +4,6 @@
 
 This was in the Traeger for about 12 hours.  It's pretty good.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105339382371823&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0Y2hFiqrkXds4m155k9SWkgga5wu2k6iSCkoBULA8k2fHBUyb2Vsi6BxsVZQbv7nAl).*
 
 ![](01.jpg)

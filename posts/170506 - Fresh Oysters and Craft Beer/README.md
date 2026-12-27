@@ -2,6 +2,6 @@
 
 # Fresh Oysters and Craft Beer
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105086038390193&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0fhj4eiQMdrJSD8kskNV7efcsaRREwYMhypb1Ubj2SvhvXJ7cyxDsjEei1sHqRF2Rl).*
 
 ![](01.jpg)

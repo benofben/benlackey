@@ -8,7 +8,7 @@ So this happened.  It’s like kabuki with robots and lasers.
 
 <video controls preload="metadata" src="video-02.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105787886575803&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02ct8NJfGhfiV2gtw8evFy4s8Pr2BiQeQbbtDfiTbpEo4cAD5JsQb2Ris73zTRZhKhl).*
 
 ![](01.jpg)
 ![](02.jpg)

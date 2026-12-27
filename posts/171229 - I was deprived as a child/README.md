@@ -4,6 +4,6 @@
 
 I was deprived as a child.  Every child needs one of these.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105817816900193&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02Ae4qbKAppYxsrw62vJ6W4coEQrcdXFAoQ84pW3fa6Kj93SDfp3oRypugqMwQNwA6l).*
 
 ![](01.jpg)

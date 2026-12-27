@@ -2,7 +2,7 @@
 
 # Red Car on Beach
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104926959266033&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0VFcL5udBBmZA4A7PdCVGd1Pmqd6M9FtwF29fniZv5uoQd7gnZP65FsYZtX57znSml).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,6 +4,6 @@
 
 High tide. Out for a ride.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104807911064583&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid04Zkp8jJ3L5g1a5fkzEGAU6y5zWutiWVKguxuTHWcE8BfB7PXsd4ngYrx3Vk9Zgzwl).*
 
 ![](01.jpg)

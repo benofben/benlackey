@@ -4,7 +4,7 @@
 
 5.6 trad climb led by Collin.  5.8 top rope.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105745381276763&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02JrSXx7geXfoD8Eex4MTjiBoEx9RePJqKsmv8wqBzMLiWJPaa5vfqdej56hTTvb24l).*
 
 ![](01.jpg)
 ![](02.jpg)

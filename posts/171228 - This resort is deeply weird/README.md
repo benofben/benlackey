@@ -12,7 +12,7 @@ Regardless, it’s peaceful.  They even upgraded me to a villa with a private po
 
 <video controls preload="metadata" src="video-02.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105817252665923&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02mvSo9fkgmfgpGC76Ym8t1RPTPBxoE3sG5Qhd9qiLTAdUx3e6FFMtkznSd3Kq7MQnl).*
 
 ![](01.jpg)
 ![](02.jpg)

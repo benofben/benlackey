@@ -4,6 +4,6 @@
 
 Keeping my hands busy while on calls today...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105273339791683&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0aE2tdvEsAonrbyYbPd7qErMVBH1iQoLBTBsTeLhWEm4QimsLecdTzwPujj3eKEeUl).*
 
 ![](01.jpg)

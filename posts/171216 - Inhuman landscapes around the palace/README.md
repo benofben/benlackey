@@ -4,7 +4,7 @@
 
 Inhuman landscapes around the palace.  Frightening to imagine this 80 years ago...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105787641836263&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02ihhLZ7A5FyFTUwzKFsU3Y9q2MgCDiCwBKggoayMsJa6igAfS1Gjy4uxZ2ws4pDFil).*
 
 ![](01.jpg)
 ![](02.jpg)

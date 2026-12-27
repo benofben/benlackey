@@ -2,7 +2,7 @@
 
 # Log Bridge Over Forest Creek
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105067452077313&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid08yXUfNtDaJ9sm3YmdQcM55ubQqKxfyvx9hQPeV2kuoTNY7ScWyEHV5qji2eqSwrql).*
 
 ![](01.jpg)
 ![](02.jpg)

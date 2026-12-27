@@ -4,6 +4,6 @@
 
 Out for a walk.  Garbage and landmarks...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105138807794883&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0hGhR6JTX8PPUdmQvNQYZmfCuXjUA7bRnBm3SPPebGZBnGoXHGbPxj6id45AuD95Kl).*
 
 ![](01.jpg)

@@ -4,6 +4,6 @@
 
 Pretty sure this is hell.  Taken somewhere in Mountain View...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105404348204773&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02gtXYMAzD5NTdEBpfUaukRP9iTJP1pr9ZWTbbzuUiYgcB23Rg2hnNQ1chc2eREYy3l).*
 
 ![](01.jpg)

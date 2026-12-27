@@ -4,7 +4,7 @@
 
 3 mile hike that’s in the park brochure,  complete with ridiculous warning at the trailhead. Nice hike though...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105748454013973&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02MbT8kSDc5LNzU2CLN86T4ZpRQm4RuqrTuGfkDxozjLJhGFtvQ5ZMdABhAMyTsQC4l).*
 
 ![](01.jpg)
 ![](02.jpg)

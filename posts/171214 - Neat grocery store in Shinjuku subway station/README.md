@@ -4,7 +4,7 @@
 
 Neat grocery store in Shinjuku subway station.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105779421704473&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02SztFQ6JnVju1aETWXACq8re57JLxaJgcM67hR6WuhSyavt58KeyqGmZoPBdd6hUpl).*
 
 ![](01.jpg)
 ![](02.jpg)

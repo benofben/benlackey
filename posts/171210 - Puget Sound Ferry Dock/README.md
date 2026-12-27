@@ -2,7 +2,7 @@
 
 # Puget Sound Ferry Dock
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105770506266083&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid06Ys3cLnVqALkvHijXCncGhfm19iJYs1EdqPHynh2XJKbbupE43LnYXD4Cg6kmVTZl).*
 
 ![](01.jpg)
 ![](02.jpg)

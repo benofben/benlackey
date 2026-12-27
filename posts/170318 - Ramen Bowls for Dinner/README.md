@@ -2,6 +2,6 @@
 
 # Ramen Bowls for Dinner
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104922066346483&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0doyBVoFknZ96uCzUac6hjeaHbUDWqQkETCEozhy7ztCFXSUh3zX5uf5iiqAweZYtl).*
 
 ![](01.jpg)

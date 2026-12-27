@@ -6,6 +6,6 @@ Another day in paradise.
 
 <video controls preload="metadata" src="video-01.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105822448333763&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0hBTQ9osSQQzbckQetCcu8tAikLkgCtdTvvc6e6pq3hPu5c1SmdneeHNcSpqyJtGpl).*
 
 ![](01.jpg)

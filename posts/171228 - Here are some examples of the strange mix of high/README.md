@@ -4,7 +4,7 @@
 
 Here are some examples of the strange mix of high quality, corners cut and decay.  That said it’s really nice here.  It reminds me of Mexico and Belize.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105817386991733&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0EFkY3fAGikxQqQFyP151wyPD9N5vbm7FSD4MHo64NQTX1PNd1cBwWaCZVpC95mh2l).*
 
 ![](01.jpg)
 ![](02.jpg)

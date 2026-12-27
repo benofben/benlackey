@@ -2,6 +2,6 @@
 
 # Tortoiseshell Cat in Box
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105588180398583&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02uqnPE6AmVRPvRUkvDoL1BLys1xz8cSgN9Qo1vx2nFe5g24RpivjkpQpPUAGjSfe4l).*
 
 ![](01.jpg)

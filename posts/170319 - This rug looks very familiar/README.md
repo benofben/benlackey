@@ -4,7 +4,7 @@
 
 This rug looks very familiar.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104925894584663&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02W4TdqdWL2LdSpWLas2aHA1nNpwH8R8A6jiWwpzffcjytHViWQVXCfK1MxVfJkfo1l).*
 
 ![](01.jpg)
 ![](02.jpg)

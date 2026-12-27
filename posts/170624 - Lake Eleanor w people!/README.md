@@ -4,7 +4,7 @@
 
 Lake Eleanor w people!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105253380116033&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0KmQg5ddWDkA8vGCWpG1NTkKRZNsHLVLMzDeC7B7tdjoHT4rSursA7RRyyWgtkjjTl).*
 
 ![](01.jpg)
 ![](02.jpg)

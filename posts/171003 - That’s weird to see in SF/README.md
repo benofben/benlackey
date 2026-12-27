@@ -4,6 +4,6 @@
 
 That’s weird to see in SF
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105578703290783&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0fEKBZqxvckdfgZ1TPZixMX14XGG5UW5ntyMwTTnVTuNLiMMuSURQK6no23X9pMvNl).*
 
 ![](01.jpg)

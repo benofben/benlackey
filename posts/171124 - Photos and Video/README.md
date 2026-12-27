@@ -8,6 +8,6 @@
 
 <video controls preload="metadata" src="video-03.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105723448889443&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid09uasiTqZGtSvqHQbW9na7BdPVkkjz3LUrvq2kzWNggbF9kszHpxHMzLnnc1DGAJ7l).*
 
 ![](01.jpg)

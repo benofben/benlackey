@@ -4,6 +4,6 @@
 
 Kind of defeats the purpose...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105144747396873&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid03tf9ewTd8km2thwcRC8DrE2NxNpVTqKSDcuVc74HodV9B3jun6Z4zBYbmDTdvy2hl).*
 
 ![](01.jpg)

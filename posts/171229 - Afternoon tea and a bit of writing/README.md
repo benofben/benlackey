@@ -4,6 +4,6 @@
 
 Afternoon tea and a bit of writing.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105817700089283&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0hesFoSfmayXD69BZmeeWo6sVJDdhFinLxH6N9EGJp5CkgmRwi9C5YxnKa7WjZHyLl).*
 
 ![](01.jpg)

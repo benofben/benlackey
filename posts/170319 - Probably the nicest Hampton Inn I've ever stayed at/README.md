@@ -4,6 +4,6 @@
 
 Probably the nicest Hampton Inn I've ever stayed at...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104925312546073&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0BK4CitWXgKPVDobReZFk9FGgAthGWbJvYmS5h15ikch27SfXa5xsD868djUkWepPl).*
 
 ![](01.jpg)

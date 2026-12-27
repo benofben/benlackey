@@ -4,6 +4,6 @@
 
 Cat in box update: still in box.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105588529643693&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02UXfwcruZG49n9MD1DM32TsEAZy6rf4eGT5axURMptMbV1GADQ89ZhKBgWudNtHdul).*
 
 ![](01.jpg)

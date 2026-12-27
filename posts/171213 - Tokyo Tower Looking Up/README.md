@@ -2,6 +2,6 @@
 
 # Tokyo Tower Looking Up
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105779334718793&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02uctx4B7Mwi9FRyu7kTk9bsvmbQcbdDv9w24BZr9mhP4wuZBjJDJCs58pcwcUQ48Yl).*
 
 ![](01.jpg)

@@ -4,7 +4,7 @@
 
 Yesterday a bit tumultuous but ended well...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104689754097093&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0aVDNHKne42Cd9KhbvjiDYFWkpYmJpjDJu7Hdd2xeqhwGqS1K59fzFWK2AbB83wfdl).*
 
 ![](01.jpg)
 ![](02.jpg)

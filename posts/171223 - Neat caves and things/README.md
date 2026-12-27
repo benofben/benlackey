@@ -4,7 +4,7 @@
 
 Neat caves and things.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105802842079853&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0oj51M3gwaYAwVcZP5ecpzU8ai5TxSHsKHAxDWCXcSnxaxkibffA4yD5s6SynpN5yl).*
 
 ![](01.jpg)
 ![](02.jpg)

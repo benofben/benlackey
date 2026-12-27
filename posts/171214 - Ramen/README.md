@@ -4,6 +4,6 @@
 
 Ramen.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105779422333213&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02VT5MoxyMEKJCawEi3y7MQgTfGT797D4CwG9NtvS2xxbt1KwZupwDLkCFYR9cv38ul).*
 
 ![](01.jpg)

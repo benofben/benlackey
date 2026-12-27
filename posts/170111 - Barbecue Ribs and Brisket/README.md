@@ -2,6 +2,6 @@
 
 # Barbecue Ribs and Brisket
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104697527184763&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0RtznVX3gzQBpb7cNf7mjH7G2EPXzPsi1GcnP5qEDcG8ufAiihwAcwSrU1D7dJ78kl).*
 
 ![](01.jpg)
