@@ -2,6 +2,8 @@
 
 # Running for District 2 City Council
 
+![](01.jpg)
+
 I’m running for District 2 City Council in Tacoma.  The election is November, 2025.  My website is up here and provides some detail on my platform.  [https://benlackey.com](https://benlackey.com)
 
 If elected, I will focus on three areas.

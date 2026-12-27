@@ -2,6 +2,8 @@
 
 # Can you go home again?
 
+![](01.jpg)
+
 We're considering moving back to Boulder.  I still have the house I grew up in, a block off Pearl Street.  It's currently a rental.  We have a 1 and a 2 year old.
 
 I went to Mapleton Elementary back in the 90s.  It's since closed and subsequently reopened as a limited enrollment, paid preschool.  So, walking three blocks to elementary school is out.  From what I understand the school closed due to a demographic collapse in Boulder -- the houses are so expensive that people with kids can't afford to live there.

@@ -2,6 +2,8 @@
 
 # Where is Parks Tacoma spending money?
 
+![](01.jpg)
+
 I was just down at Titlow Park with the family.  It's a great physical park.  Unfortunately, we're falling behind on upkeep.  Most notably much of the grass is just dirt.
 
 

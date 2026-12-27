@@ -2,6 +2,11 @@
 
 # Political Mailers Paid for With your Tax Dollars
 
+![](01.jpg)
+![](02.jpg)
+![](03.jpg)
+![](04.jpg)
+
 The streets measure we're currently voting on will not fix our streets.  Instead, it allocates $200m to a slush fund that our politicians can spend on non street related items.
 
 

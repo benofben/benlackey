@@ -2,6 +2,8 @@
 
 # August 4 Primary Notes
 
+![](01.jpg)
+
 Here are my thoughts on the primary for races I get to vote in only.  I welcome your thoughts.
 
 **>> US Rep, 6th Congressional District**

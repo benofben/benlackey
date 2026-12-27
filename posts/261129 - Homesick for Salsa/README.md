@@ -2,6 +2,8 @@
 
 # Homesick for Salsa
 
+![](01.jpg)
+
 I grew up in Boulder.  My favorite salsa was Religious Experience.  It's available at King Soopers in the Boulder area.  I like it on chips.  But I also liked cooking with black beans, some fried tofu and green peppers for a burrito filling.  I remember one time up on the divide eating that.  Though, it was a staple at home too.
 
   

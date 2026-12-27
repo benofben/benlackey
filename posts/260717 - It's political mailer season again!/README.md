@@ -2,6 +2,9 @@
 
 # It's political mailer season again!
 
+![](01.jpg)
+![](02.jpg)
+
 In addition to the voter pamphlet description of the streets measure, the city sent out glossy mailers on it too.  To me this shows an ongoing disregard for the value of tax dollars.
 
 I asked Gemini “What is the cost of a direct mail piece? Color, glossy and folding.”

@@ -2,6 +2,8 @@
 
 # (Satire) - TRAGEDY IN TOPEKA: 4-Inch Concrete Incline Fails Catastrophically, Claiming Five Lives
 
+![](01.jpg)
+
 **TOPEKA, KS** — Tragedy struck the heartland Tuesday afternoon when a newly installed, two-foot-wide ADA sidewalk ramp suffered a structural failure of unprecedented proportions. The concrete incline, designed to bridge a harrowing four-inch drop from sidewalk to street level, abruptly gave way during peak pedestrian traffic, leaving five dead and a nation grappling with the terrifying reality of suburban accessibility infrastructure.
 
 Local authorities described the scene at the corner of 4th and Elm as "pure, unadulterated carnage." Eyewitnesses reported hearing a sound "like a crack of thunder, if thunder were made of mild dust and complete civil negligence," before the six-square-foot patch of poured cement buckled.

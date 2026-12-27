@@ -2,6 +2,9 @@
 
 # Garfield Park Repair Requests
 
+![](01.jpg)
+![](02.jpg)
+
 This is an email I sent Parks following up on a piece of exercise equipment that has been broken for years.  Initially Parks lied to me saying that a replacement was not available.  I got a quote for the replacement from the manufacturer, Kompan.
 
 When presented with that quote, Parks said I'd misunderstood their earlier email and that budget wasn't available.  This was after we passed that crazy new $155m bond for Parks.

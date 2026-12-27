@@ -2,6 +2,8 @@
 
 # King 5 Story on the Streets Measure
 
+![](01.jpg)
+
 King 5 interviewed me for this story.  I was standing on a section of 6th that measures 4/100 on the pavement condition index (PCI).  86/100 would be good condition.
 
 The clip they showed was disappointing.  In it I speak about how the tax rate is a percentage, so the $120 will increase at the rate of inflation over a decade.  So this will cost us more than $120 each.

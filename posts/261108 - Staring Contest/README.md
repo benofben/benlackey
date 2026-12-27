@@ -2,4 +2,6 @@
 
 # Staring Contest
 
+![](01.jpg)
+
 *Originally posted on [r/Siamesecats](https://www.reddit.com/r/Siamesecats/comments/1xrk269/staring_contest/).*

@@ -2,6 +2,8 @@
 
 # 6th and Sprague Intersection
 
+![](01.jpg)
+
 This is the brand new bike lane at the intersection of 6th, Sprague and Division.  I took a picture right before the light changed.  It's such a bummer because this setup is worse than if they'd just done nothing.
 
 

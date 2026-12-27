@@ -2,4 +2,6 @@
 
 # Siamese Bathroom Trashcan Cat
 
+![](01.jpg)
+
 *Originally posted on [r/Siamesecats](https://www.reddit.com/r/Siamesecats/comments/1o6uj3q/siamese_bathroom_trashcan_cat/).*

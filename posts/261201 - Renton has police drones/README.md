@@ -2,6 +2,8 @@
 
 # Renton has police drones.
 
+![](01.jpg)
+
 I really love the [Neanderthal Parallax books](https://www.amazon.com/Neanderthal-Parallax/dp/B08L3W262D).  In them Sawyer imagines a universe parallel to ours.  Neanderthals never died out.  We did.
 
 Their society develops differently from ours.  They grow, rather than build, houses.  They have ubiquitous surveillance.  Murders happen.  However, they are only a crime of passion.  No one gets away with a murder as there is an incontrovertible record of it.

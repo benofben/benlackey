@@ -2,6 +2,8 @@
 
 # On Ballot Measures
 
+![](01.jpg)
+
 It seems Washington is special.
 
 Over on Facebook, [Jonathan Choe posted this](https://www.facebook.com/ChoeShow/posts/pfbid07Mp1AS8ZqzQ7t92BAM11RYkL5byJREXkDXZ1Q7N1MbUfbNbD7Mcyt6UBg7XDFocUl).  It was missing some context, so I went Googling for the source.  That is [here](https://ballotpedia.org/List_of_voter-approved_ballot_measures_overturned_by_courts).  I particularly enjoyed the attached graphic.

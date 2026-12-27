@@ -2,6 +2,8 @@
 
 # Tacoma isn't building enough housing.
 
+![](01.jpg)
+
 From the One Tacoma: Comprehensive plan here, Tacoma is not building enough housing.  We're not tracking with the plan.  
 
 [https://cms.tacoma.gov/Planning/Comprehensive%20Plan/Tacoma%20Comp%20Plan%2005\_H.pdf](https://cms.tacoma.gov/Planning/Comprehensive%20Plan/Tacoma%20Comp%20Plan%2005_H.pdf)

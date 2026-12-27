@@ -2,6 +2,8 @@
 
 # A note to the mayor on streets
 
+![](01.jpg)
+
 Here's a note I just sent the mayor regarding street surfaces.  I'd encourage others to speak up.  Perhaps we can ensure the $200m we're now being taxed is not squandered.
 
 \----

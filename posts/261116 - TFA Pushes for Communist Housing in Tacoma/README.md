@@ -2,6 +2,8 @@
 
 # TFA Pushes for Communist Housing in Tacoma
 
+![](01.jpg)
+
 Hot off the heels of their somewhat dishonestly earned election victory, Tacoma for All is now pushing their true agenda --- communist public housing:
 
 [https://www.facebook.com/share/p/1CJdP8oZfQ/](https://www.facebook.com/share/p/1CJdP8oZfQ/)

@@ -2,6 +2,8 @@
 
 # The Builders Party
 
+![](01.jpg)
+
 I'm pretty disgusted with both the Democrats and Republicans.  They should present a useful dichotomoy:
 
 * Democrats - High taxes funding large government social programs. 

@@ -2,6 +2,8 @@
 
 # Attractive Nuisance
 
+![](01.jpg)
+
 The road measure isn’t going to repair our roads.  Instead the money is going to be spent elsewhere.  The only path I see is to:
 
 1. Vote no

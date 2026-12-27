@@ -2,6 +2,8 @@
 
 # What is the impact of the Xitco sales?
 
+![](01.jpg)
+
 In the words of Arlo Guthrie, "Kid, we don't like your kind."
 
 # Direct

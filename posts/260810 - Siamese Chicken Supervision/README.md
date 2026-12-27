@@ -2,4 +2,6 @@
 
 # Siamese Chicken Supervision
 
+![](01.jpg)
+
 *Originally posted on [r/Siamesecats](https://www.reddit.com/r/Siamesecats/comments/1vkzg9m/siamese_chicken_supervision/).*

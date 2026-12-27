@@ -2,6 +2,8 @@
 
 # Tacoma for All is a Donation Grift
 
+![](01.jpg)
+
 **"The cleverest trick used in propaganda against Germany during the war was to accuse Germany of what our enemies themselves were doing." -Goebbels**
 
 Zev at Tacoma for All loves to record videos talking about money pouring in to fight them.  Interpreted charitably, it's a gross exaggeration.  The truth is there is so little capital invested in Tacoma that the entrenched interests who would fight this measure in a functional economy just don't exist.  That's why the people who wrote the statement against the measure are me (small time landlord with 3 properties in Tacoma), a retired lawyer and a small time property manager.  The billionaires were not present.  The opposition is pitiful and disorganized.
