@@ -30,7 +30,7 @@ Stepping back, we have a few players:
 * **Frontier Labs** — Market incentives to lead with high-quality closed-weight models. Incentives to leverage their scale and influence for regulatory capture.
 * **Non-AI Tech** — Existing walled gardens. Incentive to expose their AI within the garden, but restrict access to third parties.
 
-In this environment it seems unlikely the world will open to MCP. But I don't think it needs to:
+In this environment it seems unlikely the world will open their backend systems to MCP. But I don't think it needs to:
 
 1. Existing walled gardens must let users browse to use their products.
 2. ⇒ They must let AI browse too.
