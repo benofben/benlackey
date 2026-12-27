@@ -4,6 +4,6 @@
 
 It is time.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10110279618364293&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02jzBFdKtNQUeaRpTUKWj8A2mbW5jXiAA1Nonx2UtWH725yh4RrXs8HNnu2SfFK3Esl).*
 
 ![](01.jpg)

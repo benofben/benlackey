@@ -4,6 +4,6 @@
 
 Working on one of the logs blocking the trail…
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10110266794233953&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0HbVMhxRMozLihuoaUcRa4cFXhVWHoh7yPgW51XZg6c94hkKcxUewu34iGFx3xWEhl).*
 
 ![](01.jpg)

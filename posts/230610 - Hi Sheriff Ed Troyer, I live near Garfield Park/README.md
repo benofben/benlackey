@@ -19,7 +19,7 @@ Update - It looks like it's not possible to tag Ed Troyer on Facebook.
 Thanks,
 Ben Lackey
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10110217323214273&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02AJ4HvVqodnZR61C8SZVtX3DGnmeu7QgwJSsKGv7bnbPGDsQBTPTq9kFvR8uBkdQl).*
 
 ![](01.jpg)
 ![](02.jpg)

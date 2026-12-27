@@ -9,3 +9,5 @@ Our parks should be open to all at all times.  They should not be restricted and
 Here's my previous feedback to Rainier NP on other proposed restrictions: https://docs.google.com/document/d/1xHvR0rt6BQtHJaggMGSpYMps_ccmkf4M0Ap2U2xdPRc/edit?usp=sharing
 
 <https://chng.it/mHJt2rBhsf>
+
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0YN7MFBzNLtqGjbKGARetdM9apkKzDi53n9YeZrcNVfgxGK22Fmdbh1BND4k7rxNl).*

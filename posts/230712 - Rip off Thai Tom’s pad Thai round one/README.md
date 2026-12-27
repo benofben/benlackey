@@ -4,7 +4,7 @@
 
 Rip off Thai Tom’s pad Thai round one.  Not terrible.  Good char.  Need more sour more fish and shrimp. Spice level correct.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10110277932966843&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02hDJzkoALvELCMFTi81abUgYin4hweojCwvb1ghC2c912GhHmdYPwTRB4dyZRAm2yl).*
 
 ![](01.jpg)
 ![](02.jpg)

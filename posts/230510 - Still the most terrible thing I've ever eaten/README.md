@@ -4,7 +4,7 @@
 
 Still the most terrible thing I've ever eaten...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106915164950903&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0XF3YGtjrdbKpdPwY8oJqbRDD4UA9wYbm11UBNut9xaQMf6Qdm2ccW2R5UHptKBdYl).*
 
 ![](01.jpg)
 ![](02.jpg)
