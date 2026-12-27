@@ -22,7 +22,7 @@ Then Apple and I ditched the babies for sushi at THEKOI tonight.
 
 <video controls preload="metadata" src="video-03.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113225340303913&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0yMThdHecLC6L8kDgT1KRV293Z8BBoDkwJv9HNjcszwmih6nyuZBep5mAc3y1kje2l).*
 
 ![](01.jpg)
 ![](02.jpg)

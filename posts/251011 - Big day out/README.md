@@ -4,7 +4,7 @@
 
 Big day out.  Channa masala at the Proctor Market.  Listened to margarita vile and mr tambourine man covers… Coffee and maple old fashioned at Top Pot.  On to Johann’s first birthday / Oktoberfest.   Then home and some chicken time…
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113186944584243&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid034o5STmw7tbMMVMn1dSgtnteG1YXAPXaVRWeZZ5NsHEPrKGKFGuZC5eMhU4EsMz8al).*
 
 ![](01.jpg)
 ![](02.jpg)

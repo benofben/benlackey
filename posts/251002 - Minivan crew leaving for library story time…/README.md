@@ -4,6 +4,6 @@
 
 Minivan crew leaving for library story time…
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113144184570653&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0mADWaoz8DBtrwt4EY2CTYqq1WUNEyRp84EDqdDCC6yEUBFgQ8aNomo7UFdMCSVmFl).*
 
 ![](01.jpg)

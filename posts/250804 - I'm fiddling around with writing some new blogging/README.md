@@ -12,3 +12,5 @@ I'm so sick of all the walled gardens.
 Happily the censorship is only the walled gardens so far.
 
 Europe has it worse where people are getting jail time for saying untoward things.  I'm a bit worried that an open free speech internet was a brief anomaly we got to enjoy from say 1995-2010.  Now maybe it's just gone?
+
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0mWkLYuskkCidBW1exRLhRu3SuNkXKMuVXKLDotGydkE22Qp1aZgAKjTJht9VPXKnl).*

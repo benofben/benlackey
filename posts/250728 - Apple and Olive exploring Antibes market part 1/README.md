@@ -16,7 +16,7 @@ Apple and Olive exploring Antibes market part 1.  I was at the pool working on a
 
 <video controls preload="metadata" src="video-06.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112857146317613&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0ve6ASUiUPe6agiynC48HKCSVEd1BvEwRRE6Eb7rVdRMUB63VRRwghEUhLxuM8Jpsl).*
 
 ![](01.jpg)
 ![](02.jpg)

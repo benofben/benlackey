@@ -4,7 +4,7 @@
 
 This was very nice.  The food was great.  The staff pleasant.  A child played with Olive too.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112598170826573&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0oJAqW5FRkTZSyTeV9EtZKVjJMbnfhqm6KKWNMfJ2rD32CPRFaMru9XebZFBVHTpsl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -12,3 +12,5 @@ Do you think this is dumb too?  Then write —
 * WTA to request they run more work parties state wide, working as a volunteer organization as they claim to be, not the exclusive club they act like. 
 
 https://www.wta.org/volunteer/schedule/workparty/a2mPB000001aLq9/
+
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0hym6Tjst34MvgHbKqsYmqzyHGHWWUfaWWjLQJuaJYZMaMrKvGjftmCFws3WJ1s8nl).*

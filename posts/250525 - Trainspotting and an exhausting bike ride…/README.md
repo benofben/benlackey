@@ -4,7 +4,7 @@
 
 Trainspotting and an exhausting bike ride…
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112528302243773&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02wBYKnPYJVV1GM5zf2Km8BtqQ3iDxTEhpnnByM4nvyRu8MfaVaiaeMtidjnYReprUl).*
 
 ![](01.jpg)
 ![](02.jpg)

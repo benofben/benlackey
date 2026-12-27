@@ -4,7 +4,7 @@
 
 Pistachio ice cream and a meringue for the little guy…
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112861638869503&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0uCKqq2qLLBaCpiDz5EwC3eRtCGv5Wb9Htk1Kg1HGHoxD1HyzS1jULSXdj6azxryHl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -16,7 +16,7 @@ I think of Robert’s not native Juniper in Garfield Gulch where the native ceda
 
 I argued for Tomato (Tom) Sawyer but was overruled. Though if twins ever happen I’ve been told they can be Huckleberry and Tomato.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113127346903473&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02XinPUPBYqyJzpw8DhKA7CVypSFeJU49mWsmmwdBBZyU7EgD5qK7Xmp4rCMnAmxt6l).*
 
 ![](01.jpg)
 ![](02.jpg)

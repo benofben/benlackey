@@ -4,7 +4,7 @@
 
 The baby is helping with the BBQ…
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112973527184423&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0ZsB5xSj1gyxbXr6jAR2CNnx35pZNWSXJbPfiQcSbd2ZqfhGF9L6q76jKKTXwbzKrl).*
 
 ![](01.jpg)
 ![](02.jpg)

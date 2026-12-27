@@ -4,6 +4,6 @@
 
 Just hanging out on the gas pump…
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112906530526263&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0CKoyEgvBJZtcG77yrnVUWs4LaKbmzFt24MfEMLEkqnfXwaXfuszvGsaC6TGJRw4ol).*
 
 ![](01.jpg)

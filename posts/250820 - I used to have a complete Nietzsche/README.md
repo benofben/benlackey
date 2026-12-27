@@ -9,3 +9,5 @@ The only in print complete works in English seems to be Stanford University Pres
 I suppose there’s just not much market for piles of grumpy ravings by a syphilitic German translated to English.  I imagine if you’re truly serious about it, you just read the (still in print) German edition.
 
 All this is making me think I probably ought to buy that complete Heinlein I've been eyeing for months before it disappears forever.
+
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02iXkvifUamta56SMwhyvLRVi5rn75ejUg6Ysy8eTMdkZfkWpZjxc2iqujzN8R7xHZl).*

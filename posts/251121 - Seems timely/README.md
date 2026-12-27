@@ -4,6 +4,6 @@
 
 Seems timely.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113378145171733&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0faxLv9cL5VTWW1Hvgbtc5gQ8rgTJjWyCjhHTb4Ak4Cb1oxqm75JsH2xaNuon6VC7l).*
 
 ![](01.jpg)

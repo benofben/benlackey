@@ -6,6 +6,6 @@ Wet scooting
 
 <video controls preload="metadata" src="video-01.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112865641123953&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid06VG1yeswCSAHvfaVPxYhQmKEofCbAjY9hyPXyazaR421XKmYmVB41ReeUtyeHVMgl).*
 
 ![](01.jpg)

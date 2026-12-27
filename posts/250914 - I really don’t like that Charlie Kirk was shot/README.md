@@ -37,3 +37,5 @@ Why are our public spaces increasingly shuttered?  --- Let me name a few around 
 Why can’t we build?  --- We make shoddy repairs to bridges, kicking the can down the road.  Similarly we refurbish ferries past their service lives, pretending that was the idea all along.  The Seattle Metro area has been building a slow light rail system for years.  Connection between Tacoma and Seattle has been kicked out multiple times.  It’s currently 2035 but hard to imagine it will even land then without change.  The ongoing failure of California High Speed Rail should not be our local model.
 
 I want the left to win.  I believe government should fix things that laissez faire economics cannot.  But to do that, a reinvention is going to be required.  We’re going to have to drop totalitarian impulses and get back to free speech.  From there, the building of things is going to be needed.
+
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02NyijgAJravvALhWqhoDrJTgYD7m1nAAZ4nLR2jHN6NyLJcvTrDn9rWJ4HMSsGzGkl).*

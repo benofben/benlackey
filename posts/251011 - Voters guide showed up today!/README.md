@@ -4,6 +4,6 @@
 
 Voters guide showed up today!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113185271362393&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0dVjNZxDPkLRe3jV4Komm4bQJFTU64iLBHA2vZsHGFAYCC7wjd9YPuvC1BNcaWhV7l).*
 
 ![](01.jpg)

@@ -36,7 +36,7 @@ I know the idea of a melting pot has become politically unpopular.  Unfortunatel
 
 While I write this the bartender is working the lights with a duster in the colors of the revolution — Liberté, égalité, fraternité.  Vive la France!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112907081836433&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0rtS75KtYK96WWqN6MhK1ZAp9DXu1EEPqJbXvyj9DsnYBrABR6w4GayPT8vShpqFTl).*
 
 ![](01.jpg)
 ![](02.jpg)

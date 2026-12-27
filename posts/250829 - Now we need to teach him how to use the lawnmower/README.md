@@ -4,7 +4,7 @@
 
 Now we need to teach him how to use the lawnmower.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112991510296123&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid028H1SAxyfiYk679Hg8A5imDoG5k3QGsgB9Uos1hutYhUb4QmvvLXHvmYSybftKMqgl).*
 
 ![](01.jpg)
 ![](02.jpg)

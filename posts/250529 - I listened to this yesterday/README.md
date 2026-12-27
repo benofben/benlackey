@@ -10,3 +10,5 @@ The argument makes sense to me.  Living in stairwells in the Port Authority isnâ
 (2) Shelter for those people to go into, so removing camps doesnâ€™t devolve into shuffling them around.
 
 If NYC was able to do this in the 90s, surely Tacoma can with our much smaller population and much smaller crime problems today.
+
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0fp4RREYBeDuPGLPzFYc6sfBRuDDMHvTWTQMZ8Eg9wEviF7x82NXG2Ni92thahJLbl).*

@@ -4,7 +4,7 @@
 
 Bowling (very poorly) with some people from Apples class…
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112783816171813&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0U5MTqEv2xFesVgthYgH9WG2EEPjaHnauVwCT6LrrnsRY4MRVDvSVK39x2U3g38GEl).*
 
 ![](01.jpg)
 ![](02.jpg)

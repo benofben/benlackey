@@ -8,7 +8,7 @@ I’ll take the two foot tall one…
 
 <video controls preload="metadata" src="video-02.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113397077301593&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02juotKDhPGgQykzF5PZiPuMsfPns6NKaWeL55hh32symnnSMhzPkCb5CUrDaxMbERl).*
 
 ![](01.jpg)
 ![](02.jpg)

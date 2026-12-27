@@ -4,7 +4,7 @@
 
 Olive got a recorder.  It may be too big for him.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113171059098883&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02VV9i5pK4sWDXEp4QsZP7NpDgZoaucU1KGCsAstKs292ndKFQHCdg8Exg9a4apXPxl).*
 
 ![](01.jpg)
 ![](02.jpg)

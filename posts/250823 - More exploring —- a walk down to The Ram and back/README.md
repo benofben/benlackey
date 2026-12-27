@@ -4,7 +4,7 @@
 
 More exploring —- a walk down to The Ram and back. Chickens.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112967889901583&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0DumMZLQQzPKjToCzE7SGjVfZ1tUSTBQX9uVhtTWRR92892yeLTG8SXzfsnPPTp5bl).*
 
 ![](01.jpg)
 ![](02.jpg)

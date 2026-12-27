@@ -6,7 +6,7 @@ Twin Falls yesterday.
 
 This was Olives first foraging experience.  He had miners lettuce and seemed to enjoy it.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112474310239183&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid021sNCVHccUaJA4RwEbohSbWRV7qxhQHsV1BBfJKdJkSmNLBaJpqfCtnceng58zo1Fl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,7 +4,7 @@
 
 Reconstruction medieval huts
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112760515187173&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02XDWpt4ux3X6pPrcaZGqHZzYcJZdbXXkVewYWqHqjtytcZEF6EL4jE4gHXwvwH8m9l).*
 
 ![](01.jpg)
 ![](02.jpg)

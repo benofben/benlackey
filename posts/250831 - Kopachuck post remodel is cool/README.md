@@ -4,7 +4,7 @@
 
 Kopachuck post remodel is cool.  The baby walked nearly the whole way back up from the water too.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113000716910993&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid08czdG3MVCVMzhczHNToahB5QTanoQdyNJqagk99WjUzKov7HxBRiaK812NNH6vTSl).*
 
 ![](01.jpg)
 ![](02.jpg)

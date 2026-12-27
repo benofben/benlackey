@@ -4,7 +4,7 @@
 
 Made it up the stairs. First Costco sample.  Hung out with the chickens.  Helped reload the weed whacker.  Second trip to the dump.  All while Apple was learning to sail….
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112526045007293&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02NgaGaLpEq8NVNhMc9Qb4wKY2xcHyKJRGLScWZVFaojKEHNnJAjk8S6QwNDQfn4Rul).*
 
 ![](01.jpg)
 ![](02.jpg)

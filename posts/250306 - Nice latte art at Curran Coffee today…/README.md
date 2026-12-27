@@ -4,6 +4,6 @@
 
 Nice latte art at Curran Coffee today…
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112205028881183&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02xPysh7LwHf565Bm8ZgWj6r2yLcB6asDyDdWnqPHqdR4L9vuTTJ9bAPzANwwEvr4sl).*
 
 ![](01.jpg)

@@ -14,7 +14,7 @@ RIP Kitchen Aid, TIBCO, the messaging appliance, etc. Onward and upward.
 
 <video controls preload="metadata" src="video-01.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113023959492673&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02cjpzeVYvx2FEWTDqXrK4P5r7NQdQFYF3Q7AGHxerwXF8Xy76J7y7xEyyB3uqZ1UVl).*
 
 ![](01.jpg)
 ![](02.jpg)

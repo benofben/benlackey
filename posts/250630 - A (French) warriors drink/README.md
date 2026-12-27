@@ -4,7 +4,7 @@
 
 A (French) warriors drink
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112706769498963&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0XUNLQrTTjPdkpSakWgeorJXrJXhjitxsnp7MDy5iequX9121X2GC5k2BtpE1CYbNl).*
 
 ![](01.jpg)
 ![](02.jpg)

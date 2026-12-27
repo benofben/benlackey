@@ -4,7 +4,7 @@
 
 Morning scooting
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112733621936463&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02zZTrXyXyz4oH5doQkpBnvQ1Yb2xPMen5qz9KvPfrESXKY6hV8JaWscQBb94qSNfXl).*
 
 ![](01.jpg)
 ![](02.jpg)

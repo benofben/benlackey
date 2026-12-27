@@ -6,7 +6,7 @@ Dinner at Hotel Juana first night in Antibes...
 
 <video controls preload="metadata" src="video-01.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112857141377513&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid05Z6EfttctN9rxfnkAcanKXnBQY6SMs3ik23W1TsKpZMUx7XaQHaKQxR9175fRNQWl).*
 
 ![](01.jpg)
 ![](02.jpg)

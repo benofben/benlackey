@@ -4,7 +4,7 @@
 
 Chateau d’Artias hike
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112815365751203&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02YMYBdKDVXiPW7fKQFQmW2eX64RqBnpzcGrzfrirAjvnDF4nRs4wS9gC2vSxZMJ3l).*
 
 ![](01.jpg)
 ![](02.jpg)

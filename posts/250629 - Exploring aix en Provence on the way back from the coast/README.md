@@ -8,7 +8,7 @@ Exploring aix en Provence on the way back from the coast.
 
 <video controls preload="metadata" src="video-02.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112701187350633&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02d53p2APGLoaQ8kLP6xr4rB2pPSqeYjBc6ETWu45bLXGm3PMtGMZR2iJ1M494Y21wl).*
 
 ![](01.jpg)
 ![](02.jpg)

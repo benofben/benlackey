@@ -4,7 +4,7 @@
 
 Apple made David Chang’s egg dish…
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113374198251393&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid028VnWXSeCVmw3YTPhkX69NRcgHJepvL6XANN8yk8YH52vtAnKsdDZsjJejEs4s4aWl).*
 
 ![](01.jpg)
 ![](02.jpg)

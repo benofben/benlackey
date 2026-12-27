@@ -4,7 +4,7 @@
 
 Lazy day.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112670525252723&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02L3nk2owY3MM9ddaVBiqMLhgdsWzXsqfekX7r288Y8TnkwT2EqP2NVkmgr6QuWyf1l).*
 
 ![](01.jpg)
 ![](02.jpg)

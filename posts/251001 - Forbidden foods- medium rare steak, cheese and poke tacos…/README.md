@@ -4,7 +4,7 @@
 
 Forbidden foods- medium rare steak, cheese and poke tacos…
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113142651198543&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0eYzrKecxZdJ1Jh4LrDFm5PYBW54giLUKq9tJqPtoUCZGt1b83UQWWMThUzJCLGejl).*
 
 ![](01.jpg)
 ![](02.jpg)

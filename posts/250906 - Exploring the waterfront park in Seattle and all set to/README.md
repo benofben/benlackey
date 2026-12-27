@@ -4,7 +4,7 @@
 
 Exploring the waterfront park in Seattle and all set to BBQ tomorrow….
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113029640023843&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0EeMiHcPctrdPizoGS8npySSGcbiP4zeDD2dwZWDeQRJ2VmUYtLWkYDHcR5APC8z3l).*
 
 ![](01.jpg)
 ![](02.jpg)

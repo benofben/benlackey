@@ -13,7 +13,7 @@ Those two items would improve cycling in Tacoma 100x more than unusable bike lan
 
 Unrelated - apparently the port exports 43% of the country's apples.  We also grow more potatoes in Washington than Idaho does.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113154691774133&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02kSc8GNXq58BnwdLSmL1TLPBzi2tot3NjaLzQ5ia8zqU78LJYpUdYXiMQsWLoQ9Zel).*
 
 ![](01.jpg)
 ![](02.jpg)

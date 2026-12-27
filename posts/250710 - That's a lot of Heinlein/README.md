@@ -12,3 +12,5 @@ Online the other day I saw someone calling him a fascist.  They were talking abo
 Revisionism is a strange disease.  The cause often seems to be not reading enough.  His books are weird in their own time and anachronistic in ours.  But, I'd argue reading a novel point of view is worthwhile.
 
 <https://www.heinleinbooks.com/product-page/robert-a-heinlein-u-s-purchase-only>
+
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02ptT94sTix6GP3YryRR9gzGwmmsWEezzJZ8Z9R64dWjUWCvTCZbFEdxBoJut4izDTl).*

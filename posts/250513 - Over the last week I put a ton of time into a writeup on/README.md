@@ -7,3 +7,5 @@ Over the last week I put a ton of time into a writeup on the homeless situation 
 That's led to my creation of a free speech Tacoma ghost town over here.  Please enjoy.
 
 <https://www.reddit.com/r/radiofreetacoma/>
+
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0xDPX2g2xfr6aYkpcRniLKUVZQBcahZiasLdgW2w5FTjQRP4CYRMs31gQWuwANB2kl).*

@@ -2,6 +2,6 @@
 
 # Handmade Ceramic Bird Mug
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108621887615003&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid036vbQQzYDshK5PMvTEL33X9uRs4XeduKRfihfjvL3ZhGENUiSdULZR2aGaM6TU6Ybl).*
 
 ![](01.jpg)

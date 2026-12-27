@@ -4,7 +4,7 @@
 
 Ice cream contention
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113374190596733&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0vKQzYb1uoWsdsZ6pC7y9GxgN3LZkyKskrVnpnHXqniym5uABvEa1odxpLsBkZ7GNl).*
 
 ![](01.jpg)
 ![](02.jpg)

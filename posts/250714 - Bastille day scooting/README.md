@@ -4,6 +4,6 @@
 
 Bastille day scooting.  Very high speed.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112800543689733&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0HA3VWjZsVqwHbS9mEYEFDnsfiV8AsC2RnkRGY2yU1fhrRDZJTGPqKeqU19zSUwtLl).*
 
 ![](01.jpg)

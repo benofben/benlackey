@@ -6,7 +6,7 @@ More yard work.  Cider from the apple tree.
 
 <video controls preload="metadata" src="video-01.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113197424926553&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0xmw774woKdpmiRBauLy8nZhDso9NYQJjmR94VnE2TEm7NfHJfm2g6VgpixDKyzSVl).*
 
 ![](01.jpg)
 ![](02.jpg)

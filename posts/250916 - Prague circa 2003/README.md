@@ -4,7 +4,7 @@
 
 Prague circa 2003.  Maybe a different year?  Greetings from current Prague.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113073871897813&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02FKLxUjvztTrFiS8SPfrAyVq6bz2kuhFvb9VfcDivDBN6j7fEdMFW64RR9uyBW11ml).*
 
 ![](01.jpg)
 ![](02.jpg)

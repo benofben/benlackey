@@ -4,7 +4,7 @@
 
 Proctor Farmers market bike ride….
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112996036924723&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0UaBfTWXSCtTDttEziXt5M4k6paCLfTRZ8btXpfDyYU5hcWAPP2iV5whz1FoXRwzzl).*
 
 ![](01.jpg)
 ![](02.jpg)

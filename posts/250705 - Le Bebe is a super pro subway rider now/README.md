@@ -6,7 +6,7 @@ Le Bebe is a super pro subway rider now. He also apparently likes foie gras.  We
 
 <video controls preload="metadata" src="video-01.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112742536511583&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02CcxQJX9jTzv9TpM6s6wLAjPpBsGbtBLQiWKWr1eW3zJvZPkDk8XACjS2tQA8EKRYl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -8,7 +8,7 @@ Exploring Beaujolais with some recommendations from a friend.
 
 <video controls preload="metadata" src="video-02.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112750721598603&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0qLt6cNeStVecqnBYHb9KBTdLzoj5TcXryet3nBocgLEw4UDTxmx5ueaH4hTaKo1Xl).*
 
 ![](01.jpg)
 ![](02.jpg)

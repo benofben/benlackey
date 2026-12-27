@@ -13,7 +13,7 @@ I like how it picked your espresso machine.
 ![](07.jpg)
 ![](08.jpg)
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107629554942633&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02ZfpGg9LHhvPtooHpsz6DxfDxDKQMoKsebPLAemsAmDwg3nY7PvbSujbroQ4pfo37l).*
 
 ![](09.jpg)
 ![](10.jpg)

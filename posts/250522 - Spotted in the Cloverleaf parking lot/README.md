@@ -4,7 +4,7 @@
 
 Spotted in the Cloverleaf parking lot.  Pretty cool…
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112518068437403&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0xjrkqDc5gZJmwFnDwm6WF8E2CasWsZFRS9xQjde6MTzrdqjczDDqZ91W41JqD3xGl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,7 +4,7 @@
 
 Le Bebe experimenting with a spoon — a series
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112803129862023&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid034HUsirQCJRYyHgDKYq8Y8K2HZUrbpFXW7zisvLvn7ZxGrcCGMN6n3WcjHydJ6ACGl).*
 
 ![](01.jpg)
 ![](02.jpg)

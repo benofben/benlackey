@@ -8,7 +8,7 @@ Pasarelle des Gorges du Lignon —- nice hike.
 
 <video controls preload="metadata" src="video-02.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112634784332813&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0V9PFq7xvRrrcAQbVf6SWrGc8MxgG2vgxVcDhuCZbH6LNtXrPho9HWxmRAnZiAU6zl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,6 +4,6 @@
 
 Awaiting its next rider….
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113127529901743&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0ZU2EoUinsh4NrYLC7WkaMZpXVnkrzrtZ3jgPAbjyfMMGYsJTZgYxicwGoi5z69Aml).*
 
 ![](01.jpg)

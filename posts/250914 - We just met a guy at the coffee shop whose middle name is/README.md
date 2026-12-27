@@ -4,6 +4,6 @@
 
 We just met a guy at the coffee shop whose middle name is Voltaire. His bike is also awesome. It’s Korean but looks like a GT.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113064233508223&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid036YyG46jwu6mVdeTAYExKiMmF3eiZxcvKuHwpkhASjB2LCAs3ekV6TQ3N1kq1kwR8l).*
 
 ![](01.jpg)

@@ -4,7 +4,7 @@
 
 We are a Montessori household.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113201640792923&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0exUhdDtWASi3sSdUL9tm9nLfnVxEaYnibSm6D21rXu88CgEF66JhuimEgnCG8eivl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -8,7 +8,7 @@ The afternoon was a Filipino event at the cultural center.  Apple Lackey tried o
 
 Tomorrow I’m off to Sweden for the week.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113251350000273&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02QYaoc1tSq7w7V6ms45Ea3R5WFTUQptq1LdWw9shVjnv2yugYynUy6UZzuCbU5eqNl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -6,7 +6,7 @@ Another successful outing — Curran, Dune Park, Thai at Ruston for lunch — po
 
 I know I go on a lot about crumbling infrastructure— but man oh man I wish the waterfront path didn’t have crazy tree root speed bumps in it. Though it is kinda funny when they jolt Olive awake…
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113158153127553&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0iKJtYnLSNfs6ex4wCVrrwp1jeBrhTEsniv8AFXgBVimrkoL2h9VBEjafwRJo3iCSl).*
 
 ![](01.jpg)
 ![](02.jpg)

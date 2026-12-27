@@ -4,7 +4,7 @@
 
 Exploring Le Puy in which it is too hot to be le bebe.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112679212099213&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0VBZxvQhWqKTKUUv7cNmuL5r37eGvKN3vQ7WNoxMVxrjTeu5YRvdRz3nuYP1RJMF9l).*
 
 ![](01.jpg)
 ![](02.jpg)

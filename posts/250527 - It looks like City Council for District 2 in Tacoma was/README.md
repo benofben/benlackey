@@ -4,6 +4,6 @@
 
 It looks like City Council for District 2 in Tacoma was going to be uncontested.  See you in November! https://benlackey.com/
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112537583079903&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02p4cmQ6tSKsRLUeaqJNTChoZ4uKqFmbA9d8BVNUcagvBmNHLCDpNn6425qHdNwUjgl).*
 
 ![](01.jpg)

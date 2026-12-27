@@ -4,7 +4,7 @@
 
 3rd anniversary dinner at Archipelago last night.  Very nice food and pleasant service.  Extremely emotive dining partner…
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113378143200683&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02cSFAadQ7eJ1fN8N7bmC48y5NppRt4Xrpf4hFM3dyuFiqN53AWK5DBTEg41wPaR19l).*
 
 ![](01.jpg)
 ![](02.jpg)

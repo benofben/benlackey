@@ -7,3 +7,5 @@ I'm continuing to tinker on my "let's kill the walled gardens" project here.  Ye
 I've got like a month off, so perhaps there will be progress in addition to snow sports.
 
 <https://github.com/wideopenweb/open-feed>
+
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0MkdGNgWqVLTs7TzmoMxRPQHFdszkHS2Le3zKjUdQsMV425efq3SdLZ6haMKD3ejel).*

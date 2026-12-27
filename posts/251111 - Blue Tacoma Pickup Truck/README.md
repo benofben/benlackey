@@ -2,7 +2,7 @@
 
 # Blue Tacoma Pickup Truck
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107377822167133&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02qTS4g5PfKQMPQs3XsvCJVrv7N3kyr2z2sFRPVWupze5apoWjau8qkRjhZ4uHHAewl).*
 
 ![](01.jpg)
 ![](02.jpg)

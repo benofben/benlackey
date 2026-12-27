@@ -4,7 +4,7 @@
 
 Nice day for a walk to the coffee shop…
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112474316781073&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0cmU3RX8cUAcCPQ8UsPQUZqHpfYG5gFNKcq2CNMaYTKumZBTuobuoPpc6bbtPvWc3l).*
 
 ![](01.jpg)
 ![](02.jpg)

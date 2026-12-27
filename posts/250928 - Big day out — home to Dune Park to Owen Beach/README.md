@@ -4,7 +4,7 @@
 
 Big day out — home to Dune Park to Owen Beach.  Abortive attempt to dine at Farellis.  Ram success.  Curran and back home.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113127328684983&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0YkCDkd21UBxQudDeDysBLPT2UEtJvfwUaAu5ETNfGKgGYUHUT8ixLUJGf7vn3LDkl).*
 
 ![](01.jpg)
 ![](02.jpg)

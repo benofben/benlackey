@@ -4,7 +4,7 @@
 
 Pretty good breakfast…
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112466244867253&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02gySZ94Jy1nNqdEYR1HX9kTXMDNoKoG9vCGTcwy8NQtPwvf8iLNWsxx69GgxbEJC5l).*
 
 ![](01.jpg)
 ![](02.jpg)

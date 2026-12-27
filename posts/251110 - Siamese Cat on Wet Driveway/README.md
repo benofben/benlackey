@@ -2,7 +2,7 @@
 
 # Siamese Cat on Wet Driveway
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113328883083353&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02kh8aBKurYSVdGHxUsUDwyLp6x5m76Ru4McKT8e64BNXQNZp8CeFKUj6aqyX8K4H6l).*
 
 ![](01.jpg)
 ![](02.jpg)

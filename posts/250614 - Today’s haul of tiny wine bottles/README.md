@@ -4,6 +4,6 @@
 
 Today’s haul of tiny wine bottles.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112622865348553&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid033BvNvu9MzL1pa6kfAGHDxZKLW4jg3GmJkprZ4DPTTRQ7qxDCHNtjwHrtepHXdmWGl).*
 
 ![](01.jpg)

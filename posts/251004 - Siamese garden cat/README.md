@@ -4,6 +4,6 @@
 
 Siamese garden cat
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113154830600923&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02d9CV8dRbnM8rb8dizn4t7S6wFtHyb83RGH8G2uCS7ubgQQXEhZmsaoRLNcGpV3Grl).*
 
 ![](01.jpg)

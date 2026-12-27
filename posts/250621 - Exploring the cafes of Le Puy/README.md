@@ -4,7 +4,7 @@
 
 Exploring the cafes of Le Puy.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112659282598093&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02usRRQN8VFxhem7HV9EhmCA9wYBxqwfvDwkJYfwyz7fQX8Pds8WqFR6YnHr5sbEprl).*
 
 ![](01.jpg)
 ![](02.jpg)

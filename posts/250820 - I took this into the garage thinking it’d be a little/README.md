@@ -4,7 +4,7 @@
 
 I took this into the garage thinking it’d be a little project.  The only thing to do is one Allen bolt for the stem and pump up the tires.  Now to wait for the baby to get home….
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112955782544823&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02wjRuZZvVaCrFfzBSbg7hpVNTiVWyYaGRHBb97WWPQKTcBwB3toKamzXrvu6PMJRtl).*
 
 ![](01.jpg)
 ![](02.jpg)

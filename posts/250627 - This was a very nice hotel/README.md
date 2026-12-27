@@ -4,7 +4,7 @@
 
 This was a very nice hotel. One night here and onward…
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112690341266273&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0ztFRHHtUwCrWSP5B4yrchrCfXdxoz2yfAut6EhiXhxDf1UncKowxo3tSM8m9P1pTl).*
 
 ![](01.jpg)
 ![](02.jpg)

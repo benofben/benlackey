@@ -6,4 +6,4 @@ Just jabbering and reading…
 
 <video controls preload="metadata" src="video-01.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/videos/1323702376064915/).*
+*Originally posted on [Facebook](https://www.facebook.com/reel/1323702376064915).*

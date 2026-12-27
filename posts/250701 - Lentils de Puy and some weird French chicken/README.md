@@ -4,7 +4,7 @@
 
 Lentils de Puy and some weird French chicken
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112714116236043&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid021w5Y4wdrCScn6UoJv2GDreBnSXvybjyLCTmcssJLQnzg8CXfi2Am5yt18QCCLh1Kl).*
 
 ![](01.jpg)
 ![](02.jpg)

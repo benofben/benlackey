@@ -4,7 +4,7 @@
 
 A little hike and some help organizing the new closet.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113241796904753&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02APm31XfFN6YDLQBGSTQR3nLVtu5VPMF9sGSQwiw6nJxn6FgStiDVpkuVZnuWopJcl).*
 
 ![](01.jpg)
 ![](02.jpg)

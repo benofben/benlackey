@@ -4,6 +4,6 @@
 
 Don’t go into the light!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113374204084703&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02S2kTCgjXUKSjkgDavEzY1kXbkURBC3Cey4pGHFcTvswWqPduyoUnx94vMoeaoCh4l).*
 
 ![](01.jpg)
