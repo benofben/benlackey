@@ -4,7 +4,7 @@
 
 Santa Cruz to SF via Skyline Blvd.  last time I did that was in the Boxster I think...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108473876206053&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02M3ZXY2CK9fmE1LZbh2ywWLkGhviJv1pNWFqZVTho5zkkWbiseBURudDqdoHhNMQxl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,6 +4,6 @@
 
 Having the right tools makes this so much more fun.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108106160117043&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid053pg5ad25fRQDSwRwcYwXhwJmvgWEyakscCexNkKgeGL63wun8nUru7fiFgj819cl).*
 
 ![](01.jpg)

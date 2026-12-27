@@ -4,6 +4,6 @@
 
 Wonder how long that’s been there.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108101370011453&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0Th5GJfJujDLyh7JtMi9VS4kpQWtFwHPk98hjgkgbdhFVF2urwwf5xZf8bq7bvBPvl).*
 
 ![](01.jpg)

@@ -4,7 +4,7 @@
 
 Tri tip came out pretty well, though that temperature graph from the Weber iGrill is pretty wonky.  Seems like a software problem... thinking of try a hideously expensive Thermo works instead.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107718601293033&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0BXiwhARHXoF6F41x28dAdKRGh7GapLT5ofmudyE3MJb1hHR27b7PU3QD953R9JCCl).*
 
 ![](01.jpg)
 ![](02.jpg)

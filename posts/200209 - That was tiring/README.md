@@ -4,6 +4,6 @@
 
 That was tiring...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107632096254823&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0ycrpbs4qENQaZVYWJfzDSwXcLNC3KVLvVxVP3S3TtRi1368YTTm371rikwz9uWoXl).*
 
 ![](01.jpg)

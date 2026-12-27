@@ -2,7 +2,7 @@
 
 # Cat Hunting Lost Toys
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107740203462113&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02FyZu2ST1ykU1JHXo8Qt5teMuR5YFxkLK7Pvrcy21QWMojRnxPVgJT69EiZ8Engmkl).*
 
 ![](01.jpg)
 ![](02.jpg)

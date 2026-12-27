@@ -2,7 +2,7 @@
 
 # Siamese Cat Inspecting Cup
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107668553114983&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0rzf9tsuhEFRtw2gSa1FEgrUJCbc3j4Cq42D2V7DB7hArLpUXwAZ9MVCVxVHfH7Qdl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,6 +4,6 @@
 
 Working.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108467998470083&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid032ABbyGwk1WqSjVmXKEr7YF9vcNBiufaiTFTuNL2vaeWpqqeWyqw1vi3pb9dXFGWsl).*
 
 ![](01.jpg)

@@ -4,6 +4,6 @@
 
 Walking around Tilamook as my clutch went out.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108479670045153&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02YJRHwa12whVfcYJpuf16aVWiRLCwjh3iw3A9nRgyyS16kPSohRpXwUrULvTzYS54l).*
 
 ![](01.jpg)

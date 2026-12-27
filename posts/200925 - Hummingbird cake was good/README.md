@@ -4,6 +4,6 @@
 
 Hummingbird cake was good.  Benne and Eagle in Asheville NC
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108301401716313&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02HL6ChPk5KMD5ATJk9XHFTP2vPJjuDPMX8VFDNS24tSiikzC4rqbPjAhJZBKE8HiNl).*
 
 ![](01.jpg)

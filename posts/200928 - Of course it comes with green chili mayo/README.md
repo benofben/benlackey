@@ -4,6 +4,6 @@
 
 Of course it comes with green chili mayo...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108307314127793&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0cZnHTqNj8f9yfAfjxHsaPtzaY2qB15SKk9a2S1JsR6e7vxUM75wdRHpDMhQKyaadl).*
 
 ![](01.jpg)

@@ -4,7 +4,7 @@
 
 Fiddling.  Also have a pretentious dinner reading list...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107814219468443&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02zbRsRd7vhRusEmP1a9RS33CFUXtt9xrjroHYHYmurCBPKWLaQMW6oM6tDeeKNXtDl).*
 
 ![](01.jpg)
 ![](02.jpg)

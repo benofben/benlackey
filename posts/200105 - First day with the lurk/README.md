@@ -4,7 +4,7 @@
 
 First day with the lurk.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107519522558413&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0PDNbRxBwuLroAQzrQsRb3pC3K7fDVAfBCnA38vgw1QrujDNDGNsYqBdp53Z6iwsDl).*
 
 ![](01.jpg)
 ![](02.jpg)

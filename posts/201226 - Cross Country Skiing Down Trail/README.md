@@ -2,7 +2,7 @@
 
 # Cross Country Skiing Down Trail
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108498323338803&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02re1xWb1EB932wNmT2yKsWFPRCs2VbHrAgkXbifHsoNG6jHia1D7TFaAABBM6qNCql).*
 
 ![](01.jpg)
 ![](02.jpg)

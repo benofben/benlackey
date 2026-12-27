@@ -4,7 +4,7 @@
 
 Exploring...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107655514474523&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02vwztKFxFNX2c3wKbk1Rv491x7MxX4b7nwUoyVQH2kjFYVEba6PcWAajqNveYGXFpl).*
 
 ![](01.jpg)
 ![](02.jpg)

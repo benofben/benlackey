@@ -4,7 +4,7 @@
 
 What a strange catalog.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108181199163193&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0M9ndpo7dVzif7pmawYZcYCJT7QEnStpYg3ztQ4zMnjcirBRV39greDxARLZHA9YPl).*
 
 ![](01.jpg)
 ![](02.jpg)

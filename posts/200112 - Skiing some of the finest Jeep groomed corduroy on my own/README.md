@@ -6,7 +6,7 @@ Skiing some of the finest Jeep groomed corduroy on my own private XC trail up by
 
 <video controls preload="metadata" src="video-01.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107537018042323&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid037fqmSV45M6i6Y8c2QC2q5GsnsL8Nd4J4NXA8iSd4zfLrdbiD3yF2YSFwvK5eorUPl).*
 
 ![](01.jpg)
 ![](02.jpg)

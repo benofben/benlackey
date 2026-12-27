@@ -4,6 +4,6 @@
 
 Here we see the tracks the suburb savannah Siamese make as they hunt their prey — crickets.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108291751096233&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid025QgUAJWuor4ihxzkos14TvXdP3NKSnLoGxwJ37L14JkgHoT89wrnxwaT7GpmNywLl).*
 
 ![](01.jpg)

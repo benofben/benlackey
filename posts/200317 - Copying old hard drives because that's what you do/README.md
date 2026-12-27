@@ -4,6 +4,6 @@
 
 Copying old hard drives because that's what you do.  Found an ancient picture.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107733976076843&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0U9W8whxNPhRuFCPg1KAFrhQumbi3XpRpsKmQW9cUnGfLnhH9SQNr7j4GZ6oRLcF6l).*
 
 ![](01.jpg)

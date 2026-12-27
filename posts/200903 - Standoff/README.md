@@ -4,6 +4,6 @@
 
 Standoff
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108251055176183&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0idYius1uFQBJdQopdddQEweLQ24x31ZqMquaubWkFaQPGd131b9zC6yFkupbyZbNl).*
 
 ![](01.jpg)

@@ -2,7 +2,7 @@
 
 # Cat on Open Garage Door
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108182533035103&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0yFnKikQL4LP8BWSzMnD32qgnNJsDB1qxbBqWPs5psymNT25Nuiq8NmRNzUmqNminl).*
 
 ![](01.jpg)
 ![](02.jpg)

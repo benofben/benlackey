@@ -19,3 +19,5 @@ In very few cases does starting something on fire lead to a better tomorrow.  "B
 If you really think we're at the state that violent insurrection is the only option, then you're basically the leftist version of those gun nuts who need their guns to defend themselves from the gubbernit.
 
 Reading about the lasting impact of the LA riots could be instructive here.  Short summary -- Rodney King mess happens (seems familiar somehow, perhaps focusing on governing the police rather than burning things could help...).  People take to the streets burning and looting.  Korean convenience stores are a particular target.  Neighborhoods are then left poorer than the were before.  Suggestion for next time -- head over to Beverley Hills and burn it to the ground.  Burning your own already impoverished neighborhood to the ground doesn't really move things forward.  Or you could just vote, but that'd be too easy.
+
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0wxyRwA3oxpZZRdfioNDUWL64kphWYtXdUExNmfRbGvhBXfEnEsSAqwk3h6wepPRUl).*

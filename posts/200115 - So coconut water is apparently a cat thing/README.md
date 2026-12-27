@@ -6,6 +6,6 @@ So coconut water is apparently a cat thing.
 
 <video controls preload="metadata" src="video-01.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107544030364573&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02qvQcE8ozdGAhgzHE5zAUexBgCNj65NXY2u38R3v3JCNvSPkVcUKDz4T5pU3k4MhSl).*
 
 ![](01.jpg)

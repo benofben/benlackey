@@ -4,7 +4,7 @@
 
 Probably 1000-2000 ft too high for mushrooms now but nice.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107914733218083&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02hZjWmvwJMsgdYL4fZqHqCXDq7sBhSPRUr7hhZTvaKGwT84SgDZSq4ehQhgkrVEdml).*
 
 ![](01.jpg)
 ![](02.jpg)

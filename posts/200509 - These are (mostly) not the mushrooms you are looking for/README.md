@@ -4,7 +4,7 @@
 
 These are (mostly) not the mushrooms you are looking for.  Graham found a patch and we got enough for some dinner though...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107936994875543&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0BEgoyYgShsCSCvbucbqVdir2eZVLMEYqb1KcWUCKGmtQoEy64xFJRnwfAmsLeQ1Rl).*
 
 ![](01.jpg)
 ![](02.jpg)

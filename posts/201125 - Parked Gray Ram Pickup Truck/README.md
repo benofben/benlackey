@@ -2,6 +2,6 @@
 
 # Parked Gray Ram Pickup Truck
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108433955622223&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0SzSwuGYkNgNGfaYNBqcjd37TdP2g93wBo9mBvBWa3DRofa22bcuce7wqgDxvDNPul).*
 
 ![](01.jpg)

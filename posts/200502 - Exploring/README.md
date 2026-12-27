@@ -6,7 +6,7 @@ Exploring. Also not steak.
 
 <video controls preload="metadata" src="video-01.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107911015428563&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02pmMRBhQNc6uKb3HkUrMUxqbSnu2oA9dkbL1nu4RJtVLsHdXkUUw8GP4fzBUi2CRCl).*
 
 ![](01.jpg)
 ![](02.jpg)

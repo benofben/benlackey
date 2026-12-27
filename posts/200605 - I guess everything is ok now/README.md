@@ -4,6 +4,6 @@
 
 I guess everything is ok now?
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108020198110593&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0dJGJoucA79z1jPtYpKzYeZsxqzQbEZt5JYmC6ydvxmjJLDWjPmX5Zh2ritQWbDswl).*
 
 ![](01.jpg)

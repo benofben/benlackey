@@ -4,7 +4,7 @@
 
 New iPhone camera is very good.  Also cat has found the most hidden spot in the room.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108084604205263&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02SzSusHHgnHvDLqjkq4t4iPW9jeLDE2rWwU6aBwdX6i36VukJbbCkay2EfyQdwxpal).*
 
 ![](01.jpg)
 ![](02.jpg)

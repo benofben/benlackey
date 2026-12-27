@@ -2,6 +2,6 @@
 
 # Cloudy Day at Beach
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107600171252783&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02Bc6FY3i7ETSXG24mivVkHjyLvfGkq3agD6C82N2fSgZpu4WwFAHvfo9G814g2Ji1l).*
 
 ![](01.jpg)

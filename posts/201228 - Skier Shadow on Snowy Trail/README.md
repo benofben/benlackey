@@ -2,7 +2,7 @@
 
 # Skier Shadow on Snowy Trail
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108501484843123&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02WxmiCi2NiKcaQ9T2afv9x38BGAAgbz8bx9UrVCcjBhqhEEGPzvBXPXQpzvECKSBbl).*
 
 ![](01.jpg)
 ![](02.jpg)

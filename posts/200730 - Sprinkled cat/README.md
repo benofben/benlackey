@@ -4,6 +4,6 @@
 
 Sprinkled cat
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108170142949933&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0EDnVimwEAyVFEw3XVXncJK17XhPrPvBe27NUrft1c1kkaJSAF7kAuzbhuU6f9FeTl).*
 
 ![](01.jpg)

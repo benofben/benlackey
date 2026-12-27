@@ -4,6 +4,6 @@
 
 Great hunters...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108269197688443&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0b7UHwNiiS4Pjb2nfzxhGV6Syzt3yXz52MzZLjkxC2SFpN2a3xMzYDVJ8k3UN2tCul).*
 
 ![](01.jpg)

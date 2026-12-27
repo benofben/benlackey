@@ -4,7 +4,7 @@
 
 Today in steak.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107864930937253&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02kXQq7HjuvNuKrPUuJdEipVDVju45KrwGn19K32sgfU2RGws76uZs1EFQKsQc3ffdl).*
 
 ![](01.jpg)
 ![](02.jpg)

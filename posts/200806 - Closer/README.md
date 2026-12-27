@@ -4,6 +4,6 @@
 
 Closer.  Wood floors and a bit of drywall to go....
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108188259110003&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02QJpfwF9k1jWH6Mro4qeVLRM4HW29fq6E3ZNUGrzcKPSRghScC3GsUjJ6naixBRqXl).*
 
 ![](01.jpg)

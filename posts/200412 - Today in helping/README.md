@@ -4,7 +4,7 @@
 
 Today in helping....
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107827536770463&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid033DfkVNrrgVtKCq9RQSkcLnBEn3eFECMPAb44eaFYfAjuA8dypffoJdWdhdm62W5Rl).*
 
 ![](01.jpg)
 ![](02.jpg)

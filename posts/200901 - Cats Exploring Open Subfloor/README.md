@@ -2,6 +2,6 @@
 
 # Cats Exploring Open Subfloor
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108247007842073&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0MV7p1uLqfKk23NTj4EjzAq86tpwXaYMkHpCoRnyheRSQfE7MJWMtR8VMSXkevHuYl).*
 
 ![](01.jpg)

@@ -4,6 +4,6 @@
 
 Mortal enemy — the sprinkler
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108175878186473&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0mGmZYyGbuzpQUw2GpYv2qdYBw7tZucdpvd1gFq9MT7Uq4bE146Fi4xJeXUWf3Sn7l).*
 
 ![](01.jpg)

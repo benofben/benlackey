@@ -2,6 +2,6 @@
 
 # Cat by Classic Shelby Cobra
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108448872907863&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02nsNv8r2RaXR1pQDU61FNGp6MaBY3NE72wyfjddFnWuQjci7yVLuXzYj61SPtahBYl).*
 
 ![](01.jpg)

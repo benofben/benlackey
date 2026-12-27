@@ -2,7 +2,7 @@
 
 # Snowy Ridge and Pines
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107534650352193&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0tZ5rrgq5vBbsih3ggxFeyUCE8pdXB4dYYhJaqSodAdi9tp2X9833j9fS4x1j4AZul).*
 
 ![](01.jpg)
 ![](02.jpg)

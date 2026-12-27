@@ -6,7 +6,7 @@ Berries.  Miners lettuce.  Lots of riding.
 
 <video controls preload="metadata" src="video-01.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108291054746723&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid027Kxyoax9yiNm2418ykwXao7eU62UVVNvf4DnCA5Sxnq2AbFNCpRB3dZ68ekg9zz6l).*
 
 ![](01.jpg)
 ![](02.jpg)

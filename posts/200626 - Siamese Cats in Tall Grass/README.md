@@ -2,6 +2,6 @@
 
 # Siamese Cats in Tall Grass
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108079401795933&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02LyQpzKWssekuQXFCmXt7vCyPPx5K9kHm8zRi5vvSQFz78hFTQNJAnBb1CpizFAj3l).*
 
 ![](01.jpg)

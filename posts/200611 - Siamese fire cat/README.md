@@ -4,7 +4,7 @@
 
 Siamese fire cat.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108037743524443&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0rhWiEJ4BK7xPSgr3dRjnvpgrZvaUR2BWo9DXcU9zZbXLPxzoGp9dnBeLT4oAGTwyl).*
 
 ![](01.jpg)
 ![](02.jpg)

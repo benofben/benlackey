@@ -2,7 +2,7 @@
 
 # Two Cats on Step Ladder
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108112345581323&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0y37ZKErUNFbHfKjJmtwrMwS1VJvPqwpd5j5ChYVmiXrj11maaHv9cCzjM6CrVHLDl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,7 +4,7 @@
 
 Sedona is nice but super touristy.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108428410649393&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0uWTHwSUpbsqJTTm6yUHx6qqyGebxoE2JtFHb2EJtxjQ1vALHG3TYBQ8ppC2PfgVKl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,6 +4,6 @@
 
 I think even republicans can agree this is funny (tested with one already to verify...).
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108307159702263&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02RFY6inGq8SBkCBw3DkQFLobiFqto1nodX9Qk4DBiZVkDWQduuQgBnnecEpPQ7Vu3l).*
 
 ![](01.jpg)

@@ -4,6 +4,6 @@
 
 Yay!  Gravel mostly gone.  Declaring victory.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108152674821203&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0NrWjt1PtkDLBtUHHNZApDevP4AhSkyL5dPGiyASPyRS1evbWyzwDUuX1AAMqRX16l).*
 
 ![](01.jpg)

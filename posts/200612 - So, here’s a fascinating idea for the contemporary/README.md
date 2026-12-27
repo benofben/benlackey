@@ -21,3 +21,5 @@ Similarly, we must consider what art we consume.  I’ve recently become concern
 As with most important ideas, all this was already covered by Monty Python.  Perhaps a viewing of their analysis is in order:
 
 <https://www.youtube.com/watch?v=Y7tvauOJMHo>
+
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02vFGEXfSK6Bcorm2JrB2eCRsfDA7AncS44KuvCKfwY8r2wzTqrU1est9JSb1uGheAl).*

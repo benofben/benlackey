@@ -4,6 +4,6 @@
 
 Too hot to be a cat.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108163187813083&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0epqJq34HB6H2JHyvqX87C7GhpQWtjQuKsMFsW6oignACx4ebM5yR8vy2SzEeedeol).*
 
 ![](01.jpg)

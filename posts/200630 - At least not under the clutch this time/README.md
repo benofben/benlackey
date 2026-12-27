@@ -4,6 +4,6 @@
 
 At least not under the clutch this time...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108091169762833&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02FR2LPHBHAZaLzQGWQUUkQyK2vVgYQeNFKpdFMooZUYCSiXowh7Hb1X3uNwKxUnNul).*
 
 ![](01.jpg)

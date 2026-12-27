@@ -4,7 +4,7 @@
 
 New grill finally hooked up!  Only took two months...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108341380917673&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02hyKg2UKX3w4obUGtbgpegRGhmCctrnVP5aVBwVQYh4AfVznG1sV7Hycmva5dBQhTl).*
 
 ![](01.jpg)
 ![](02.jpg)

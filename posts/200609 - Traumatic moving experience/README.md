@@ -4,7 +4,7 @@
 
 Traumatic moving experience
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108032090278593&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0mdxPpHgt1tDLYGsU7JxLLhjqzTKV1VTVVMfjB54TptoWck81rTFWGMrJxRA45Auwl).*
 
 ![](01.jpg)
 ![](02.jpg)

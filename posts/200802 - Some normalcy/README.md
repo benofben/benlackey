@@ -4,6 +4,6 @@
 
 Some normalcy.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108176800573003&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0RHBAw3VcVBTL8yoQ8QxZBw3U1mGR3uEWkX2wxjMEHaZLAK5t4kcSBynHELZjT4Vfl).*
 
 ![](01.jpg)

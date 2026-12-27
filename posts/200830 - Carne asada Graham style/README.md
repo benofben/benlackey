@@ -4,7 +4,7 @@
 
 Carne asada Graham style.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108242977174563&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0jGEz6iy5LoVf7aa4LCEoW7Qr49bsS8mjiAf8vrHTe3GmBJU45H9StzG6jKf7ogjal).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -2,6 +2,6 @@
 
 # Sunset Drive in Classic Roadster
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108306297809503&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02yeAmj5DxwdYsXrew4UvxfDx3LsJvcZUm8Tb4xHT5zLcb9hYgyXsXv5AXgjJoFbUil).*
 
 ![](01.jpg)

@@ -2,6 +2,6 @@
 
 # Cat on Closet Shelf
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108121690678673&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02hoGvoptFe3xJ6mZJkumUWfxsnBekpxpQTrnzEqmnPaj7fbzWaChnkFqxrg5bW3N8l).*
 
 ![](01.jpg)

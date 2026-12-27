@@ -4,7 +4,7 @@
 
 A bit of skiing.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108492257674443&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid028Di25A8APbVdMk94zZcznNPzLztYw9S7fDQCPmUY6gWSPaJayAXoXJyEyLgdLVCl).*
 
 ![](01.jpg)
 ![](02.jpg)

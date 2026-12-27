@@ -4,6 +4,6 @@
 
 Also very happy about razor clams.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108037227553453&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid032QGgvBfZvysCQZpcDyqCiZ1f3v7tbeNgdR6p1F4tCRn37vZxYTkgLy6AY2J3an9sl).*
 
 ![](01.jpg)

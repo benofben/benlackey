@@ -4,7 +4,7 @@
 
 From the last few days in Oregon...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108084161068313&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid033Ra9nEVC37a72rTwKtSievCbzYyh57YGwiYsAx2FGNMxA6M6pHmFjpHcij72acG4l).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -2,6 +2,6 @@
 
 # Cat Napping in Sink
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107728195291583&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid035vAccZkoCMZeyBQmrC2is78ZhHGvfhhCrKdZCd3iWzQoMYXmgr5Fg57wPj6SUr8Ml).*
 
 ![](01.jpg)

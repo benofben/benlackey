@@ -4,6 +4,6 @@
 
 Storage nostalgia — my extremely well used, repaired multiple times, Tumi bags... from a time of larger laptops and suits.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108164809228753&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02tFpzuSgXoeEx4pKbd1b7jKF7q5FV8mKYb9ZHn4Lg6udTtnQxwFqaC26NwUaYc9KAl).*
 
 ![](01.jpg)

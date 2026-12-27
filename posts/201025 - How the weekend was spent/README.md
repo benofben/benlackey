@@ -4,7 +4,7 @@
 
 How the weekend was spent..
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108367189841383&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0rpB6af6Rwmzh7rd9oQyUPTx1FdtDjFBSnH8tpnasBFW2FdbBp1hfqYoNxrjxeLdNl).*
 
 ![](01.jpg)
 ![](02.jpg)

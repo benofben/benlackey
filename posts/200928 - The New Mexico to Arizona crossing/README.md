@@ -4,7 +4,7 @@
 
 The New Mexico to Arizona crossing...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108308664526583&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0DPQT8zb4uPKrhw5gfuyRuQwFSppG2EaYoomfVHUTXvZ5e7FhGtLhSJdYY3beXZRGl).*
 
 ![](01.jpg)
 ![](02.jpg)

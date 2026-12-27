@@ -4,7 +4,7 @@
 
 Made it home!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108445246829553&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0HkfRrypRnxVvFJRH72uXSgEqpXDxXRVJYMZYk2BvEiQNioToTirUqCGkYsYfQHACl).*
 
 ![](01.jpg)
 ![](02.jpg)

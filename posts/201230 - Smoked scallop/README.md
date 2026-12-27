@@ -4,7 +4,7 @@
 
 Smoked scallop. Like ten hours so far. 180.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108507330149083&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0j7BGm8xt8TT3gVnK1AJ2S6Nz5sPKFm1BVSHYFThfjRg7DJxGKWo47oDLRh2xNpmyl).*
 
 ![](01.jpg)
 ![](02.jpg)

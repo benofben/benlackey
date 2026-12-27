@@ -4,6 +4,6 @@
 
 ...shall wield the power of no mar.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108206263953153&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid023jp3cY4pM4uZciW1g3xCGukwTcvovDysDKwczJN1oKr1UkfxwAjREKd6F8KYEEAGl).*
 
 ![](01.jpg)

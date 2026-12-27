@@ -2,6 +2,6 @@
 
 # Two Siamese Cats at Night
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108352831071473&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02eZYTmSVfmg4XrhHfGbTpas6WkBQZrgo8U6f1VQnKkbYYBtfWwuMAuhZ2KFjDkUtKl).*
 
 ![](01.jpg)

@@ -2,6 +2,6 @@
 
 # Two Siamese Cats by Window
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108294759562243&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02dpFKm3wurhWXXu4SoQyiq3K99aPW7yFmGcatnz5RxaMRWUTmrfqquqYtE1otPHNl).*
 
 ![](01.jpg)

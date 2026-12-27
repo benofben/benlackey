@@ -2,6 +2,6 @@
 
 # Upright Mattress Against Wall
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108165808321563&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0h8Q3S8jkQp14qJefgbjChLMMLBspNVZJFAUFLaswfxZUqXBvqStnEJABMQ8V4Bixl).*
 
 ![](01.jpg)

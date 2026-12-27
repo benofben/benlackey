@@ -4,6 +4,6 @@
 
 Bit wet out.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108477860880733&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0Gc9ujZBgR3YDszU5wM6aMHehXKJrHwaeWR1pBeAvKdxvDFqn9jen1faotDCYfhG2l).*
 
 ![](01.jpg)

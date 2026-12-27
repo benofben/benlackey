@@ -4,6 +4,6 @@
 
 Well, that didn’t take long...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108206779694603&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02vMGe23b1zRBxcBsd8P458rHASitoqARUtjgGzFn7WLeTWstKAtpKs46YvipK3UY8l).*
 
 ![](01.jpg)

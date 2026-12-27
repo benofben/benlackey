@@ -2,6 +2,6 @@
 
 # Man With Shoulder Cat
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107511766187243&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0AzP2pzoy6CZr5zfm3HTgLG2UUyPvRQuzgkBHEPVnMXcVLVrhyQVEajtwrET3vrEnl).*
 
 ![](01.jpg)

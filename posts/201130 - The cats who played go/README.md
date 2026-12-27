@@ -4,6 +4,6 @@
 
 The cats who played go.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108445490087063&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0NjJi3sDsK9jxeztz5Kr4WHyPwt4GkpRpxtVM2BRwEvS1o9eDFbciiRyCxjdWWHrKl).*
 
 ![](01.jpg)

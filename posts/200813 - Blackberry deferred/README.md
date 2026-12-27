@@ -4,6 +4,6 @@
 
 Blackberry deferred.  Yes, it does shrivel like a raisin in the sun.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108204516814433&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid036pG2DEmJ2f3zEabFhvyXbU5fEX5VZmLkB6tQZQ7UEBg6TUoT7uJDCSahspzkFhWAl).*
 
 ![](01.jpg)

@@ -4,6 +4,6 @@
 
 Reading.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108367732429033&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid03ZDgx6kqj4NHKZUbi1sYpp3HiXpdM7H9eS6MXooUkvtymwHdmfyNR2YLXczLRaTHl).*
 
 ![](01.jpg)

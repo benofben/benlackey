@@ -4,7 +4,7 @@
 
 Steak crow furball drama.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107969475573963&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid033yF4o1MqGEdXx64XQb9v8e7BBkgzFEp6U4wwVgLwibWxFKX1vJ6spkFaajJVGHsDl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,7 +4,7 @@
 
 Where’s Waldo with cats...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108286750183103&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid026GNVuHHGNsSb2dB7oJ1H7vW6PyKqxoVEfwLTHJZBsGR1VkaYFv8fQvPPPExTZijJl).*
 
 ![](01.jpg)
 ![](02.jpg)

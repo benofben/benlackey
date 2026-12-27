@@ -7,3 +7,5 @@
 Keisha Lance Bottoms is the mayor of Atlanta.
 
 <https://www.nytimes.com/2020/06/03/opinion/police-protests-atlanta-keisha-bottoms.html>
+
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid07WEUh6SEWtKL7B8UsrHLEFRtPaYAdHr7BZQRSQ3KHhp7K4sryQFPDHhQ6PVygzYJl).*

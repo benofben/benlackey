@@ -2,6 +2,6 @@
 
 # Siamese Cats on Bedroom Carpet
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108346368073373&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02yDpFMsvDv5sKf2NfGtWWCkz2pFUnDegAFQAysPwrQzzyndXCbt7AgRbpFwRyRT51l).*
 
 ![](01.jpg)

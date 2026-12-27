@@ -4,6 +4,6 @@
 
 Ahi brought a cricket in which mahi now wants out of the vent....
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108258477426933&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02BMtomhbQYfhiYYBZ1dxacP3rb7Du9BU9HWBXiuKo9PmdG9nz11snNUQMgHdathyel).*
 
 ![](01.jpg)

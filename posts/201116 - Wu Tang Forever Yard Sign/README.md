@@ -2,6 +2,6 @@
 
 # Wu Tang Forever Yard Sign
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108415795415423&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0DcqafA4Sw3rAvGzoMX4hrqCcvtKHU9ENgVJkdZoesQCVVajVgg4Szk5KYzmsnwF6l).*
 
 ![](01.jpg)

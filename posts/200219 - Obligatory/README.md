@@ -4,6 +4,6 @@
 
 Obligatory
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107657825099013&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0JfrBHgNfuax4eDAX6rbHrShBhpeby8MjYdxk5DwtxfFbYBmaMBeUuKvuHvmCHG3il).*
 
 ![](01.jpg)

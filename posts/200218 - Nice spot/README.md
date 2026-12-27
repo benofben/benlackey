@@ -4,6 +4,6 @@
 
 Nice spot.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107654569009243&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02uS5tbM2mshvgxGSzUGBeKZytHj8PrEU1K7u5YTCJjp5xat5c2gZkXcbscfaLKPhvl).*
 
 ![](01.jpg)

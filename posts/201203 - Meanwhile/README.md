@@ -4,6 +4,6 @@
 
 Meanwhile.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108451708450413&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid028L4mTQUFsPoDpb31VcJk9kF6442stn6nE6gBHkxYF4nbVK7FYXaB5oNHxxVcg3hal).*
 
 ![](01.jpg)

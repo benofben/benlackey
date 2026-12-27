@@ -4,6 +4,6 @@
 
 The glamour of being a landlord — curling iron!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108365375986363&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid037XyhstiJWP71F6HrMqfZXdtEf6WgHyTHemiQdqmfg9YbC6WgfYz6YMBxYMGBnifbl).*
 
 ![](01.jpg)

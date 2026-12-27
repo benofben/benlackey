@@ -4,6 +4,6 @@
 
 Wired or wireless.  Nifty.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108170459745073&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0cve91nAnHuPCeztwVuWhbpCR8nHeidfpT2v1tbAsouB5pbVS3V9kQJzJmwubjG1kl).*
 
 ![](01.jpg)

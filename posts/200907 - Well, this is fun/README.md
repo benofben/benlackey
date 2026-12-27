@@ -4,6 +4,6 @@
 
 Well, this is fun...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108260703006853&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid037iu6ivYfWC2u7Muhfe9fvxjsPu3XZjrToHRHGqSP6qKEPbDX6rcmuqM4ohHLBhuUl).*
 
 ![](01.jpg)

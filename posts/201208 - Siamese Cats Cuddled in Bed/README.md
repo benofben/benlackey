@@ -2,6 +2,6 @@
 
 # Siamese Cats Cuddled in Bed
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108462022740493&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid01RNhR3FK7dhmKEaZpiBBKy7KSKiGY7FkSmr13U3yzyiLUeGRWYQYVEvj2GyFnNS6l).*
 
 ![](01.jpg)

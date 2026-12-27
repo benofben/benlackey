@@ -4,7 +4,7 @@
 
 Somewhere on painted cave rd above Santa Barbara.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108471764527873&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0Eqc7HFVJgDT4MFm4iDRrZc7jsFtbrbXZeaPwWKn5w8NMX56RvKcNJyXFo9TFd7ibl).*
 
 ![](01.jpg)
 ![](02.jpg)

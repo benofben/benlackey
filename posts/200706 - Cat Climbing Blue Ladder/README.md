@@ -2,6 +2,6 @@
 
 # Cat Climbing Blue Ladder
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108107969056913&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0m89AJxeQa8xqUkhCaVBSQj6YFFFdeSJ8ep4ch2apQuSZmDdHZzSbXM3sPwarJTFNl).*
 
 ![](01.jpg)

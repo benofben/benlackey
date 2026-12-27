@@ -4,6 +4,6 @@
 
 Today’s accomplishment
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108139600457333&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02h2HGXZaCzWCjfaqsqPq5feVaQ5RNbYLpSqRsvJbRvuDgeu8ofXzPxX2XQxWKWDTol).*
 
 ![](01.jpg)

@@ -4,6 +4,6 @@
 
 Today in helping.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107526938641523&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid03eu3RQN2ALMR3bBjCx7yTDcDe5m4LkxuJs6ovt79doQCY4EBTprDSP1HzHYCieLJl).*
 
 ![](01.jpg)

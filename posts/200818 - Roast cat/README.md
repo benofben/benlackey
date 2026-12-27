@@ -4,6 +4,6 @@
 
 Roast cat.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108215741040993&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid03kgki9N5NBTFArkdN88C7iEKUHMM3BZbXYp3sXFg9zFU46XmP8JYaYJMrRLisPaNl).*
 
 ![](01.jpg)

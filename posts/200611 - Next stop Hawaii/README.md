@@ -4,6 +4,6 @@
 
 Next stop Hawaii.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108037420362063&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid033ue3AKTGdGGsjqBPbuttbbyi6m6K1ZX2F71p2LWfz33KuRPgUteoziRESCRZNsBKl).*
 
 ![](01.jpg)

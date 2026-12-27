@@ -2,7 +2,7 @@
 
 # Siamese Cat With Snowball
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107538982016503&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02NPKU6KZr9bRuoHGRyJuej31bo3G5qvaN7ivKffgA5xDyVAXCNukTFaFMTtK8gRPLl).*
 
 ![](01.jpg)
 ![](02.jpg)

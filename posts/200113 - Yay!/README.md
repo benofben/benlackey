@@ -4,7 +4,7 @@
 
 Yay!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107538340831443&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0NTMvAH2mmiGNScvYKYXXiD6sv6rjyqxVZsPq14mAYEcyN6XVGvoJMge7oQSeYNGHl).*
 
 ![](01.jpg)
 ![](02.jpg)

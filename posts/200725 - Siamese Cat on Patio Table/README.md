@@ -2,6 +2,6 @@
 
 # Siamese Cat on Patio Table
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108157341434273&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02hkSErZG7W7sT27FWgcL7jo1AHX4mnnJecHKfumKGW6aFxmS6y3tRbJ5ig2wFWuNRl).*
 
 ![](01.jpg)

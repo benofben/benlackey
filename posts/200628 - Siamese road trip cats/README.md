@@ -4,7 +4,7 @@
 
 Siamese road trip cats
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108084148583333&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02beNqEk3sZxkZMP7iDxvAvNKoq3yRA223i3S41hoThivYn32oAjVrN9pVNFyRURyQl).*
 
 ![](01.jpg)
 ![](02.jpg)

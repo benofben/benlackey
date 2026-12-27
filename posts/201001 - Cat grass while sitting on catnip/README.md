@@ -4,6 +4,6 @@
 
 Cat grass while sitting on catnip.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108314943308853&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0gaQ8GkbnQA5QqHvAGGdvz4hWnYuAxRYjqoT5Yta8PUmcvtjMoJ9MKG95iwwAnwarl).*
 
 ![](01.jpg)

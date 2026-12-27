@@ -4,6 +4,6 @@
 
 Since CRT monitors are no longer a thing, let’s make the laptop overheat.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108464662465463&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02higtjKBieUmWAsXtYnEvyzBj4q7s2SYsJqH6PhVEKR3hh1Nuxu9hzmMaXqbukK13l).*
 
 ![](01.jpg)

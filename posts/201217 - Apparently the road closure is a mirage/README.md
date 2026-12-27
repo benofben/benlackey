@@ -4,6 +4,6 @@
 
 Apparently the road closure is a mirage.  Got a beer to get change for the bus. Good times!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108480253436033&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0yBXHnqy7rHWzj4uHXLG9st6hQkNbwNHNmqYSTxryPHBQJ4Xs4cRSrfe7mnNF9wkyl).*
 
 ![](01.jpg)

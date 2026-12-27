@@ -2,7 +2,7 @@
 
 # Outrigger Canoes on Palm Beach
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108434232168023&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02Za2XxAh8faK6PdCuZahJpdyXdAM52d1LswhZibbae6irQfA5x8sJVDVkY2GriCaEl).*
 
 ![](01.jpg)
 ![](02.jpg)

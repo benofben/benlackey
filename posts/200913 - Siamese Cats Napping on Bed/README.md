@@ -2,6 +2,6 @@
 
 # Siamese Cats Napping on Bed
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108274299833703&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid028JyRdNvWb46GF1n9hXnix89efgDqGnZgNvdqvyR6LUVT2taatrMnjoBPdMNiqDBjl).*
 
 ![](01.jpg)

@@ -2,6 +2,6 @@
 
 # Airship Technology Textbook on Table
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108341535966953&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid06cuPLc54LtrX5XLzPfn9X38QXvKnEh3PydY3Tp7LDxW9P2xCMXZYY1d8vCZwhkM6l).*
 
 ![](01.jpg)

@@ -4,6 +4,6 @@
 
 Cured salmon is apparently an approved snack.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108214940595093&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0k7PNMvbf7MJnvFLJ8ABN6pm8S4u8NVQH4RLYCiNYtiLvbWN9JVJhcw4rsbh7cXgol).*
 
 ![](01.jpg)

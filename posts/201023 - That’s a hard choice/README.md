@@ -4,7 +4,7 @@
 
 That’s a hard choice....
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108363436193723&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02NRB9bmQ1vz9R5pSf8CiUzSSkYVjXqU16mJBGZjevAeY61dUEsT83Mo1LZtzcVMKWl).*
 
 ![](01.jpg)
 ![](02.jpg)

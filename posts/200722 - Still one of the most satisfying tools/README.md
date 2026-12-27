@@ -4,6 +4,6 @@
 
 Still one of the most satisfying tools....
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108149938804203&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0bUsny6eYPiE2ScxXUYQZMqhKAwAbvafJf9zrVax2aP5JbfpkWX7ALpfnQi3Paqjdl).*
 
 ![](01.jpg)

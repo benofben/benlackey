@@ -4,6 +4,6 @@
 
 Ample trunk space.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108471501390203&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0cfTfNNd1QX1SCUhW6qzx4VuZPJViAKZ7oXwFftksbtKjSrQkrCeSEdPwAEMn23col).*
 
 ![](01.jpg)

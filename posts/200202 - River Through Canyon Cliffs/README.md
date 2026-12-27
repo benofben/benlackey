@@ -2,6 +2,6 @@
 
 # River Through Canyon Cliffs
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107613381010323&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0cSuFnJU2V2HtvejHtVzqEeUUbnkFdwRCbA3EmZXYjJN5CCz33Rac5bq1SZMqBZaYl).*
 
 ![](01.jpg)

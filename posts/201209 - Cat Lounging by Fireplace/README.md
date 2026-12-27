@@ -2,6 +2,6 @@
 
 # Cat Lounging by Fireplace
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108464341788103&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02nL31GgR78sFPfqnCRtEkgD4BzoBRmHkv3bxovbYF95mQ3QyJcDjjnSSoxbFLtwpjl).*
 
 ![](01.jpg)

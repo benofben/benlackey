@@ -4,7 +4,7 @@
 
 The new favorite spot.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108194926822853&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02Td2qfwV5wouuEkqkLkbAFCxJJ8TFEM9Rivv81GArKoC325idicJim7YNkXpbHBzbl).*
 
 ![](01.jpg)
 ![](02.jpg)

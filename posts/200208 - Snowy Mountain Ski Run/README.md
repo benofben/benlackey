@@ -2,7 +2,7 @@
 
 # Snowy Mountain Ski Run
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107629555042433&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0JSrSAoCbGm9eLrNCp6R75S51YpUtdTFRGVgJ7hGqhGmSBZQfnvwo2nrag9VsLgWWl).*
 
 ![](01.jpg)
 ![](02.jpg)

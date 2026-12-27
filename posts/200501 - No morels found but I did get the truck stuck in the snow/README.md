@@ -4,7 +4,7 @@
 
 No morels found but I did get the truck stuck in the snow with Graham
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107907554738813&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0ZYcGszRKsCBvBqLD5NfmpRvfgACPKn8GJwAnP9spqToNCHMGqsCkq6hgDbpQHNw4l).*
 
 ![](01.jpg)
 ![](02.jpg)

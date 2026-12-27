@@ -4,6 +4,6 @@
 
 Today’s accomplishment— white trim.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108195608676413&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02VTJ2aNUu62BXP5R5NNkRTV4uaMgbHY7bvSTV88EUNHefhgBYMQfzuiK3suNWUtNVl).*
 
 ![](01.jpg)

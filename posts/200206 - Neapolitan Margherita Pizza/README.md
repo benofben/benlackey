@@ -2,6 +2,6 @@
 
 # Neapolitan Margherita Pizza
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107624729452953&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02RSnYateib9pRFgifdthnh9bzkBTKgAtcNsMaGdJQBVMt8ERtA76ze8nJCkVUYxmcl).*
 
 ![](01.jpg)

@@ -4,7 +4,7 @@
 
 Taken by a friend while on my morning coffee run....
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108452756754603&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02V2HVuxeWVRwRKXL8GcsQummEzJvb1i1eNwmMia1jzKiyJ34WviEUD4fxUvDNfEdzl).*
 
 ![](01.jpg)
 ![](02.jpg)

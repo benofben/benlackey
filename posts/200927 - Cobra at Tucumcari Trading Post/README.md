@@ -2,6 +2,6 @@
 
 # Cobra at Tucumcari Trading Post
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108306151333043&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02CHBtabuRbH6fDAo2BEGXB1g3tvSySMosVWXchmA2HutEjCm8ASh5CpjDaNanXx7bl).*
 
 ![](01.jpg)

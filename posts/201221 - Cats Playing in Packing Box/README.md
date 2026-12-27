@@ -2,6 +2,6 @@
 
 # Cats Playing in Packing Box
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108488227945053&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0USsGovxY1CfHukG15y1TJEnvoH3ePdXsZLKSoSaGAkY5SG2KZPdW9JeVh3VskcTSl).*
 
 ![](01.jpg)

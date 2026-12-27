@@ -4,6 +4,6 @@
 
 I like this thing.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108422211098343&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02GYDpV37dZTJQJX1CFszBaAg7y74htRZtnKizYSNxnpuffmwarsN3xNYug1rGRB3ul).*
 
 ![](01.jpg)

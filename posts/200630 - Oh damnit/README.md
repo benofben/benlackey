@@ -4,7 +4,7 @@
 
 Oh damnit.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108091491902263&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02Vwgv74iJTopNPFs8UmNQfWfwEzPYkoHh8TGnDsMG7VT7V1Nr9GE4EG8FkDGmvUeJl).*
 
 ![](01.jpg)
 ![](02.jpg)

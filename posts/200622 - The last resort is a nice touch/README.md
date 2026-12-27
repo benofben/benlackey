@@ -4,6 +4,6 @@
 
 "The last resort" is a nice touch.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108068390822013&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0UhwR58kXxcNzXqc8ykMdBzP8C4mPD6Dgw4Va6hz3yMuguuKZN5U8ePY4LzHDpHQyl).*
 
 ![](01.jpg)

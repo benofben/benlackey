@@ -2,6 +2,6 @@
 
 # Siamese Cat on Yellow Bag
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108086923916543&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02yp7CzkYZGHAoxUi7GMeuxQUC72Pm7P8LpYkomrDVL4nYGWkvDyi1Yev4LTLwDWsLl).*
 
 ![](01.jpg)

@@ -4,6 +4,6 @@
 
 It really is the plague time.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108480308450783&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0h9VMpvePrgHxmv3iEqEiQgHkiJM9PPwLHMqjGsrejZQ1DkMdPis9zCqBVYEWffcJl).*
 
 ![](01.jpg)

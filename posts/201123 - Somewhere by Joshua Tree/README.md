@@ -4,7 +4,7 @@
 
 Somewhere by Joshua Tree.  Lost a mirror...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108431100628653&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0YUSjSwmJENizbZi5pjs7yqfDqQkDeZgkxnfWPqDaRkMUHWttF6fn6JPhSNeKf47l).*
 
 ![](01.jpg)
 ![](02.jpg)

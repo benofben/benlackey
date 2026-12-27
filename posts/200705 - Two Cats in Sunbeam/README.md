@@ -2,7 +2,7 @@
 
 # Two Cats in Sunbeam
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108105419730783&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid028pMKbtwtKM7iEGNtnf7UBSbC57zDwq5v3khLyFqZ1UFsvXSt6zHAz6J2YXAeJPvYl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,7 +4,7 @@
 
 Sichuan fiddleheads!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107851142689013&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02QFSK4xkjEajy5bmhW4sjq9jARwU6BNak71RE3azL7p872eCErbdjVn4BMjZNGyEDl).*
 
 ![](01.jpg)
 ![](02.jpg)

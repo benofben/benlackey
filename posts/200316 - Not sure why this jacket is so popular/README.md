@@ -4,6 +4,6 @@
 
 Not sure why this jacket is so popular.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107729281874063&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02Lt4TEPXvP6SJznaSS1bJNDXEmmNf3er9eADuZsbNk8LfKvz6Ub6uFAoiFQkvxLkJl).*
 
 ![](01.jpg)

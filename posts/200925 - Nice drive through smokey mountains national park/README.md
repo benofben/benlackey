@@ -6,6 +6,6 @@ Nice drive through smokey mountains national park.
 
 <video controls preload="metadata" src="video-01.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108301402619503&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02hEQLapi6Cci1VZHJdY8qG12jtnbqjAUkJ4wmYpWpKKJBaCpnPeBF3gnhaAv5sxj5l).*
 
 ![](01.jpg)

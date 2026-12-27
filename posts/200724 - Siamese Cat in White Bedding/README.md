@@ -2,7 +2,7 @@
 
 # Siamese Cat in White Bedding
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108155127680653&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02ZK4kWQJ1UouTHgHco16uXenx21vFH3ChyhiV4CDmvQ6pQGtDd52tSmfnsFVi1Mtwl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,7 +4,7 @@
 
 Neat Lewis and Clark bit of history...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108084162979483&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0R4cjujhXiqJ6osAvuEAuzMUjpopXoEpVCTDVdBDtQqSSkgNDHwnW1jQMBnmBr1A1l).*
 
 ![](01.jpg)
 ![](02.jpg)

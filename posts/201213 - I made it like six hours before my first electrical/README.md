@@ -4,7 +4,7 @@
 
 I made it like six hours before my first electrical failure  in my new English car... the windshield wipers!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108471479104863&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid05TJYpPXfXGF3SJgycYbgyqBV9LyARJo97XByFepCBVNN2mefVsNcTDwZm6jTJE3ul).*
 
 ![](01.jpg)
 ![](02.jpg)

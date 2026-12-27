@@ -4,7 +4,7 @@
 
 New iPhone has a nice camera.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108416328611893&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0HfRPVFbFELLPwW886s3vqH6W9HrTXVcde6ZPHywgLYPPh8zniPcz9szEPL9Uictil).*
 
 ![](01.jpg)
 ![](02.jpg)

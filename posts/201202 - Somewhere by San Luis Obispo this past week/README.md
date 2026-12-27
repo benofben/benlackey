@@ -4,7 +4,7 @@
 
 Somewhere by San Luis Obispo this past week.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108449745025133&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid06XZ31ujChCULCPv9nsS1ogBcYaBXujYkqPStXjamfEf778jWEYuTzs2XouRuUWoul).*
 
 ![](01.jpg)
 ![](02.jpg)

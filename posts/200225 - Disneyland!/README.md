@@ -4,6 +4,6 @@
 
 Disneyland!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107673454911743&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0387HcCUGTpWU9okLbzhUPv8ndA3dhimzhDJ8YkcfD1eaa31P58kseCB1u9S8Yj2k7l).*
 
 ![](01.jpg)

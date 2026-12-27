@@ -4,6 +4,6 @@
 
 All cleaned up...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108214185268773&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02xVzHBVVeBuez4seogzmrctX7TQzhVqnAR9VDL9LYYwV1diXCfBhRfF2uyRnVq6kfl).*
 
 ![](01.jpg)

@@ -4,6 +4,6 @@
 
 Cat grass and hunting geese high in the sky.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108367188514043&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02c72NeCCt6CBJdaeM4WeMQxb8493Rx3cXm9QR4ouB45iLL7m21uZdfNcT2RG4dPB4l).*
 
 ![](01.jpg)

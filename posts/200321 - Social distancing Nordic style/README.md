@@ -4,7 +4,7 @@
 
 Social distancing Nordic style
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107749346883623&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02ADiHntDyxEo6ktEmWq2Wkof1qdoS3HFZXArZVCmezBb2iTAe589Ab2qpgzt68bial).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,6 +4,6 @@
 
 How skunks are made....
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108195335967923&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0gfWSeYrvdo4LEQWVvGmT4HQLYPoGgjVVk3QjnQ9FVsaVEPcZJ97s2gntK6k5ZVhl).*
 
 ![](01.jpg)

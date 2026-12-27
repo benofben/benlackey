@@ -4,6 +4,6 @@
 
 That’s a lot of blackberries.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108087697640993&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0315H63JaTS2btDTMnFgpitNhEN3JDKhBtCqxi2qs2gMLpRGGHX2DDwv51FSo5jfmkl).*
 
 ![](01.jpg)

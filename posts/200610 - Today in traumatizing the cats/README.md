@@ -4,7 +4,7 @@
 
 Today in traumatizing the cats....
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108034814843543&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02HsKkk7xWzUQCLCAvo7SRCtVEsMwYkcE1BtSpTXqopzY4FFXx8QLyRMBRywXErZXDl).*
 
 ![](01.jpg)
 ![](02.jpg)

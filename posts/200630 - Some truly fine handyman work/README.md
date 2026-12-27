@@ -4,6 +4,6 @@
 
 Some truly fine handyman work. (Not mine...)
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108091345345963&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02bAXcd4bLqMZkF9gWVYeZKuG8z8Ye5SwxxSLypKXvBjnReWUtNXsxbCf3KAdMDFcEl).*
 
 ![](01.jpg)

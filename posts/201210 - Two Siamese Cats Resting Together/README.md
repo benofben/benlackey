@@ -2,6 +2,6 @@
 
 # Two Siamese Cats Resting Together
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108466087659363&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid024wf6ksnUP7qNHH73gbR9LUvuShCJaLZj5bpUuXABGN9v7QKmgcvKKdZ2zDQLJRQl).*
 
 ![](01.jpg)

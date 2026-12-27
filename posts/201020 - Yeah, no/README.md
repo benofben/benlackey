@@ -4,6 +4,6 @@
 
 Yeah, no.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108355587592383&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0jsdG8PW48tR8UNUhyqqdep3Qz32gofmGJmsSJckvLAhTroxLHgWpceYGtPR1f4Wjl).*
 
 ![](01.jpg)

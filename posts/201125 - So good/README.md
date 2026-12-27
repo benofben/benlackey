@@ -4,7 +4,7 @@
 
 So good.  Apparently fancier version of the place I had mole last night.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108434422751093&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02jpgCkvs5UdTuaG8r9PitTsdkd2qGTrGxpePZ76gb3qt95yzjFKQ1i6Dx8nYCS1zDl).*
 
 ![](01.jpg)
 ![](02.jpg)

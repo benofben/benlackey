@@ -4,7 +4,7 @@
 
 Some progress.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108117007274253&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02H433zNA71Kqa9V1gQjBx3iN9ExdWoADsEsQPcirsLL7Zb3pGg9gWmEAqQpHaCR9Fl).*
 
 ![](01.jpg)
 ![](02.jpg)

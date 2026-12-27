@@ -4,6 +4,6 @@
 
 I hear Oregon is lovely this time of year.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108474648707953&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02JvhbKFkxaLZ3o4uZEVKHePjhw9Kvbe2YzFEJeFQj7RQzoibRvFv7fjBw96sYrGE9l).*
 
 ![](01.jpg)

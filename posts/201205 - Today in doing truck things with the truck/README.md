@@ -4,7 +4,7 @@
 
 Today in doing truck things with the truck.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108455656563363&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02eukHaw7yXFJa9ThtBf3u8jfnUuFv6ncz2bve2PVqni2rFU3vqZXhMf7dTYXiFvPDl).*
 
 ![](01.jpg)
 ![](02.jpg)

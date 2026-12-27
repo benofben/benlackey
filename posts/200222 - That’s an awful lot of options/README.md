@@ -4,6 +4,6 @@
 
 That’s an awful lot of options...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107665959023563&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid03BGVa8R3HSF5dhGWGFYDhk2iBQ4U9i7QDsCwUhYuujgnvDmrWFbfLVtMsHx2FSjAl).*
 
 ![](01.jpg)

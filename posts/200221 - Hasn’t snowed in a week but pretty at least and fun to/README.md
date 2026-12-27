@@ -4,7 +4,7 @@
 
 Hasn’t snowed in a week but pretty at least and fun to explore.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107661649958963&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0SFxyRfbX5Sn6CA6sQFkM9UQLg8e8j9LCeRJr85u9z5AJpRf3aRhPysN2ce1GZ52Nl).*
 
 ![](01.jpg)
 ![](02.jpg)

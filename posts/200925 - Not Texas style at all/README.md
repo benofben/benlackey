@@ -4,7 +4,7 @@
 
 Not Texas style at all.  Tasty.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108301403557623&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02xASSDyktAuyaCZD2nGjkz7Zjbqgu2zVtY8Q1FoEnZcdKDteZJDyxqkZnDCAFLVaNl).*
 
 ![](01.jpg)
 ![](02.jpg)

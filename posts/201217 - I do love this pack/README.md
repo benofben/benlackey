@@ -4,6 +4,6 @@
 
 I do love this pack.  This feels like my misadventures between college and grad school with a similar pack.  Larger because laptops were bigger and I carried more physical books...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108480281120553&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid033Juns763FDg1LFvCuLaFqQQWth7KbXzGzXrp3eis7DQGARy2cq77yyytqLrAaGg6l).*
 
 ![](01.jpg)

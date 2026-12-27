@@ -4,6 +4,6 @@
 
 An excessive amount of wood.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108455721632963&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02fnrgjnLVzt6GFFN5CPAPdtwK1dZHGXWL8PwsAow3HxExZZ6FebVVH2i4td742FBMl).*
 
 ![](01.jpg)

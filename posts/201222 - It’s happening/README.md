@@ -4,6 +4,6 @@
 
 It’s happening.  Tons of dead restaurants in Pioneer Square, including a Starbucks.  I feel like this area is regressing to what it was 20 years ago.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108490108236933&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0gysx96EEAGDa6k5ywDLo4kL6GZzsEBe2CBPcLrVwaRzKgSNYvPtT2S5LcqKQranEl).*
 
 ![](01.jpg)
