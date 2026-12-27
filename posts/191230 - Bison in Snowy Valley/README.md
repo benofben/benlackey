@@ -2,7 +2,7 @@
 
 # Bison in Snowy Valley
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107503417557963&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0QKUm8vDeriM2xvuomFiDr6kFQ7grFHJBejX75S9rXUVE4y2pCNFQBDrScqKCWYLzl).*
 
 ![](01.jpg)
 ![](02.jpg)

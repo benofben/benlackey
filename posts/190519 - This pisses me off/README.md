@@ -8,6 +8,6 @@ I also really don’t like being censored.  I imagine no one does.  This points 
 
 The takeaway the left seems to have arrived at from Trump is “we need to get better at censorship.”   My takeaway is different.  People don’t question enough.  They aren’t critical enough.  Instead they accept whatever madness Fox show them.  As usual, the fundament fix here is a 100x increase in funding for elementary education — to the point that getting a job as a 1st grade teacher is roughly as competitive as becoming an astronaut.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106934561135793&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid031Sgb52WHPg8EDTAXdydiazixo82mkYH8YxQfa1KgTuDjAiqyuBgvycvdYzW4fWUvl).*
 
 ![](01.jpg)

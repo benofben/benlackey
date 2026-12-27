@@ -4,6 +4,6 @@
 
 More road tripping
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106657512313853&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0EgYPwfV7TcE4U3uUdcHHDhBfB7hiyyR4uW5zGdDRCud6AsTTnGez119fAeiYiWqjl).*
 
 ![](01.jpg)

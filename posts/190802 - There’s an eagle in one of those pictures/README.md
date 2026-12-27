@@ -6,7 +6,7 @@ There’s an eagle in one of those pictures.  It was very close.
 
 <video controls preload="metadata" src="video-01.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107128963137623&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02zxWPjyRXiD7Yt6LDqqkJE7St8BnW1pGkBF8w5rDgQQAReLatBz1n4fGnATTEBDbrl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,6 +4,6 @@
 
 Downtown San Jose has a bunch of kale growing in planters.  Weird.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106807757296703&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid031FmCDzfvPr3VcPWf5gaRJA8LwdoTin5UdwyxZDrM1DSA3sqFMVLpVcw3wnCvy4Bml).*
 
 ![](01.jpg)

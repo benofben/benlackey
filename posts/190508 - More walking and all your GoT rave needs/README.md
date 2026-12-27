@@ -4,7 +4,7 @@
 
 More walking and all your GoT rave needs...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106911252202083&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid07bhAPzXs6TCXdo8K1G7NV8v6GTXCegv7X27T1foyWXV5mNSKbCZNYqUsEGZ8wi84l).*
 
 ![](01.jpg)
 ![](02.jpg)

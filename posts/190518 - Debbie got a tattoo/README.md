@@ -4,6 +4,6 @@
 
 Debbie got a tattoo
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106932717819813&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0hAh339wv4yYLn6f4y9nDkrsLfWUUrcVgWst9nxnmktNYTbYbLRjyhq5W9aXMC9PEl).*
 
 ![](01.jpg)

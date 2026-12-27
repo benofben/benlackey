@@ -4,7 +4,7 @@
 
 And... back.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106768585876543&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0VwaeC5rgyAP1Rf3DLD29g5yVr8keBkZsMGVCt6J36egcnM6kLGFEUphmtFtZM28Hl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,6 +4,6 @@
 
 Samoa donut because that is apparently a thing.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106781952938843&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02MFTyhM6rBaJotSFWqCaqEXTZgZ6vyYoFDQErJwLHLLDt8CkAnt8YP9WWGaCDQC8dl).*
 
 ![](01.jpg)

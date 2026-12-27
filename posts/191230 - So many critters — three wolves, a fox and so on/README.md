@@ -4,7 +4,7 @@
 
 So many critters — three wolves, a fox and so on...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107503780221183&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0XKrF7owwUqu4KnDdsy4vmLF45d43R7nKSVp5SqYLhkFJKa2kavyxjLLS6RgMeECWl).*
 
 ![](01.jpg)
 ![](02.jpg)

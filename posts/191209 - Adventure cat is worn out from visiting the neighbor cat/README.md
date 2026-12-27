@@ -4,7 +4,7 @@
 
 Adventure cat is worn out from visiting the neighbor cat earlier (and staring creepily in their window)
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107451832489853&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02dFRXxBSkhbbyhK2UeKv74okHGCg4haCFRfkf8mfvwMqkrFxDUvk3vyvT3apM9L6tl).*
 
 ![](01.jpg)
 ![](02.jpg)

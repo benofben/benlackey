@@ -4,7 +4,7 @@
 
 That was quite good.  And chocolate chaud!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106907315571123&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0cB4mqgPc2sVpcAAG3eRYLYWHAnTuWvmLFpbwbBt3iX6ntuiZibBcqd39nWF23Eqfl).*
 
 ![](01.jpg)
 ![](02.jpg)

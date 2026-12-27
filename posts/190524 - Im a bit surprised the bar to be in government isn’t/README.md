@@ -6,6 +6,6 @@ Im a bit surprised the bar to be in government isn’t higher. There’s a FB th
 
 I feel like the impact of our endless wars is really starting to show.  Money that should have gone into structural investments was burned up in meaningless spending. We have nothing to show for it.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106945725487343&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02e3WavwakK5KPzFRYpdjHhNqzJ7ixCkMy3UAXn279QUEAcgyC9NKGRAigTCdhx9pJl).*
 
 ![](01.jpg)

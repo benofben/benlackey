@@ -4,7 +4,7 @@
 
 Curious to try these next time.  And snowmobiles...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107505856275753&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0a3f9GfYGyQgqLcBG8dq6YNojUUK9AncQwH9h2weLUiqy3JTkwpRzUsypConNuJasl).*
 
 ![](01.jpg)
 ![](02.jpg)

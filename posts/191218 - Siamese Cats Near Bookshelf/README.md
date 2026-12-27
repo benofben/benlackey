@@ -2,7 +2,7 @@
 
 # Siamese Cats Near Bookshelf
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107474130035393&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02mqe6JkYbvHw6A4wbU2rY4GYtfZemepiViFFnLG2XY6nhJEfYRSmF2gZT1pBnVAQ1l).*
 
 ![](01.jpg)
 ![](02.jpg)

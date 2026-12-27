@@ -4,6 +4,6 @@
 
 Bye bye viaduct.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106835976435323&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0FkuC69oKiqNcu53GsMzxuqADMtLcuT2av1viVDoU7prRDCzNBC48v2NHvbwwcccql).*
 
 ![](01.jpg)

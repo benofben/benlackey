@@ -4,6 +4,6 @@
 
 A sign of the times.  Complete with ubiquitous electric scooter.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106917768802763&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid05awvBLinfoogdkQt7e9KNQnhwBjQyPL6yNy6a1sc6MMCN8hfkYfqa93oUZGZSxoXl).*
 
 ![](01.jpg)

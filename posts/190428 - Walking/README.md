@@ -4,7 +4,7 @@
 
 Walking
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106890498203263&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02VBZt1xAFZg7btGbemv79zCGAXiwB3ccf6s1QoZuLtHDwqyqeGr656gsi9zrePU5Vl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -2,6 +2,6 @@
 
 # Books on Red Shelf
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107413954233183&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02tAhHuvD8Av771anemM1V4XmqY7uo2wZbXdvkHTiHdVAanAv5GfStwREssW7oQMRzl).*
 
 ![](01.jpg)

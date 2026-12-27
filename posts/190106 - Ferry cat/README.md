@@ -4,6 +4,6 @@
 
 Ferry cat
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106665626847263&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid036jfz8j4m3DRzwfn6BsGmKUgv2kSJ1m6FuoQvFYgU39Qq8346vXomcxURdFfwqXN7l).*
 
 ![](01.jpg)

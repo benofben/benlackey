@@ -2,6 +2,6 @@
 
 # Amorino Gelato Cup and Cookie
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106915923076613&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02NGz5tZnvJXZYEmGdaRQcR85pW92uhY757ejZaiYsyoCoDLBvFBmBjPMz1fBetHuql).*
 
 ![](01.jpg)

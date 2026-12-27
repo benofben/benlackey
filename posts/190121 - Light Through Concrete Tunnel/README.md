@@ -2,7 +2,7 @@
 
 # Light Through Concrete Tunnel
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106698452249893&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid04a5pHLZN7iBM2FUsqag7qg2yZH495C1vwJbrvK8iQtTJMRgrZdJ6fXZ1rPKPA6EWl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -2,6 +2,6 @@
 
 # Siamese Cat on Leather Sofa
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107300184877883&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02WG34R7WSS1jQwaQGVjmdj3CETghyQBGffSK9TpQBiX9Hh1HMWwzmWLQ128qPcBzXl).*
 
 ![](01.jpg)

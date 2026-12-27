@@ -4,7 +4,7 @@
 
 Neat.  Haven’t been here in 15 years.  The memories hold up.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107315658483653&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid024RTL8sPuW8TQReav3XTzEaf88c552Bger6B3ELeXVHAyLmNq1UB8zaeqwhGEsNr3l).*
 
 ![](01.jpg)
 ![](02.jpg)

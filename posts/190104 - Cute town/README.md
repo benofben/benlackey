@@ -4,7 +4,7 @@
 
 Cute town
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106661813159923&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0bgZYvnQRjD6bPHx2geyyf4sPPfhbdsFmCwQEWkqB2kAnDR6LUoqgLiNUzJuauDg5l).*
 
 ![](01.jpg)
 ![](02.jpg)

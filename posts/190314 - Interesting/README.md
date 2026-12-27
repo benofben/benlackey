@@ -4,7 +4,7 @@
 
 Interesting
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106800731800853&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0K2VLdz25NLSFj4D29oEgHCiY6NQymMguzXKDMFysC2oYCuKBgdr79bL61X3fTyDxl).*
 
 ![](01.jpg)
 ![](02.jpg)

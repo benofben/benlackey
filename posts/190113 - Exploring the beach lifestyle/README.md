@@ -4,7 +4,7 @@
 
 Exploring the beach lifestyle
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106680370206453&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02Ute77mpHWQboCxTCiEebKcmzqxmNNDW2jHPnP2zbS9LuhnPP4s1bk5Ui9hsZ2eXUl).*
 
 ![](01.jpg)
 ![](02.jpg)

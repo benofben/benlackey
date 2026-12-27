@@ -4,7 +4,7 @@
 
 Crater lake...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106801045706783&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02asFRXK8grmRWh11CyumXVTymajHpGpNn19GEbLcbRh1zztjKVPhc8MDJCnVoZnyl).*
 
 ![](01.jpg)
 ![](02.jpg)

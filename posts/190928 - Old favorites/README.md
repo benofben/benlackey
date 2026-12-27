@@ -4,7 +4,7 @@
 
 Old favorites
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107256254290133&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02yM8fSh8DxRdkwE1nFjkDmUTAQGkspwKHKbQj1rmVkCErrrraWjuL679cuF3XuNsml).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,7 +4,7 @@
 
 Wandering around with honking geese
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106759600967373&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02S59od9LZu3mhJgYnEkiXGprrgjDkCBEMQryaEC2JP1ZUVV6tkdtcUhvJnbAnoaNvl).*
 
 ![](01.jpg)
 ![](02.jpg)

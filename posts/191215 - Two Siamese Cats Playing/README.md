@@ -2,7 +2,7 @@
 
 # Two Siamese Cats Playing
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107466160691023&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0kDwRL5t8p8HLPMPoPPVjKh8qA3Bzf3TpmSWq17iKPCGD4Ef9wvjz3AG5DoU7PseRl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,7 +4,7 @@
 
 How odd.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106904692038703&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02D9rxCe6rMUpEj8Jy7P9vRRCymSEkZXhuasPrm7QKPYH8oXuWpodVH5G482sCEVPWl).*
 
 ![](01.jpg)
 ![](02.jpg)

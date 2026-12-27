@@ -6,7 +6,7 @@ This was fun.
 
 The communist era lift pictured is from 1969.  In pretty sure it’s the oldest ski lift I’ve been on even including ones when I was a kid in the 80s.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106748298507593&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02nJPzXe6VDA6JJrP4xUA5cra1tKLgfBvrJGeyRQTno6xBvmQDvq1iNBctUFvX33ggl).*
 
 ![](01.jpg)
 ![](02.jpg)

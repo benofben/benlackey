@@ -4,7 +4,7 @@
 
 Wandering around Poole...  wish I had another hour or so to explore.  This also makes me want to spend time sailing around Europe and exploring that way.  There’s so much to see that way that is hard to see by foot or car.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106902452751253&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02q3quRY1SdSYtaqv4aawVDoy6NGdUuR1aH1defz4zquFCo9nv3uwuNyb8UjpfZj7dl).*
 
 ![](01.jpg)
 ![](02.jpg)

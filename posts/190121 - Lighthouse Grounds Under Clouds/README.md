@@ -2,7 +2,7 @@
 
 # Lighthouse Grounds Under Clouds
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106698451137123&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02xh8LnvqZ3TDxZg8A6Es1Td9v26i2Qyqc9CQvYiYa2MEV9YY8qHjeBZT9w8cohUw6l).*
 
 ![](01.jpg)
 ![](02.jpg)

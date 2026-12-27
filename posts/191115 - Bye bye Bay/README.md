@@ -4,7 +4,7 @@
 
 Bye bye Bay
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107389147511053&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0aec5mX4A45H3uH1w4sUJCVBKV4eWXELdkjucP2Nem7TqvcQxTvDoxRDLQgy1oMBSl).*
 
 ![](01.jpg)
 ![](02.jpg)

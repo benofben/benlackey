@@ -4,7 +4,7 @@
 
 Carne was a nice cat.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106810573278453&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02QN6hRKnys84ANsnxJN36UtXDVfBgP4NutHV5RKp8C5uuwQfuN5HrtPyYRRt42vcQl).*
 
 ![](01.jpg)
 ![](02.jpg)

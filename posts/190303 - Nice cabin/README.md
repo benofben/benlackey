@@ -4,7 +4,7 @@
 
 Nice cabin. Clogged chimney.  Was very smokey.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106779824259733&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02kPsmhJfTrsYaH6dcG5D8GtXuQJZ5a1ovPa4rc7vhhGwj44YoPKsSXoCLgN2oZjMfl).*
 
 ![](01.jpg)
 ![](02.jpg)

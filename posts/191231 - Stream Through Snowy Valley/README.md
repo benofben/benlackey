@@ -2,6 +2,6 @@
 
 # Stream Through Snowy Valley
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107505857258783&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0xqeU7xc8tV45nhtuoxPfAK3c9eagEfB5tpXz7tNsPeGkZWiYrUBqpRtguQsfgZEPl).*
 
 ![](01.jpg)

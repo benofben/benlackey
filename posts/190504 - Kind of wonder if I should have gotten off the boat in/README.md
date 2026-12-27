@@ -4,7 +4,7 @@
 
 Kind of wonder if I should have gotten off the boat in Guernsey...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106903197154463&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0WGamN7YNfY6ipnvHgmPyafZ8qzYQHftuFiQmAuAT3ZZ916hBvCatgqpbJw3EY9Vgl).*
 
 ![](01.jpg)
 ![](02.jpg)

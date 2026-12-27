@@ -4,7 +4,7 @@
 
 Really low tide.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106973329144393&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0w994GPUXLYu6MGLJ8sQDwRAhTwTZRpwgi2VEDFbmJZwdF9ZiKFA5FSNajYBWJgFYl).*
 
 ![](01.jpg)
 ![](02.jpg)

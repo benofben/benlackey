@@ -2,7 +2,7 @@
 
 # Waves Crashing on Rocky Coast
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106799853321333&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02wPfSi7xPNtFRGvL9to7F8WHjZ5RhKeWzW3dHKqwXju5ikgeM5qP2BwH7aSH9JT74l).*
 
 ![](01.jpg)
 ![](02.jpg)

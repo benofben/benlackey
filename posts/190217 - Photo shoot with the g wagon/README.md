@@ -4,7 +4,7 @@
 
 Photo shoot with the g wagon
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106751817086333&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid023tz7mZTtKyiCJpwFGQpS2GR1kFUa55HH4HdU3mMWJJoKd9udskcodXh2dV5FCGdpl).*
 
 ![](01.jpg)
 ![](02.jpg)

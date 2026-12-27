@@ -2,7 +2,7 @@
 
 # McDonalds Protest Sticker
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106909051153003&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02jYQPHVmZJtrxzbeCXmuKAuWNxs7MZbmbihUEjNpwxepQfF473SgSbViBficdRvx2l).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,7 +4,7 @@
 
 Ferry trip is pretty. The cliffs are neat.  So many little sailboats...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106902707316103&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02UySoxh2NMb84RZxUVqEeRajy8FvVTEnZig72h7K4QDLmHSKXFH47qSXwMETK8oXyl).*
 
 ![](01.jpg)
 ![](02.jpg)

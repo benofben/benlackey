@@ -4,7 +4,7 @@
 
 More walking around Krakow
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106739902842573&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02WfJDX3dLLHBDhDKKk8V73J5XxgzC8BXPXovWeScdAxCXXPVoxxjWFCSY3EVxadxel).*
 
 ![](01.jpg)
 ![](02.jpg)

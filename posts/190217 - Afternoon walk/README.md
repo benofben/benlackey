@@ -4,7 +4,7 @@
 
 Afternoon walk.  Makes me think about a fill in the blank metaphor —- x is like ducks on a frozen pond.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106751814227063&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0BSbEhdwsu23PtEQ8ginbv1jUXE9jWfQw36b7ccuZsLpG43m4P5N44gomePjifdhil).*
 
 ![](01.jpg)
 ![](02.jpg)

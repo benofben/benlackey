@@ -2,6 +2,6 @@
 
 # Siamese Cats in Sushi Bed
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107064686408703&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0WPa9s5qx5gDZd1kTKkBTLz7nfc2e3ssATarzvLtQjzuU42pMZLSW7sjoA4Kdnn1Xl).*
 
 ![](01.jpg)

@@ -4,6 +4,6 @@
 
 Less flopping, more tucked paws as they get older. Apparently I’ve been forgiven for the vet trip earlier.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107432775500213&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02TWb9XDbV1XyET3HLzdgdMmxsM1PZuqbVcTkiGJJkopHn3GjJQmcJNiPPi85DFeMFl).*
 
 ![](01.jpg)

@@ -4,7 +4,7 @@
 
 Also, BBQ success last weekend.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107202413652203&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0UTxcdxWHHXWLVdb1Y5HvosxGPztMF15Q7J9TyzXo4wBC5ojQTnnEu3f77ovzVjWml).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -2,7 +2,7 @@
 
 # Siamese Cat on Rug
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107279031763893&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02uXsaSrPjEng1fKk7qp2Xr1GtMfA6fMhZsczqLAsRW42wFUmBsLZMRbrnzeR44y6Ql).*
 
 ![](01.jpg)
 ![](02.jpg)

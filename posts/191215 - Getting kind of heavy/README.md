@@ -4,6 +4,6 @@
 
 Getting kind of heavy.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107467040682513&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0oXAc4C4cE4yETeNuEMcoh7E3o4uxNEsSqsMTH3TLEyptc6TGA9E2oVGz4Jw9UEU9l).*
 
 ![](01.jpg)

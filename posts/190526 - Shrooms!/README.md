@@ -5,7 +5,7 @@
 Shrooms! 47°49'00.3"N 120°36'07.7"W
 https://goo.gl/maps/RdHZPwRNvZBGnUru8
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106951035226583&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02gch5qnYtTwo5GYPRvqkmk8yU8gQBmAM4Td6ojwUmZoRv9yhc9Rs6J7ghJnreX5vrl).*
 
 ![](01.jpg)
 ![](02.jpg)

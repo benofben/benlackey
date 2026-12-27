@@ -4,7 +4,7 @@
 
 Seems like a nice local coffee shop chain
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106759560957553&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02JyRvT5zDwgF167ooUw54WshQTxzxigfyjZArg5up9jbXb82xNYCS3yez5EX6a7zLl).*
 
 ![](01.jpg)
 ![](02.jpg)

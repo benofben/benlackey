@@ -4,6 +4,6 @@
 
 Apparently this is what I look like when whiteboarding.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107281760380723&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02DQPRYq7yfhrNos9tBAhL5LC2mawzEL1X2nvx2nJSKteTVEHbJH66fJviqLhsrQx1l).*
 
 ![](01.jpg)

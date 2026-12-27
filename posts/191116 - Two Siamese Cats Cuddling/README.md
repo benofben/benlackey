@@ -2,7 +2,7 @@
 
 # Two Siamese Cats Cuddling
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107391242258163&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0JLQh9c2nfGBGtMMLZsLMWXZnCRcUrGouHcCSsTa5SBB1Yibyb1GMV4qEYSRic657l).*
 
 ![](01.jpg)
 ![](02.jpg)

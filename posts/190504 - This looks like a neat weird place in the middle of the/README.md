@@ -4,6 +4,6 @@
 
 This looks like a neat weird place in the middle of the Channel...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106902714940823&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0Jbop8BT1ZMHod4goNGrfV4wjrtBGBWezj2zvbCm6Qn5kWD9z3wfkBrGuWswVMJZtl).*
 
 ![](01.jpg)

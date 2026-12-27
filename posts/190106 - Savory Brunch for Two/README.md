@@ -2,7 +2,7 @@
 
 # Savory Brunch for Two
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106665427990773&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02qLzM67rxYaNToNqtc11QhUTGhcJMwbRxVUCd5svptWijUgjXPz17XEU8t1udLrgil).*
 
 ![](01.jpg)
 ![](02.jpg)

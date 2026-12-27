@@ -2,7 +2,7 @@
 
 # Cars Along Narrow Cobblestone Street
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106911249662173&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02prbTZRdZAgao14hbkRMmaCb3CHZsxy2sYwWU8qAUpvQgo93w8rhKpU2wjKEjXeM9l).*
 
 ![](01.jpg)
 ![](02.jpg)

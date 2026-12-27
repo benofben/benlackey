@@ -4,7 +4,7 @@
 
 That was tasty (as always...)
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106807705665173&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0h4aM33KdvFZzkRxmk7DCGw1KAyXa7MSY98QYdpf2VQ1op7t3xcLjAAbLBwnSLVYBl).*
 
 ![](01.jpg)
 ![](02.jpg)

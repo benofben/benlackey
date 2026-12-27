@@ -2,7 +2,7 @@
 
 # Colorful Painted Beach Tunnel
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106708572813203&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02N5JMN7g8om7AP3JjbejRDr47YHp392c1euV2frRbpn2hzjZbTPhxHWdKpHmBjpPel).*
 
 ![](01.jpg)
 ![](02.jpg)

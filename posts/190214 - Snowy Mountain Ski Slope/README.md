@@ -2,6 +2,6 @@
 
 # Snowy Mountain Ski Slope
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106746496179473&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02osUgMRuRddwP6bL9AiLyN3sZsK2oVAbCPVLc1amvrRCR5y9oY2wzP3gpeJ2tmvjRl).*
 
 ![](01.jpg)

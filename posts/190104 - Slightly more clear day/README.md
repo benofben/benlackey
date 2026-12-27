@@ -4,7 +4,7 @@
 
 Slightly more clear day
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106661860634783&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid06AUWhZRbgEAQr5TneUX7siBtUPDiYgo6sR1tgoQFoM8esf1B13jAnXqToPtFhcu9l).*
 
 ![](01.jpg)
 ![](02.jpg)

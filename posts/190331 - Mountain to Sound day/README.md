@@ -4,7 +4,7 @@
 
 Mountain to Sound day... it also turns out I like longboards better.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106834784793383&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0VS6PQ8SSUB1Fk4fYb1BvFQSpCcNg5nSW33hX1ZcSJ4MSfqwd5mY9QwEZVCDjA1zGl).*
 
 ![](01.jpg)
 ![](02.jpg)

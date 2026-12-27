@@ -4,7 +4,7 @@
 
 Siamese parrot cat
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107343002840343&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid032znHtEAMJ9wWhuzuCLaGb4L4zR59scGsJPQWXH9xVjhzhzdE2HM8DrknvAwktM2vl).*
 
 ![](01.jpg)
 ![](02.jpg)

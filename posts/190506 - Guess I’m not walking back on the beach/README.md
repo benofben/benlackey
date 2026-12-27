@@ -4,7 +4,7 @@
 
 Guess I’m not walking back on the beach...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106907324278673&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0BwkTukThmmq2sTvwSiciGxs8e6dxvWUwSwfXbmdKgWjZuDtVzUX15gPvMyvfrTtSl).*
 
 ![](01.jpg)
 ![](02.jpg)

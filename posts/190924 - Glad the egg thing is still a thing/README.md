@@ -4,7 +4,7 @@
 
 Glad the egg thing is still a thing.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107247693012003&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02wuUgDSzrpqSkzu9R2nSn7fUPnJ7Le7sQPeapyZgJwuKCLjAX5sjnVL16UkoZC4shl).*
 
 ![](01.jpg)
 ![](02.jpg)

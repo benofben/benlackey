@@ -4,7 +4,7 @@
 
 Morning walk.  Stopped in a Cafe Nero that's playing "The Russians are Coming."  I hope not.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106751682012023&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02HW684fsEgr3L5c8rBSyP3gYCfs84kpxGuPoFVyMyTJ32wcw9wzDA8adSAwRnhKml).*
 
 ![](01.jpg)
 ![](02.jpg)

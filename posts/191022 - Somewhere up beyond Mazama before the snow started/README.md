@@ -4,7 +4,7 @@
 
 Somewhere up beyond Mazama before the snow started. I guess I’ll have to try going to the lookout either next year or on skis...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107323374276143&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02YqYY3L6oXg7PwLkXL8AvrSWPYHNgwz65LjaePtMc3N441c7c1vtwM1t4oiWP1MGfl).*
 
 ![](01.jpg)
 ![](02.jpg)

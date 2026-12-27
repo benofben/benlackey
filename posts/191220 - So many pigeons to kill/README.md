@@ -4,6 +4,6 @@
 
 So many pigeons to kill.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107477519403073&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02jxeaGVKXQbhTHzqpXLMvCZSgPEE5PH9bay8K4P7XTZvHiKGnSW57j3tKdSCgsm8Cl).*
 
 ![](01.jpg)

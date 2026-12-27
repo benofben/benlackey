@@ -4,6 +4,6 @@
 
 Tiny pineapples.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106765094747793&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid026KKYfzJHHHtZoKSWA6iLJL4xf9H3r5HoV7CfrzjyQc5FM8rXvsFkrrkize9nvi17l).*
 
 ![](01.jpg)

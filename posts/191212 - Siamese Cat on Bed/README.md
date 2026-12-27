@@ -2,6 +2,6 @@
 
 # Siamese Cat on Bed
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107459723191823&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02sCLspaQWyEunuh7By4at8mZU5ELNrbzBgdvteUrdGqM2z2MyS5CPiGCDKq8ub7VYl).*
 
 ![](01.jpg)

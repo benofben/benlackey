@@ -2,6 +2,6 @@
 
 # Siamese Cat and Plush Toy
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107205183396613&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02Ch75QzC4uEu38nzPHqu4Ac84hWRrQ9wCgvMnSnkpnan8SakdVuD9RHyFSBsPWiksl).*
 
 ![](01.jpg)

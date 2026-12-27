@@ -4,6 +4,6 @@
 
 Not excited about the vacuum.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107485386597153&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0xQRGh9GCSBKLCSPKtEep4Tpnagtqqqn9DcsusCEvj6MPaJbXA6SUuSTWTPJAEL8ol).*
 
 ![](01.jpg)

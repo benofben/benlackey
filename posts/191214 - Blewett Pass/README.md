@@ -6,7 +6,7 @@ Blewett Pass
 
 <video controls preload="metadata" src="video-01.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107463909527373&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02zYorEm1LQy25Fy1RtEeacajK2A8neXau85Kdw41mtUugEdcNxuLUjCwjKeWkMNvPl).*
 
 ![](01.jpg)
 ![](02.jpg)

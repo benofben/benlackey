@@ -4,7 +4,7 @@
 
 Poking around Jersey.  All the pubs just serve lunch. Ended up having tasty Vindaloo and they were kind enough to charge my phone.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106903199854053&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0hAh339wv4w3Pe8kmhfDc6e92MGdb9RPayVpPazc51PjxFTGPW9e1d7XpS7DDykDjl).*
 
 ![](01.jpg)
 ![](02.jpg)

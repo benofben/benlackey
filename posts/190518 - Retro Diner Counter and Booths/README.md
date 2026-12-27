@@ -2,7 +2,7 @@
 
 # Retro Diner Counter and Booths
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106932949944633&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02fz78btiPThbZkKG4TYaT4LBzxQEj8c1JbMzTjLtpp6h4FBPuonhbUg7iHxNCm9L8l).*
 
 ![](01.jpg)
 ![](02.jpg)

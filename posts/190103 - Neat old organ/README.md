@@ -4,6 +4,6 @@
 
 Neat old organ
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106659653562773&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0XBsrB1rPiBZ9uHFdeSP3VXyyTwz8Vu5fsKbQhww9bfWmFjjQUL7AuRmtiB1SdAsel).*
 
 ![](01.jpg)

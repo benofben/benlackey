@@ -2,7 +2,7 @@
 
 # Mountain Biking on Forest Trail
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106933519213813&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0awrtFYJYjYo44f3cnCtYMu3UvaAiKhVPf3DkM8Gemjjv6KruxEixmpqLpxd2bhUpl).*
 
 ![](01.jpg)
 ![](02.jpg)

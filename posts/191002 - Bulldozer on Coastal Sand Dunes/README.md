@@ -2,7 +2,7 @@
 
 # Bulldozer on Coastal Sand Dunes
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107268248009623&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0RNXa8D7fpHRHrPKxerqVJFBeDCCbFDdXaSYcguMQyxT5jpRiennpjYRJoxdaEgpjl).*
 
 ![](01.jpg)
 ![](02.jpg)

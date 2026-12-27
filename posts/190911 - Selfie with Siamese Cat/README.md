@@ -2,7 +2,7 @@
 
 # Selfie with Siamese Cat
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107218488358363&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid04zYg2jct4yvomjJmrJ291ruCcqK3MhpETP3iMbv5NkDE7DARDxazx2g6bikgKfyHl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,6 +4,6 @@
 
 That’s some excellent neon.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106915901614623&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02CjWRqSo7Kr615bcLejqENd4F9iSJ2Knrt4gpyWbeFoJnJamhMbuJNUNhjBpum1Qyl).*
 
 ![](01.jpg)

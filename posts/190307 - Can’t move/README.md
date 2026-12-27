@@ -4,6 +4,6 @@
 
 Can’t move.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106789002711043&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02i8Ak2tTGFLbNM8vVXUHA5BAW1vm9WcpJ7fAnMx2M2U7P8mhXwAYgKBwUgcaCsgCsl).*
 
 ![](01.jpg)

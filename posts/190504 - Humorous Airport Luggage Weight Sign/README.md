@@ -2,7 +2,7 @@
 
 # Humorous Airport Luggage Weight Sign
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106902462521673&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0H619nUHJzJtGU47biSeVzC39bAjVWuH87PSSzcRXQjyjqahdD9vEht797dzfdYF1l).*
 
 ![](01.jpg)
 ![](02.jpg)

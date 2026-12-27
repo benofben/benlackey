@@ -2,7 +2,7 @@
 
 # Turquoise Lake in Mountain Valley
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107323371950803&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02HS6ZKJcaYCye5fP9Qo4AxSmsouX8h58borjSXYR2ngVfK1wK2Tponhb2MxUEnBsLl).*
 
 ![](01.jpg)
 ![](02.jpg)

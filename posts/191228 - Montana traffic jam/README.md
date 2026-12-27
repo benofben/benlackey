@@ -4,7 +4,7 @@
 
 Montana traffic jam
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107498190617793&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid022XUq621xUVT6oLj8g6BMoiHxHX9jMCTf2DzsFpucY2BWvM6bFMH5wrB6p3bL6NkQl).*
 
 ![](01.jpg)
 ![](02.jpg)

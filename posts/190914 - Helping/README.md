@@ -4,7 +4,7 @@
 
 Helping.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107224956486183&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid074nb4dweNGU62xK4eYg3bRvtauEBkyLbSthnQwt7KnRrY6MXRHE2mXLfotoumj8Ll).*
 
 ![](01.jpg)
 ![](02.jpg)

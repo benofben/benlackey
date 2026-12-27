@@ -4,7 +4,7 @@
 
 More wandering around and a doorway older than the country I live in...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106907000307913&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02a19PznHJBxkQJjkGpnLu7xHWNbRyaSobRYqz91apbya6fTYFb4DvLJ3RwvgPqNkml).*
 
 ![](01.jpg)
 ![](02.jpg)

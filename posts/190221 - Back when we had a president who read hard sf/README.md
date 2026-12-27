@@ -4,6 +4,6 @@
 
 Back when we had a president who read hard sf. Back when we had a president who could read...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106759578078243&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02VpGC5HPdLRyDUZL7jvzeZRWBMQ3PcW2pBHAHjYLF6dTDNY5kJSyCnVjuoqLqVxrfl).*
 
 ![](01.jpg)

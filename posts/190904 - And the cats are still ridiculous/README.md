@@ -4,7 +4,7 @@
 
 And the cats are still ridiculous.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107202417913663&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02D8LJH3B7CMrW2cvQKyPQPE5hmFJ5DkExfS7wj9SmBxn8YFQoCLRdiDcB1PMVapx7l).*
 
 ![](01.jpg)
 ![](02.jpg)

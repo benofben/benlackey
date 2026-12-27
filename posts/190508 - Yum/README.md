@@ -4,7 +4,7 @@
 
 Yum
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106911571387433&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0cKNCNKPaRejRKJzT9AaDzTetNBQThyNj28boT3yLo7gkYQF8GCJ2jcLSetcFZdpol).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -2,7 +2,7 @@
 
 # Two Siamese Cats Sleeping
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107220181150993&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0FUQkinUTNpBBiMeJQ8H7KG9q49puiCaGHdU7CU8133o1LbNDfdZ9HDcYN6DJLYjSl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -2,7 +2,7 @@
 
 # Siamese Cat on Sofa
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107268405189633&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0p1fpy63nXgtKkDHfLW9mzqvXJDgtCUKFCnHoZ1awTs7xvJkMJszXQcaiYWahrL9bl).*
 
 ![](01.jpg)
 ![](02.jpg)

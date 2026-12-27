@@ -4,6 +4,6 @@
 
 New floaty thingy secured...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106964030019913&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0xsB9UoAytJiHA51ifbp9Wj7ru8FSU5MTGCbp9pyqpZg1Z1uFKbE24eQLSh9Bkt6Fl).*
 
 ![](01.jpg)

@@ -2,7 +2,7 @@
 
 # Crossing Stream on Fallen Log
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106952627780093&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0dQ3zfQy7UFKWHermPQUfGtXQA9tT9UFC84RpRK13AyQGaGamhfo2enqxcy5WQtE3l).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -2,6 +2,6 @@
 
 # Frozen Lake and Mountains
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107500687459103&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0pam4XG6Pz9pw7SaLKZPx63zpbKtCbMdcKehMLWLD5AzX1uE7BUUJGs1XQVbZBBrtl).*
 
 ![](01.jpg)

@@ -4,6 +4,6 @@
 
 So funny seeing my old loft as an office.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107301626369123&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0T9BhxiZpUyAsrJaG9vkWcf4iRcVnW6PKPXvSm9yTGAQsKT5zDcYjVVhAW5XPiksVl).*
 
 ![](01.jpg)

@@ -4,6 +4,6 @@
 
 Brief stop by Mill Valley
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106796801237733&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid06SCfFykFCgsZzk4d9zUvM3Fcd8Vt9bShZ57V3HtYCQPp7qbqhpb7v6N6bojKsYBQl).*
 
 ![](01.jpg)

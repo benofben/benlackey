@@ -4,7 +4,7 @@
 
 Helping.  Now with more cat.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107437432682183&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0ZX5bX9rUsQCp5kt5ZnQVscg1JUFJ6o1jwSmduVCkwLgoVvUd3uRjEuQfWZUjz1ual).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,6 +4,6 @@
 
 More in Seattle’s dying coffee shops...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107424917382943&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02fduHMASysRHzCv4RwHbwbHGm9o1GG3CjJiZfdaqRUviso6RKyKZZ3MR4tArtV8d3l).*
 
 ![](01.jpg)

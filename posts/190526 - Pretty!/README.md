@@ -6,7 +6,7 @@ Pretty!
 
 <video controls preload="metadata" src="video-01.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106951042342323&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02dsu9osXUmoSw6qTrCtbgXwrtgeyzmoG3MxKSGEJJkJpgdc1i8NErmFrXFBNNDKUPl).*
 
 ![](01.jpg)
 ![](02.jpg)

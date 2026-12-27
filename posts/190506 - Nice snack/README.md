@@ -4,7 +4,7 @@
 
 Nice snack
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106906863716643&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02aNDvK8auCmavyWugchJaGWunEsqAND2nWWuqFEKvzDPYr48xgTskx6Bog5KpCRYQl).*
 
 ![](01.jpg)
 ![](02.jpg)

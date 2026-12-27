@@ -2,7 +2,7 @@
 
 # Snowy Mountain Town at Dusk
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107493027045633&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02FJ9FqGzNqep67zcj4KoHPYFV6qwa3wcojnHChAnKUy17UWSaaGrHhn65744C4EoRl).*
 
 ![](01.jpg)
 ![](02.jpg)

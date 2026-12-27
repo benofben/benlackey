@@ -4,7 +4,7 @@
 
 Nice balcony.  Good Coit Tower view.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107260423719563&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02hXz9DTDofgu1pfXzhE1VQGAoTjc4whPBPHwuWV1rJH5KispjmYB6gsPcJ7oqbizxl).*
 
 ![](01.jpg)
 ![](02.jpg)

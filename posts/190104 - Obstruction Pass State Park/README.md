@@ -4,7 +4,7 @@
 
 Obstruction Pass State Park
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106661817825573&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02UrnRcKz7izhrqtsaeG7p5DFLeCujSmXpUWBid1FtEDk2rTPRhBf5rr3azS2ao4qjl).*
 
 ![](01.jpg)
 ![](02.jpg)

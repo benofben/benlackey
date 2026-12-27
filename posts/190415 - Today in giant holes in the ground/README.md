@@ -4,6 +4,6 @@
 
 Today in giant holes in the ground.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106864723760453&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid031nfmZMG97xYairr864kreycXJdpG9TTaxZ7qFBFHPTYdbfy872aL3sLt7zwXRTgXl).*
 
 ![](01.jpg)

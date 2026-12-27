@@ -4,6 +4,6 @@
 
 Quiet in the winter
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106695537051973&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02Dqwbh2694jEyn7PcU3aP5bxoXCFvgMRn2m3mspc7jWtbpw1xDg4NvXNCwvgwyBF1l).*
 
 ![](01.jpg)

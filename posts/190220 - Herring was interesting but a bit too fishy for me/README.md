@@ -4,7 +4,7 @@
 
 Herring was interesting but a bit too fishy for me.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106757604173963&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0sdF8a1PJ5F4g4KBG3UMqWW8oZpcoKeRpdzvJjwdSA7KYgN53rXezsLcYcDVeWAy5l).*
 
 ![](01.jpg)
 ![](02.jpg)

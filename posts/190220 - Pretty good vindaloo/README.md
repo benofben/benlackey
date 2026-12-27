@@ -4,7 +4,7 @@
 
 Pretty good vindaloo...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106758326800813&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02z4rJEso2kgEcTgmsoZChfVKyGwPYHQP5wurTbPtFcQza4FGvz3GMJU9zE85LRMEdl).*
 
 ![](01.jpg)
 ![](02.jpg)

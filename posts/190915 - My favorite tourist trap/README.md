@@ -4,7 +4,7 @@
 
 My favorite tourist trap.  Such a nice place to sit...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107227181761713&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02ntUFxsaArxEJgP3hCmsahfyCKGmeeA5iVh38NmiKQtF8JpyiSaG89sdkQWFv3Jktl).*
 
 ![](01.jpg)
 ![](02.jpg)

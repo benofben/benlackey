@@ -2,7 +2,7 @@
 
 # Woman Enjoying Restaurant Dinner
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106960066507823&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02Wz5io95frYRrJJLK4M2Af9eF3MPHBfj6ZavJkdnaTdmaA1UvVpLCs64yLr2uPXevl).*
 
 ![](01.jpg)
 ![](02.jpg)

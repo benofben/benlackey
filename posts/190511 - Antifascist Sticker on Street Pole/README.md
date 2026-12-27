@@ -2,7 +2,7 @@
 
 # Antifascist Sticker on Street Pole
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106917180880963&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02wv8f5RtQZ5QuWhLnegHimWHDHBufiKF93rao86yo1cPWeMoDQt4uFcYdCaFRy8DNl).*
 
 ![](01.jpg)
 ![](02.jpg)

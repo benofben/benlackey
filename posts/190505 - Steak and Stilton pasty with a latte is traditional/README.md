@@ -4,6 +4,6 @@
 
 Steak and Stilton pasty with a latte is traditional Jersey food, right?
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106904598930293&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0zUzDJtVPMac2UjhtquYX19K17NS7WVJgiA5UrS5QLH4gCunaUm7xhYZgXhUjYEJcl).*
 
 ![](01.jpg)

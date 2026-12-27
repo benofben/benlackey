@@ -4,7 +4,7 @@
 
 Crazy 914
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106811534537083&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02395kSrRPHU9FqBMbxm7a3kvTJXPtQqpvYihQFZ5PbsyTDpTVkcTEnpfsgC25LzQKl).*
 
 ![](01.jpg)
 ![](02.jpg)

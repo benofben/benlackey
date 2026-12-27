@@ -2,6 +2,6 @@
 
 # Siamese Cat on Longboard
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106958946801723&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02yFZcvMdicMNr5M52dYbzy68dKjDMkLod83R448XuNgmEQUgNuVjr3JScQFgVybaSl).*
 
 ![](01.jpg)

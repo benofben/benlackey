@@ -2,7 +2,7 @@
 
 # Snowshoeing Through Pine Forest
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106805603188553&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0cfTfNNd1QZmxjTBizPTT4Qxxye3sd4pVUF2oc6JTVuYaZTthR3RESmiknx4ZmnY1l).*
 
 ![](01.jpg)
 ![](02.jpg)

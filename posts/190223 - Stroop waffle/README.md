@@ -4,7 +4,7 @@
 
 Stroop waffle
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106765094024243&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02FwiExEFx36x9vU5t9UnmtJ4tr4motFw7vEce5rraEyTVaaRsb2msnVEauZwiUwuxl).*
 
 ![](01.jpg)
 ![](02.jpg)

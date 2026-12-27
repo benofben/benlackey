@@ -4,7 +4,7 @@
 
 Sheep!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107503418306463&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid041KZSY8ycA3D8ro4noPwhPu5ru1A1QkU1hdAT3sjGbwKcxDVGjqJcFRsowqk31Uyl).*
 
 ![](01.jpg)
 ![](02.jpg)

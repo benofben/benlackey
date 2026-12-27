@@ -2,7 +2,7 @@
 
 # Air Force One on Tarmac
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106943227258813&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0n3SGZ6bXTQEHjpdXKR4zv778m2HLQpacykZdqsRzE4vY6gdrBJZyJxPVUdJ27N66l).*
 
 ![](01.jpg)
 ![](02.jpg)

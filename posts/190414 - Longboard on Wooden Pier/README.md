@@ -2,7 +2,7 @@
 
 # Longboard on Wooden Pier
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106862864221983&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0NRwaBeDhhhfNVH7GGVdcTSmVeaAqWJkNTc7TpR431BKJSTaW6rVF3SMPQH8GkFKfl).*
 
 ![](01.jpg)
 ![](02.jpg)

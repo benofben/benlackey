@@ -2,7 +2,7 @@
 
 # Siamese Cat Lounging on Lap
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107216070339093&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0FbqTKLA2ff2pFXwgFTP654xpEgv5Mz9GxzQSGe1arEHPrmoxMSfkixeR5b64bz1sl).*
 
 ![](01.jpg)
 ![](02.jpg)

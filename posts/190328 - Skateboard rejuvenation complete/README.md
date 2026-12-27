@@ -4,7 +4,7 @@
 
 Skateboard rejuvenation complete.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106828480252733&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02utQRrBvTcPJvPCeH3iJDu129AidqsiCaSocRuoiyx1dLY7PfY1fjtGwbUpCt7XCjl).*
 
 ![](01.jpg)
 ![](02.jpg)

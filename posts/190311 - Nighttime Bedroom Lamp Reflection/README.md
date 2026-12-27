@@ -2,6 +2,6 @@
 
 # Nighttime Bedroom Lamp Reflection
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106795112756463&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0rM6DePvKi9j8yqJmQbsCVwWZs4HWgJx82R6CfLqk1LnCdU2FrThJXm4Tfjfq6fzGl).*
 
 ![](01.jpg)

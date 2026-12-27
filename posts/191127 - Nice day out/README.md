@@ -4,7 +4,7 @@
 
 Nice day out.  Perhaps a little early with only a few inches over rocks.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107419603971063&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02kDHMZeTKor2uM2aNXKtqyW4cNULzL6dpJJvB9nqyrzSueMtCbcbmShhUK26kkosNl).*
 
 ![](01.jpg)
 ![](02.jpg)

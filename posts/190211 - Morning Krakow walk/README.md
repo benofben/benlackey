@@ -4,7 +4,7 @@
 
 Morning Krakow walk
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106739613447523&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0HWo1gUc9j9H6RyaFVLXmQXgSoU5iwtBYVeFvWJhGV6oc9RftQY53XGvLatvLfjyMl).*
 
 ![](01.jpg)
 ![](02.jpg)

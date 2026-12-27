@@ -4,6 +4,6 @@
 
 Extremely light use of the expense account...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107398799263863&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02mHRXpCYBtao5htpZy7RyPNx28oZ2QXXQNeoDjHkQ6DLP9kzouDSDhWoxneeKiJqNl).*
 
 ![](01.jpg)

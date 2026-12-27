@@ -4,6 +4,6 @@
 
 So much for the bus terminal...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106720644122203&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0Zc6whEw1jfyPadXkqvAbNFxkGywRxRLDjA4mBP9e4A3gkhav77e51gjkoLdy5uHKl).*
 
 ![](01.jpg)

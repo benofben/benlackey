@@ -4,6 +4,6 @@
 
 Traffic jam at Lake Louise
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107494007455883&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02Rh6JJCt6N8Yarq6GF37miffit5pTJ7q1Aj3VDM2EhsKoX28u6T85Y3j3ZtdupKX2l).*
 
 ![](01.jpg)

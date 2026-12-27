@@ -6,7 +6,7 @@ Remedying a dearth of kitten pictures.  Note if one is sitting on the cat house,
 
 <video controls preload="metadata" src="video-01.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106786041829673&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0vYjngYjWuEXnyyDkExNJCvB69wSu7CtLwkyXNzBhWTsctfJSxpLLp92d15HDyTi6l).*
 
 ![](01.jpg)
 ![](02.jpg)

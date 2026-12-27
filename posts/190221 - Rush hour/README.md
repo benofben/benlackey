@@ -4,6 +4,6 @@
 
 Rush hour.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106760151050003&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0ydJBZuj2nZpEqbKp3NEkLpiv4memvLjibrLArnx3oCgwzwWEGTnuCtAxUDuNSRBQl).*
 
 ![](01.jpg)

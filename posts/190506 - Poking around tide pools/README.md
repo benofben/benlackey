@@ -4,7 +4,7 @@
 
 Poking around tide pools.  And now for oysters...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106906805812683&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0phy7nduXFvf8PDKtkebTovta5CyunTXXhqbjrKd3VQvGZUNNPxY9EnP6fcF1JTYYl).*
 
 ![](01.jpg)
 ![](02.jpg)

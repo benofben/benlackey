@@ -4,6 +4,6 @@
 
 My truck really isn’t that small.  America!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107443908918753&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0idL2iDsFZBfJKgoPcV9k8MNLB4L1XjMcKsjwWeRb9PuHhQgiKN7gTaUc8cDXGf7pl).*
 
 ![](01.jpg)

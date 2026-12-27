@@ -4,7 +4,7 @@
 
 Crazy shipyard now artist studios.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106765096020243&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02pJpEbgeErWzzxqH3azhDFdeWkBeoBzMhipQgiT8S8gGxN4AxHfkGp7QR1Dwxg6aTl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,6 +4,6 @@
 
 I’m amused.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107315919839893&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0eqbfwgyoWtkoQPazwtNtvxdmNeHnFeq48nt7HunFMnqR9AVvzra7W1BrfP94Ch5Zl).*
 
 ![](01.jpg)

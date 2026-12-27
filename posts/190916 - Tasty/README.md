@@ -4,6 +4,6 @@
 
 Tasty
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107229543384003&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0yiksGopfNEJ2UfwwsMBKhs2NR2TRYkKnHRz7v8P5MR5NqAU4kdZMgK2bdhY3Ahfnl).*
 
 ![](01.jpg)

@@ -2,7 +2,7 @@
 
 # Sparkling Blue Ocean Water
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106778282679073&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02rbPwKitdtrPg2vry3NVHXPrqRx53mVD3MqKpAN2wXFKvZkEhbMYme9BKfU4A6WbWl).*
 
 ![](01.jpg)
 ![](02.jpg)

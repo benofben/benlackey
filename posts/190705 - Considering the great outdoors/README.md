@@ -4,6 +4,6 @@
 
 Considering the great outdoors...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107067241508263&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0TdMvj1Hg19xYTFEpfWyZ1jqnAxpkbcYzVAHeKp5tZdX17cbxh8q8jG6irfaH3mZQl).*
 
 ![](01.jpg)

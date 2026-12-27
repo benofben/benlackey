@@ -2,6 +2,6 @@
 
 # Dessert at Cozy Restaurant
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106665058566103&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid09TvLkqUX7LjShoc7sGPyaiudCKhhzQ7BNWJEKjzZMyFTw66D6cEbbZWxGov6q3bTl).*
 
 ![](01.jpg)

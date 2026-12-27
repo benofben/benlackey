@@ -4,7 +4,7 @@
 
 Skiing pro tip - make sure to set up your fancy new tent for the first time in the dark.  In three feet of snow.  Also be sure to leave your sleeping pad in the truck so it’s very very cold.  Bonus - Nordic bindings are great for downhilling on breakable crust.  You’ll get to practice your falling.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107472746847313&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0foqkeq2dnQfZLXGW77ThG2MpwxoSJF3LEwDvc91KXHUu8UufwiY9xw3XXZE33mHxl).*
 
 ![](01.jpg)
 ![](02.jpg)

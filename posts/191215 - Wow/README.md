@@ -4,6 +4,6 @@
 
 Wow.  Financing a barstool.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107465476567013&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02wgbDcJJMSP764Hc46cxPHburMKhazfbwBfVb9HpqBEZrfvc8gboDQefyETkQGXCdl).*
 
 ![](01.jpg)

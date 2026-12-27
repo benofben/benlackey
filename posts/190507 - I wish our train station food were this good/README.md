@@ -4,6 +4,6 @@
 
 I wish our train station food were this good.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106908737232103&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0eRno4GoqHsLpVCDzpsumP5nEde3ejWbqZSCnPFpqAKv23vTMetZ1exzVSeYSnyZ6l).*
 
 ![](01.jpg)

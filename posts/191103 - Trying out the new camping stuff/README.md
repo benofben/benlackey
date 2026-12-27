@@ -4,7 +4,7 @@
 
 Trying out the new camping stuff...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107356448340453&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0vkyDZFGGsxPq2LZrFt7ru4Ezyh5SH9Jo9jcqzJheDrGERShHpKms1tJYCyTRkQyFl).*
 
 ![](01.jpg)
 ![](02.jpg)

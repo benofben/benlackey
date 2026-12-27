@@ -4,7 +4,7 @@
 
 Tasty. Back on Wednesday.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106890869194793&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02ohYHxDs2zSLrszRiYoAoh8u4r3fUw4dDzEsSi6HKggEuU8ZZXNWuAKc59iXuLkEFl).*
 
 ![](01.jpg)
 ![](02.jpg)

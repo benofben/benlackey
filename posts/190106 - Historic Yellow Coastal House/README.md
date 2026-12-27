@@ -2,7 +2,7 @@
 
 # Historic Yellow Coastal House
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106665065292623&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid03EKrHoYjHAeu7kY8SoeoynMj8rQsRmA5yBQjByPErV399xfz27ERp3wrVNrX1Eedl).*
 
 ![](01.jpg)
 ![](02.jpg)

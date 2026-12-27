@@ -4,7 +4,7 @@
 
 Hadn’t taken the truck out in a while.  The guys in that Jeep are nuts.  They hit a 2ft diameter log and were attempting to pry the fender back to a usable state.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107211402293893&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02BpDM2YV6HUGnzXaCyMSLpFM217KWF1Xf49bT7XP4W6Ev6ytzaiogfdxRoaKX65Wkl).*
 
 ![](01.jpg)
 ![](02.jpg)

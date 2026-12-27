@@ -2,7 +2,7 @@
 
 # Two Siamese Cats on Sofa
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106819182680143&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0n6AbgvpnpnrD3P8gdbNo7hXPjwqkqr8zPpXLXVoebs4LyzEisMJE7EXSMPHhcSjVl).*
 
 ![](01.jpg)
 ![](02.jpg)

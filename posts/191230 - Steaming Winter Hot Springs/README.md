@@ -2,7 +2,7 @@
 
 # Steaming Winter Hot Springs
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107503415082923&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0n9DxQbxUpe4dWDUPPXAsFbKjberVKMRRJ5v8oagf3NjA3Ea4RG9vAWZ7jWqe4ci6l).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,7 +4,7 @@
 
 Still attempting to will it to be ski season...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107445037457153&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02ZmvxgFxZrixLB9kPwyx6rzDypKm3uu6RPEzhNtCsoZd81uzAa1EcuAuabR2QEg8jl).*
 
 ![](01.jpg)
 ![](02.jpg)

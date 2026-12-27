@@ -2,7 +2,7 @@
 
 # Siamese Cats Cuddling Together
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106836983107943&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02u3NMXxQYwFRcFqCE7NT1s8qvGwQKfHWRX85WNWbsANZJ7Ren5kRozwUXGwtTR3WXl).*
 
 ![](01.jpg)
 ![](02.jpg)

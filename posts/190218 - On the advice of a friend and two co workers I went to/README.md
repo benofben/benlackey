@@ -14,7 +14,7 @@ One more message - this whole anti-war be civil thing requires an educated popul
 
 The remote control tank/mine thing is a really neat piece of engineering -- 80 years ahead of its time at least.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106753648730703&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid032QAMXyuo1AKYGBb8ssMAQ4N4LjCQAFHCsGEensVQ7Dj3wrHAKbjkwp1P7G4GsShzl).*
 
 ![](01.jpg)
 ![](02.jpg)

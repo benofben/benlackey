@@ -4,7 +4,7 @@
 
 Cat photo roundup
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107486037348043&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02EG5THotLEattrmiNkH6RvFi2KUUzQE2AkQt4K2xBUjA4Qtx4yLeFfRmDTHXgGyZsl).*
 
 ![](01.jpg)
 ![](02.jpg)
