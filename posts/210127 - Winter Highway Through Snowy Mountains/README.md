@@ -2,6 +2,6 @@
 
 # Winter Highway Through Snowy Mountains
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108579270554933&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02mMMYAG4yUTLVP8HzM6BZxnpnhXAbn94eQxTKzrkbkZnd1Nhso6XrXCym5Si9KFhDl).*
 
 ![](01.jpg)

@@ -4,7 +4,7 @@
 
 Pretty good.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108513455922983&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02mpDkL7jXrS2a5F4i7Eko4ifnBgUjap6GGYFB977hy7z6BPEG9KbagEqJTvfTfEETl).*
 
 ![](01.jpg)
 ![](02.jpg)

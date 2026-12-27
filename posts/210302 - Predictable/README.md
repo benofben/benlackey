@@ -4,7 +4,7 @@
 
 Predictable.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108650945318133&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid033bHvHWJEVuciK3zcMCgqfyoivCHkmujCYyY27613H2fSuHTKc3Qa6Q1zavExWhVYl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,6 +4,6 @@
 
 Tea. Early Grey.  Hot.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108621887615003&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02mu2UcGaiYJJ8nhjHVvnHup1cPdfyXDTPFphW6n9qHsgGLvHJABYFU8atvTafKyhel).*
 
 ![](01.jpg)

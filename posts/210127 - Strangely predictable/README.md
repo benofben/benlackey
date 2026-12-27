@@ -4,7 +4,7 @@
 
 Strangely predictable
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108580298739443&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0uCm9vcDLCtWFq52vjRm5qd8abcF6rLfCRLs2RNSiF9mcse8L1XuAmsqT72Z2qj35l).*
 
 ![](01.jpg)
 ![](02.jpg)

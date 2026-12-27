@@ -2,6 +2,6 @@
 
 # Cat Staring at Computer Monitors
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108549087127763&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02ScVjvYazBLRQaZHyo1VJhGLcq38AbPLpJgGqnRBfAWkFmbYcHg6KrRy2m7UMw7cjl).*
 
 ![](01.jpg)

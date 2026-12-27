@@ -2,7 +2,7 @@
 
 # Two Friends Skiing in Woods
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108515505276063&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid07TwTeqay242vN3gKyj2PXM6WiNtne9wTBR8xFTMcEr8QyKM5mZxyWxXP9jRoTyo3l).*
 
 ![](01.jpg)
 ![](02.jpg)

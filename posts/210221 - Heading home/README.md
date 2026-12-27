@@ -4,6 +4,6 @@
 
 Heading home.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108632678020943&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0hXSZCtzCJHXoeNqUMGz1AJJEuKFDtbCqNytJmAoUL3v4LAwqiYWNxNAsaURrFN7Al).*
 
 ![](01.jpg)

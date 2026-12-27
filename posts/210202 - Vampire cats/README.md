@@ -4,7 +4,7 @@
 
 Vampire cats.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108593988085883&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid022Q45d14BWNKciue7xxM7Rpky7yZh9khRFBRz1GQz7NuVDePnaBXxk7QcS74Yn9sBl).*
 
 ![](01.jpg)
 ![](02.jpg)

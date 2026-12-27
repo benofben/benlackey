@@ -2,6 +2,6 @@
 
 # Cat Lounging on Mechanical Keyboard
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108610643044213&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02uRKYuvkMNieQ7v1J7KsEeKFmwZHF2u4EXMG11Nzv3owwFi7PNnX6TnaAhz38VeZBl).*
 
 ![](01.jpg)

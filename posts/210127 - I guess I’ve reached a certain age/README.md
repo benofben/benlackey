@@ -4,6 +4,6 @@
 
 I guess I’ve reached a certain age?
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108580422112203&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02ptn9DUj3jcWvGeVHHCLXTDGkG6Ym4MPQnnDqLcWJ3fuH1Nr2YtbGFeGsPJHNmdw6l).*
 
 ![](01.jpg)

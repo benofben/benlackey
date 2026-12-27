@@ -2,6 +2,6 @@
 
 # Three Cats Cuddled in Bed
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108591777505903&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02ZgucWAt2zRD7hYpUPcgcDJqWofrwthWRteGR1rzi1h2ufDxgKnFUXc6dryyEgF7Jl).*
 
 ![](01.jpg)

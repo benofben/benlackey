@@ -4,6 +4,6 @@
 
 Showdown.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108650403818303&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0AHs3oooafNoqsd5MxtNsmPgxFAKsWmi4NtVUNQB1CJhNU4aMATrBgDZHELdeTdE8l).*
 
 ![](01.jpg)

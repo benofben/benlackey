@@ -4,7 +4,7 @@
 
 Today in old and new.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108610557420803&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02Pjx79UcgQzW2MhkDjiiqcASRRu5Um8mZL3jfYeFMNVPnfzKXoVZKVYP6K3SrWaTUl).*
 
 ![](01.jpg)
 ![](02.jpg)

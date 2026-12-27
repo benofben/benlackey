@@ -4,7 +4,7 @@
 
 Monday.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108535379353253&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0PPCftC7fTVZ7bfBTPrULgZ6yd7gnVxBYV47gbdx4Jk45xxnuU6qZgz6XumrbeQLyl).*
 
 ![](01.jpg)
 ![](02.jpg)

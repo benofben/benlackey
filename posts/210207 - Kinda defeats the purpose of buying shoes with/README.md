@@ -4,6 +4,6 @@
 
 Kinda defeats the purpose of buying shoes with replaceable soles...  I guess they did last about 15 years, so good run?
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108605115546363&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0Si4pUsLZ7rgRdqNpK1MCPqX3C8z3PFvQU4ikN92ZxZfEDsq5ZM2RZqvxyKoj7yb2l).*
 
 ![](01.jpg)

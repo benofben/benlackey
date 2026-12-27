@@ -4,6 +4,6 @@
 
 Hrmmm.  https://ourworldindata.org/excess-mortality-covid
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108651220771123&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02P9SUkCUoDFuQZrzPH2AyTTcs7cy6MhYP6WvqjzFU7wUUAEMe11YKDGaySB5iM1Fyl).*
 
 ![](01.jpg)

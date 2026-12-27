@@ -4,6 +4,6 @@
 
 Hunting little birds.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108536059071093&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0giGBqLwZF3DaH51E2fLecuo8c5GYkrSKDroMahNyV5WuaEse7iUuchCdQ4eUyLX3l).*
 
 ![](01.jpg)

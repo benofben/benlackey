@@ -4,6 +4,6 @@
 
 It finally made it home (wipers went out again on the way home).
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108636958353123&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02PjJ5R2Sw1B19AjEXssUKwzWW46jJuyV52HMBMLJNUQX5iBxbcGbdKKhWGkRkrLgEl).*
 
 ![](01.jpg)

@@ -2,6 +2,6 @@
 
 # Siamese Cat by Warm Fireplace
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108607141571193&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0NuTneiQuep9VvJGQFzUVp7QLW4c5A6i6Hwi8PuB8h3SCS9SkckK6iWtyj76AqBosl).*
 
 ![](01.jpg)

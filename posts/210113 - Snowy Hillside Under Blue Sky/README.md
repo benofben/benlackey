@@ -2,7 +2,7 @@
 
 # Snowy Hillside Under Blue Sky
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108535381653643&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid024REfNTtMeRnuvJLSQLT4hw9URRNeBB7pEATmdF7BeVENi9fBigHFpuMTAsaQSG9jl).*
 
 ![](01.jpg)
 ![](02.jpg)

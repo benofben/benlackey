@@ -2,6 +2,6 @@
 
 # Black Bean Chili With Scoops
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108525676782283&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02eUC7Sk9p84okak6K1qvVWWw9dLmXZZnrwdcjzwaGb7T1EDKcFHb8aq2xAL1pugTKl).*
 
 ![](01.jpg)

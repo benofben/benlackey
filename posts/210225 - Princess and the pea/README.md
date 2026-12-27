@@ -4,6 +4,6 @@
 
 Princess and the pea.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108640748542553&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0hr1Lr7enHLoCEoyeT4PGkzVrr8cY6BZi9DUd7EbQuzDcnrwkwv41zyMnfXQmrGrSl).*
 
 ![](01.jpg)

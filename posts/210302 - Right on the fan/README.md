@@ -4,6 +4,6 @@
 
 Right on the fan.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108649722578513&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid034HossTfX6355zywhdgK5aZh1JcUg78dzN8nSFgFBn3FiDLRjHMyonryknEkjeULgl).*
 
 ![](01.jpg)

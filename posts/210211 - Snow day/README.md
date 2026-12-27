@@ -4,7 +4,7 @@
 
 Snow day.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108612613440523&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0qKu6AYrUXwhrp2u9TyAMGgEW8mG6uSmWwx6hKD4w51XHSXQCB8oQReCHbnjvRZs7l).*
 
 ![](01.jpg)
 ![](02.jpg)

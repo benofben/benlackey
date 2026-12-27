@@ -4,7 +4,7 @@
 
 The saga continues.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108604113928613&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0dNrLtRJh6k4FERAS4LuQqfwznCUTtnQJwnd4Xw1N77yiq5MaBmckPaimutso2odfl).*
 
 ![](01.jpg)
 ![](02.jpg)

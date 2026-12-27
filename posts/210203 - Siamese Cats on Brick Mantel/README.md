@@ -2,6 +2,6 @@
 
 # Siamese Cats on Brick Mantel
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108596669567173&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0ycKB85w4RrYKEQ3Cs4HqTELmKmMDBXNJKnB9Dkmyx7BsFoKNYacEoeFJLK5PZYZul).*
 
 ![](01.jpg)

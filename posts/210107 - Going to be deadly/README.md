@@ -4,7 +4,7 @@
 
 Going to be deadly....
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108523260579373&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0CRVM9EATaQM6aPpC1ZXdbcfoWVsvYAAKuW51KqvoFvQqA7LZJgBeUuqbCwuZ8ucwl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -2,6 +2,6 @@
 
 # Wooden Bench in Deep Snow
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108557350487923&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02W39boxow3VrpE9viBZx6rajJBvVEPPHenY1JkxHnL4eunQnY2NwoeQZD6tqQrn19l).*
 
 ![](01.jpg)

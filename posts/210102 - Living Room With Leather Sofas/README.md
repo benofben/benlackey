@@ -2,6 +2,6 @@
 
 # Living Room With Leather Sofas
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108512565442513&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0qodwxnv8Vz44Cxv48tWLUUWsa1YEKReucPzMbTamWUxeSDcC7x6bXxFMAAewixxYl).*
 
 ![](01.jpg)

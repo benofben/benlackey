@@ -4,6 +4,6 @@
 
 All better now!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108541831887323&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0EoRRdCPp7GfN1uw8bgBNhpQTm8aXnQSb72naARY132rrR6YT9oz3LXDu3xBf7YMLl).*
 
 ![](01.jpg)

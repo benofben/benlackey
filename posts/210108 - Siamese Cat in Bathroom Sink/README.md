@@ -2,6 +2,6 @@
 
 # Siamese Cat in Bathroom Sink
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108525822954353&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid06NpJPhMERUPd75Z7X1MSFMqP4jgiymYZHBC7h4sgwjnNm8rE2qDD5hBhptwLUyHgl).*
 
 ![](01.jpg)

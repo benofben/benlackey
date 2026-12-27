@@ -2,6 +2,6 @@
 
 # Fireside Lounging With Siamese Cat
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108526842511153&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02AywfGCXonPhRdYqUcrqh2Hza3nd1CkEaesUBF5APwU3HXNy5WXGeuD9L4kLaXbpfl).*
 
 ![](01.jpg)

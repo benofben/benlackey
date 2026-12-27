@@ -4,6 +4,6 @@
 
 Today from Comcast.... your tax dollars at work...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10109130152188723&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid026QEZTsd3Dh8vxqx6Au64gCRazTQQLFZTfu55Voj5pygqFqutReuChcWGByTqFD6Yl).*
 
 ![](01.jpg)

@@ -4,6 +4,6 @@
 
 Alki is always nice.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108582857122423&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02A9zxDECkEGKn46T7H5s5rnwbRPHAPeEQMCFQ321dbju27JDkeH3bwiZbigMAzv9al).*
 
 ![](01.jpg)

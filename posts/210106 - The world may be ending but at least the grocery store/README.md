@@ -4,6 +4,6 @@
 
 The world may be ending but at least the grocery store has beans again.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108521884507033&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid036j8KDiHtQ3njZ1vEekiz8m22pKCYhju9RT8LuwR7Sh4zDmqdrEZEmhLL1RpZEvjDl).*
 
 ![](01.jpg)

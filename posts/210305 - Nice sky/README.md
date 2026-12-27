@@ -4,6 +4,6 @@
 
 Nice sky.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108656814735773&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid061QoMyRQTi51HNVjia3toqjkDiUzc2XAv1AvAZ5WmC6V7J7H632QKfXoQrV9dwhcl).*
 
 ![](01.jpg)

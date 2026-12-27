@@ -2,7 +2,7 @@
 
 # Blue Hour Snowy Ski Trail
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108535380890173&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0bH5j4Smyy9J4hf919sZprPGQTzgFxHCWH8GXPLjU2UtsqvCRSTJnjtaSiSUSsNMul).*
 
 ![](01.jpg)
 ![](02.jpg)
