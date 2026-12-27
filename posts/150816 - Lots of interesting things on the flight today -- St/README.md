@@ -8,3 +8,5 @@ Lots of interesting things on the flight today -- St Helens, Crater Lake, Shasta
 ![Lots of interesting things on the flight today -- St Helens, Crater Lake, Shasta, new Apple HQ.   So many forest fires...](02.jpg)
 ![Lots of interesting things on the flight today -- St Helens, Crater Lake, Shasta, new Apple HQ.   So many forest fires...](03.jpg)
 ![Lots of interesting things on the flight today -- St Helens, Crater Lake, Shasta, new Apple HQ.   So many forest fires...](04.jpg)
+
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103398434651613&set=a.10101130531502703).*

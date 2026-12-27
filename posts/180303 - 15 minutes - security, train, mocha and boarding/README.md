@@ -4,4 +4,6 @@
 
 15 minutes - security, train, mocha and boarding. I feel like that deserves applause.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105988236033883&set=a.720243299593).*
+
 ![](01.jpg)

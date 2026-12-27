@@ -4,6 +4,8 @@
 
 Prague circa 2003.  Maybe a different year?  Greetings from current Prague.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113073871897813&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

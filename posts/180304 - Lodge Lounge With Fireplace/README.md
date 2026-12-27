@@ -2,4 +2,6 @@
 
 # Lodge Lounge With Fireplace
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105991455981083&set=a.720243299593).*
+
 ![](01.jpg)

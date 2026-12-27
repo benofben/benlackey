@@ -4,6 +4,8 @@
 
 Top speed was 248km/h.  I wish we had these.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105825360183393&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

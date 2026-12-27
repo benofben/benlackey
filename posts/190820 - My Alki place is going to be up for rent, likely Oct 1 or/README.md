@@ -4,6 +4,8 @@
 
 My Alki place is going to be up for rent, likely Oct 1 or Nov 1.  If you're interested, let me know.  Likely $3500/month.  Thanks to Aimee Chase for the photos!
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107169763503363&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

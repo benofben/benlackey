@@ -4,6 +4,8 @@
 
 Nice hike to Blue Lake.  We met a goat too.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105371033203303&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

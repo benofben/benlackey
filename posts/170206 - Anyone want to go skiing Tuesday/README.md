@@ -4,4 +4,6 @@
 
 Anyone want to go skiing Tuesday?
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104796346115833&set=a.720243299593).*
+
 ![](01.jpg)

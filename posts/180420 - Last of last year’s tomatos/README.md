@@ -4,4 +4,6 @@
 
 Last of last year’s tomatos...
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106113283732293&set=a.720243299593).*
+
 ![](01.jpg)

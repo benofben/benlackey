@@ -4,4 +4,6 @@
 
 Rip Bauhaus --- you were the reason I bought a place on Capitol Hill.  I suppose high end bike shop with a coffee machine isn't a bad way to go.  At least you not a shabby chic furniture boutique now. I'm going to get a beer now.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105395226469803&set=a.720243299593).*
+
 ![](01.jpg)

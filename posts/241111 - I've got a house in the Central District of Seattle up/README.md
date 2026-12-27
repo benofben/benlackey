@@ -6,4 +6,6 @@ I've got a house in the Central District of #Seattle up for rent 1/1.  Rent will
 
 https://github.com/benofben/properties/blob/master/1122%2024th/README.md
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10111264221546623&set=a.720243299593).*
+
 ![](01.jpg)

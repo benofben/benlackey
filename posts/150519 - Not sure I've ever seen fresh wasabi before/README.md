@@ -15,3 +15,5 @@ Tasty find of tonight --- this stuff.
 ![Comparing the Kim Chis.  Apparently number two is better.](03.jpg)
 ![Also proud of her eggplants.](04.jpg)
 ![Tasty find of tonight --- this stuff.](05.jpg)
+
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103170630892173&set=a.10101130531502703).*

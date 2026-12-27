@@ -4,4 +4,6 @@
 
 Healthy breakfast of grass and crickets.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108652004370783&set=a.720243299593).*
+
 ![](01.jpg)

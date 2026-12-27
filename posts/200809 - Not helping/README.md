@@ -4,4 +4,6 @@
 
 Not helping
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108195017685763&set=a.720243299593).*
+
 ![](01.jpg)

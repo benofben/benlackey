@@ -6,6 +6,8 @@ Yard work day interrupted by three runs to the park.  He knows the way on his ow
 
 A friend dropped by with pastel Azteca.  It was a hit.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113191358583553&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

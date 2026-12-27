@@ -5,3 +5,5 @@
 Afternoon in SF
 
 ![Afternoon in SF](01.jpg)
+
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10100729577467803&set=a.643288971683).*

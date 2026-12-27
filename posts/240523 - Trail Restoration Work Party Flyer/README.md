@@ -2,4 +2,6 @@
 
 # Trail Restoration Work Party Flyer
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10110788638149563&set=a.643288971683).*
+
 ![](01.jpg)

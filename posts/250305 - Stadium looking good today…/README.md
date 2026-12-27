@@ -4,5 +4,7 @@
 
 Stadium looking good today…
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112202232071013&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)

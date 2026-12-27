@@ -19,3 +19,5 @@ Roasting some potatoes on the leftovers...
 ![](05.jpg)
 ![For completeness.](06.jpg)
 ![Roasting some potatoes on the leftovers...](07.jpg)
+
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103069601341203&set=a.10101130531502703).*

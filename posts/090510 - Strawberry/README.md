@@ -5,3 +5,5 @@
 Strawberry
 
 ![Strawberry](01.jpg)
+
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=723902271983&set=a.643288971683).*

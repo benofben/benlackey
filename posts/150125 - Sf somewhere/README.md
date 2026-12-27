@@ -11,3 +11,5 @@ Handiman extraordinaire
 ![Sf somewhere.  Nice walk.](01.jpg)
 ![Lick observatory yesterday.](02.jpg)
 ![Handiman extraordinaire](03.jpg)
+
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10102908216822073&set=a.10101130531502703).*

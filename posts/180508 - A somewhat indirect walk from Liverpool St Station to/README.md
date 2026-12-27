@@ -4,6 +4,8 @@
 
 A somewhat indirect walk from Liverpool St Station to Climpson and Sons.  Trying to put off heading to the Docklands and stay up a bit longer.  Amazingly the curtains I bought at Broadway Market are still hanging.  Much else is different.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106148661564833&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

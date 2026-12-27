@@ -5,3 +5,5 @@
 Igor likes the Lotus
 
 ![Igor likes the Lotus](01.jpg)
+
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10100283774969583&set=a.643288971683).*

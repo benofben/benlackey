@@ -2,4 +2,6 @@
 
 # Blooming Purple Lavender Bushes
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104020023981613&set=a.643288971683).*
+
 ![](01.jpg)

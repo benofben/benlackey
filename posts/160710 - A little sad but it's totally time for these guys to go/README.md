@@ -4,4 +4,6 @@
 
 A little sad but it's totally time for these guys to go to Good Will.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104125517102553&set=a.643288971683).*
+
 ![](01.jpg)

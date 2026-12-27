@@ -4,4 +4,6 @@
 
 And apparently Goodspaceguy has decided on governor this year...
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104144616372463&set=a.643288971683).*
+
 ![](01.jpg)

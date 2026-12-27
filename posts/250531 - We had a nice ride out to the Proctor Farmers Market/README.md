@@ -6,6 +6,8 @@ We had a nice ride out to the Proctor Farmers Market.  Morels are in at Adams Mu
 
 Then we had to check out an open house on West Rd because that is the thing to do.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112555778685763&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

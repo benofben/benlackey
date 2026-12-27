@@ -4,6 +4,8 @@
 
 1/2 of #1462 out of 2000 -- 34.6lb of the complete works of Heinlein arrived.  I unboxed it with two cats and child.  I assume he would have approved.  I've been thinking about getting this for a few years.  I get the feeling it was printed a while ago and will not be again...
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113914844611753&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

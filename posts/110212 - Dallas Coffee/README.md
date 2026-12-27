@@ -11,3 +11,5 @@ Linda picture in Dallas
 ![Dallas Coffee](01.jpg)
 ![Kate picture in Dallas](02.jpg)
 ![Linda picture in Dallas](03.jpg)
+
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=982520394193&set=a.643288971683).*

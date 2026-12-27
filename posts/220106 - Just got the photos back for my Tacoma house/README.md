@@ -4,6 +4,8 @@
 
 Just got the photos back for my Tacoma house.  Going for rent soon.  $3k/month.  Let me know if you're interested.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10109201697426493&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

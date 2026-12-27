@@ -18,5 +18,7 @@ Number 2 is where a lot of people get trapped.  They make a mistake or tell an i
 
 Number 3 is where the true scum are.  These are people who lie to advance their own interests and feel little remorse.  They live their lives here, convinced they are beating the system, when it would be easier and better just to do the right thing.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105728640879653&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)

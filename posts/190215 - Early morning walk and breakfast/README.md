@@ -6,6 +6,8 @@ Early morning walk and breakfast.  Everything is meat and cheese.
 
 I walked around 6:00-7:30.  Nothing was open, not even the local Costa Coffee.  Over the past week I've heard a couple comments about how it is at 8:00 or so.  I wonder if the late mornings are carry over from communism.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106749808122313&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

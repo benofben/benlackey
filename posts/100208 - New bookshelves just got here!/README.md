@@ -20,3 +20,5 @@ Amusing...
 ![...these.](04.jpg)
 ![Amusing...](05.jpg)
 ![10 hours later...](06.jpg)
+
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=816911610523&set=a.643288971683).*

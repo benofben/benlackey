@@ -4,4 +4,6 @@
 
 Good to know.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105580559994933&set=a.720243299593).*
+
 ![](01.jpg)

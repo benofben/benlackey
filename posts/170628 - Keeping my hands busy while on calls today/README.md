@@ -4,4 +4,6 @@
 
 Keeping my hands busy while on calls today...
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105273339791683&set=a.720243299593).*
+
 ![](01.jpg)

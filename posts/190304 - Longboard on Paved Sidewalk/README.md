@@ -2,5 +2,7 @@
 
 # Longboard on Paved Sidewalk
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106782933269253&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)

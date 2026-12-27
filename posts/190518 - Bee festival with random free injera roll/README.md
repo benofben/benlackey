@@ -4,6 +4,8 @@
 
 Bee festival with random free injera roll
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106932694621303&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

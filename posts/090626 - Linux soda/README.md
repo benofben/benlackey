@@ -5,3 +5,5 @@
 Linux soda
 
 ![Linux soda](01.jpg)
+
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=738310812153&set=a.643288971683).*

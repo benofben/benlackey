@@ -4,6 +4,8 @@
 
 Whitehorse to Pine Lake
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114390314326633&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

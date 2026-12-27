@@ -4,4 +4,6 @@
 
 My mom is wondering why the pine cones are eaten away here...
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104903871189723&set=a.720243299593).*
+
 ![](01.jpg)

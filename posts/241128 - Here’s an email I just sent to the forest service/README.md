@@ -28,6 +28,8 @@ Some pictures attached, including one of me and my son.  I hope he gets to enjoy
 
 -Ben
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10111427956166133&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

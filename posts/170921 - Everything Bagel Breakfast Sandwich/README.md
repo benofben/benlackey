@@ -2,4 +2,6 @@
 
 # Everything Bagel Breakfast Sandwich
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105544873211533&set=a.720243299593).*
+
 ![](01.jpg)

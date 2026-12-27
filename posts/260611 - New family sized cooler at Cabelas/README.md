@@ -6,6 +6,8 @@ New family sized cooler at Cabelas.  Sichuan in Vancouver.  Now spending the nig
 
 Not sure what the plan is tomorrow other than north.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114362527466723&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

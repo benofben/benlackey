@@ -4,4 +4,6 @@
 
 Helicopter hovering and working on a power line.  Crazy.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106180811336433&set=a.720243299593).*
+
 ![](01.jpg)

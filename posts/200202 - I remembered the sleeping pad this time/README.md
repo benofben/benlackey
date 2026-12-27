@@ -6,6 +6,8 @@ I remembered the sleeping pad this time.  I think tonight is going to be more co
 
 <video controls preload="metadata" src="video-01.mp4"></video>
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107610846883733&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

@@ -4,6 +4,8 @@
 
 Moose Lake, Montana
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106305793561053&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

@@ -2,6 +2,8 @@
 
 # Playing in Hose Spray
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114636645082823&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

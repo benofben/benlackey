@@ -4,4 +4,6 @@
 
 Watching a golden retriever eat ice cubes....
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103903142852333&set=a.643288971683).*
+
 ![](01.jpg)

@@ -4,4 +4,6 @@
 
 Hunting little birds.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108536059071093&set=a.720243299593).*
+
 ![](01.jpg)

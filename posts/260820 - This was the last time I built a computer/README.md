@@ -6,4 +6,6 @@ This was the last time I built a computer.  This, somewhat deafening, 4u Supermi
 
 ![](01.jpg)
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=757229299353&set=a.643288971683).*
+
 ![](02.jpg)

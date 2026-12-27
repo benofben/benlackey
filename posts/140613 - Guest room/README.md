@@ -9,3 +9,5 @@ Kate's picture.
 ![Guest room.  I have your tripod Collin Poczatek.](01.jpg)
 ![](02.jpg)
 ![Kate's picture.](03.jpg)
+
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10102352514229523&set=a.10101130531502703).*

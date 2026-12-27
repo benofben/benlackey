@@ -4,4 +4,6 @@
 
 Brakes bled.  About to take it for initial dirt ride...
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106199427264963&set=a.720243299593).*
+
 ![](01.jpg)

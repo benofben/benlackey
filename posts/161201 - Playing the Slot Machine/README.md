@@ -2,4 +2,6 @@
 
 # Playing the Slot Machine
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104546334096923&set=a.720243299593).*
+
 ![](01.jpg)

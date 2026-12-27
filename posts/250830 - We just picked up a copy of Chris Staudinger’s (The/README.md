@@ -6,5 +6,7 @@ We just picked up a copy of Chris Staudinger’s (The Pretty Gritty Tours guy’
 
 https://www.amazon.com/Secret-Tacoma-Guide-Wonderful-Obscure/dp/1681066173
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112996081734923&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)

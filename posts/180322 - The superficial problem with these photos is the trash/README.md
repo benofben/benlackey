@@ -4,6 +4,8 @@
 
 The superficial problem with these photos is the trash.  However the coral seems much more worrisome from a biosphere perspective.  The oceans are changing.  They’ve been very different before.  Perhaps they will be again.  I suspect we won’t like them as much full of jellyfish instead of fish and coral.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106040064344533&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

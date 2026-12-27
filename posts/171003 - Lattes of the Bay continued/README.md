@@ -4,4 +4,6 @@
 
 Lattes of the Bay continued...
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105579696979423&set=a.720243299593).*
+
 ![](01.jpg)

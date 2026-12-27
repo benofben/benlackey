@@ -6,5 +6,7 @@ Getting this guy ready for pickup by the new owner.  Usually when I sell a car i
 
 ...and the garage is empty as both my new cars are in the shop!
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108518527394713&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)

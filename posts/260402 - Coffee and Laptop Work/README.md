@@ -2,4 +2,6 @@
 
 # Coffee and Laptop Work
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=669309571193&set=a.643288971683).*
+
 ![](01.jpg)

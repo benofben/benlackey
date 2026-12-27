@@ -4,4 +4,6 @@
 
 Hurrache con Bistek —- yum.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105746428024073&set=a.720243299593).*
+
 ![](01.jpg)

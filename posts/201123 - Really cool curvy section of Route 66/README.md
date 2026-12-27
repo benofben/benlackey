@@ -4,6 +4,8 @@
 
 Really cool curvy section of Route 66... on the way to Palm Springs I’ve decided.  Stuck in road work for a bit...
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108430320327383&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

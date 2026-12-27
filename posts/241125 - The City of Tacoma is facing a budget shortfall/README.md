@@ -8,4 +8,6 @@ Yet the city allocated $5,000,000 to "participatory budgeting."  District 2, whi
 
 https://www.cityoftacoma.org/government/city_departments/office_of_management_and_budget/participatory_budgeting
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10111375292245053&set=a.720243299593).*
+
 ![](01.jpg)

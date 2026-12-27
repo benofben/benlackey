@@ -4,4 +4,6 @@
 
 This is cool. Bluetooth based. Small enough for a cat.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108120220949023&set=a.720243299593).*
+
 ![](01.jpg)

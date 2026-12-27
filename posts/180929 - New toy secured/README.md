@@ -4,4 +4,6 @@
 
 New toy secured...
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106460510631803&set=a.720243299593).*
+
 ![](01.jpg)

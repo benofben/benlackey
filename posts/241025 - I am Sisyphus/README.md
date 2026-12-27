@@ -4,4 +4,6 @@
 
 I am Sisyphus.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10111205390634243&set=a.720243299593).*
+
 ![](01.jpg)

@@ -5,3 +5,5 @@
 Minneapolis is every but as cold as I remember.
 
 ![Minneapolis is every but as cold as I remember.](01.jpg)
+
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10101957997983243&set=a.10101130531502703).*

@@ -4,6 +4,8 @@
 
 Red Mountain is nice.  Managed to break the brake on my new bindings.  Had some poutine.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107570864568613&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

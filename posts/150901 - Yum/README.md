@@ -5,6 +5,9 @@
 Yum.
 
 ![Yum.](01.jpg)
+
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103434723363743&set=a.10101130531502703).*
+
 ![](02.jpg)
 ![](03.jpg)
 ![](04.jpg)

@@ -10,6 +10,8 @@ Passing by the mall again, it’s clearly intended to serve that office area, Ce
 
 The subways here are not at all overbuilt.  They’re probably under built.  The city just goes and goes.  The smog briefly lifted the afternoon and I got a glimpse of another clump of buildings, the size of downtown Atlanta, that had been hiding.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105843574027703&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

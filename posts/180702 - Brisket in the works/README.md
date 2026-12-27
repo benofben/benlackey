@@ -4,4 +4,6 @@
 
 Brisket in the works.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106268898144763&set=a.720243299593).*
+
 ![](01.jpg)

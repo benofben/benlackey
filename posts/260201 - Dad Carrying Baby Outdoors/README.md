@@ -2,4 +2,6 @@
 
 # Dad Carrying Baby Outdoors
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113729999557723&set=a.720243299593).*
+
 ![](01.jpg)

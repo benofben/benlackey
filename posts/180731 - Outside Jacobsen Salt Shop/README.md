@@ -2,4 +2,6 @@
 
 # Outside Jacobsen Salt Shop
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106330772273513&set=a.720243299593).*
+
 ![](01.jpg)

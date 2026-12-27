@@ -4,6 +4,8 @@
 
 We bought a van in Billings.  Headed back through Yellowstone etc…
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113789525721813&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

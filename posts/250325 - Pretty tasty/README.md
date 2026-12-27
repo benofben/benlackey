@@ -4,5 +4,7 @@
 
 Pretty tasty.  I got the White Russian because dude.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112281427033673&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)

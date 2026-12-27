@@ -4,4 +4,6 @@
 
 Pulled the hat out of storage.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108158197508693&set=a.720243299593).*
+
 ![](01.jpg)

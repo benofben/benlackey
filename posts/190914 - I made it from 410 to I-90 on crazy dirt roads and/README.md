@@ -4,6 +4,8 @@
 
 I made it from 410 to I-90 on crazy dirt roads and apparently found where the power from Eastern Washington crosses the mountains.  Odd to see crumbling infrastructure (previously paved roads) so far out. The Forest Service must have been very different 50 years ago.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107224908452443&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

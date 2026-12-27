@@ -14,3 +14,5 @@ Also, actually appears to be med rare.  Amazing.
 ![Bored... Making scallops and things](02.jpg)
 ![Pepper Steak a la Pepin.  Though I deglazed the pan with whiskey not cognac](03.jpg)
 ![Also, actually appears to be med rare.  Amazing.](04.jpg)
+
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10100223403674143&set=a.643288971683).*

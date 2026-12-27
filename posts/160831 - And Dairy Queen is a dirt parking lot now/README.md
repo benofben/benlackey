@@ -4,4 +4,6 @@
 
 And Dairy Queen is a dirt parking lot now.  Weird.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104265760728203&set=a.720243299593).*
+
 ![](01.jpg)

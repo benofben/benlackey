@@ -4,4 +4,6 @@
 
 Of course they’re really important when prices are going up...
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106695221194953&set=a.720243299593).*
+
 ![](01.jpg)

@@ -20,4 +20,6 @@ French McDonald’s happy meals come with a book.  Later there was another visit
 ![](14.jpg)
 ![](15.jpg)
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112614222568753&set=a.643288971683).*
+
 ![](16.jpg)

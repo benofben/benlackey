@@ -4,6 +4,8 @@
 
 Playing with the Traeger today...   ribs came out pretty well.  Curious what happens if I leave then longer.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105257464705483&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

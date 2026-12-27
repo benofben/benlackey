@@ -6,6 +6,8 @@ Foo dogs have arrived!  Now to get them placed… they’re 450lb each.
 
 This little bit of trivia was interesting.  Apparently they should be placed as is.  "The male has the globe and the female has the cub underneath their paws."
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115244970423963&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

@@ -5,3 +5,5 @@
 Big snowblower
 
 ![Big snowblower](01.jpg)
+
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10101211374228233&set=a.10101130531502703).*

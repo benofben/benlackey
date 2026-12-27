@@ -8,4 +8,6 @@ Olive had his first mango lassi and approved.
 
 The proper restaurant in 6th is really nice too, both to sit at and for delivery.  My favorites there are the lamb vindaloo, the samosas and the okra. I like 5 or 6 out of 5 for the spice level.  This spice goes to 11.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112213349336923&set=a.720243299593).*
+
 ![](01.jpg)

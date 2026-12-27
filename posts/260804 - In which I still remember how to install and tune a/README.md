@@ -4,6 +4,8 @@
 
 In which I still remember how to install and tune a derailleur!
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114617511456763&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

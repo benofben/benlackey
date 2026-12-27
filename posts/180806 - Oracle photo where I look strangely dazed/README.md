@@ -4,4 +4,6 @@
 
 Oracle photo where I look strangely dazed...
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106343761652693&set=a.720243299593).*
+
 ![](01.jpg)

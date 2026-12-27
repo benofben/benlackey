@@ -2,4 +2,6 @@
 
 # Siamese Cat Stretching Paw Up
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108659036448443&set=a.720243299593).*
+
 ![](01.jpg)

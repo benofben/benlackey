@@ -10,6 +10,8 @@ https://en.wikipedia.org/wiki/Chinese_guardian_lions
 
 Thanks Lotus Sculpture!
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115293667025583&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

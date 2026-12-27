@@ -18,4 +18,6 @@ What makes less sense is the trigger warning they’ve attached to it.  If we ca
 
 I’d be morbidly curious what the NPR folks would make of Jefferson’s “Notes on the State of Virginia” or Franklin’s “Notes of the State of Pennsylvania” if they’re offended by the declaration.  Surely the pendulum has swung too far.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112734775260193&set=a.720243299593).*
+
 ![](01.jpg)

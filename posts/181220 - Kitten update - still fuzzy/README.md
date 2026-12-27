@@ -4,6 +4,8 @@
 
 Kitten update - still fuzzy
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106630238266263&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

@@ -4,4 +4,6 @@
 
 So pleased with herself.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106975863390743&set=a.720243299593).*
+
 ![](01.jpg)

@@ -27,5 +27,7 @@ John Hines / Sarah Rumbaugh - can you step in and demand some accountability her
 
 -Ben
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112217342828933&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)

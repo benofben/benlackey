@@ -5,3 +5,5 @@
 Replacement Bianchi
 
 ![Replacement Bianchi](01.jpg)
+
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10101063337175673&set=a.643288971683).*

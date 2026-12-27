@@ -4,6 +4,8 @@
 
 Boxwoods, playing with the kid at the nursery, inspired to bike and oysters at Chelsea Farms Oyster Bar in Olympia.  Also cat in neighbor's yard...
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114069879695203&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

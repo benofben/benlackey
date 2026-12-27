@@ -8,6 +8,8 @@ It’s nice seeing crap repairs with poor stucco and cinder blocks.  It makes me
 
 I had a steak with absolutely no sear.  Yet it was flavorful and cooked well.  The knife was the worst plastic serrated piece of junk even.  Perhaps it was a sales tactic to make one understand the benefit of proper steak knives.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112770527093233&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

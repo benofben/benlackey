@@ -6,5 +6,7 @@ Landed in London.  Wandered around.  Popped out of the tube next to the old TIBC
 
 <video controls preload="metadata" src="video-01.mp4"></video>
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10109133612384463&set=a.643288971683).*
+
 ![](01.jpg)
 ![](02.jpg)

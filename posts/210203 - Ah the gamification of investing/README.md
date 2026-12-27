@@ -4,4 +4,6 @@
 
 Ah the gamification of investing.  What could go wrong?
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108596069015683&set=a.720243299593).*
+
 ![](01.jpg)

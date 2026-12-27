@@ -15,3 +15,5 @@ Last of the Stags Leap... Yum.
 ![](03.jpg)
 ![Last of the Stags Leap... Yum.](04.jpg)
 ![@ 46205379:2048:Debbie Welch  bought this pan at a thrift shop for eight bucks that you may appreciate @ 47508718:2048:Alicia McGill ](05.jpg)
+
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103179426465773&set=a.10101130531502703).*

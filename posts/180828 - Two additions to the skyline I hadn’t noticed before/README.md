@@ -4,4 +4,6 @@
 
 Two additions to the skyline I hadn’t noticed before...
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106392139972153&set=a.720243299593).*
+
 ![](01.jpg)

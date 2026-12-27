@@ -4,4 +4,6 @@
 
 Yum
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108426973853743&set=a.720243299593).*
+
 ![](01.jpg)

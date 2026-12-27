@@ -6,6 +6,8 @@ My Belltown condo will be available for rent Jan 1.  It's not listed yet, but co
 
 Drop me a line if you're interested.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115471214993033&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

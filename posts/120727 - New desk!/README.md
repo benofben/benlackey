@@ -8,3 +8,5 @@ All set up.  Though I could use some longer cables for moving the desk up and do
 
 ![New desk!  It has a motor!](01.jpg)
 ![All set up.  Though I could use some longer cables for moving the desk up and down...](02.jpg)
+
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10101002881429473&set=a.643288971683).*

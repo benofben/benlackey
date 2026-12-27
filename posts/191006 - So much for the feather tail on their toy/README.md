@@ -4,4 +4,6 @@
 
 So much for the feather tail on their toy...
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107277308637053&set=a.720243299593).*
+
 ![](01.jpg)

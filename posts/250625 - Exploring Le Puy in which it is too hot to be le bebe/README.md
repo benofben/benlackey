@@ -4,6 +4,8 @@
 
 Exploring Le Puy in which it is too hot to be le bebe.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112679212099213&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

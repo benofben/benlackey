@@ -4,4 +4,6 @@
 
 The kids book on flight is almost done. 70 pages.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114713374925603&set=a.720243299593).*
+
 ![](01.jpg)

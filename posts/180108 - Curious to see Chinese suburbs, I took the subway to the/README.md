@@ -6,6 +6,8 @@ Curious to see Chinese suburbs, I took the subway to the end of the longest line
 
 The market had an enormous amount of pork.  Pig heads, tails and hooves were all for sale.  There were tons of vegetables, live rabbits, dead whole and half chickens, even some fish.  No beef whatsoever.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105843569975823&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

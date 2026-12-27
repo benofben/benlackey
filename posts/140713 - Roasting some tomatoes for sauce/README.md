@@ -8,3 +8,5 @@ Roasted.  Ready for some wine....
 
 ![Roasting some tomatoes for sauce.](01.jpg)
 ![Roasted.  Ready for some wine....](02.jpg)
+
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10102419700258183&set=a.10101130531502703).*

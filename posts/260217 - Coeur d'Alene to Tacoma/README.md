@@ -6,6 +6,8 @@ Coeur d'Alene to Tacoma.  1000 some miles in the bag.  The neighbors had a pizza
 
 <video controls preload="metadata" src="video-01.mp4"></video>
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113812147248093&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

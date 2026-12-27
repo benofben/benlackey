@@ -4,4 +4,6 @@
 
 Yes, that is a Christmas tree burning on the beach.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106678254476393&set=a.720243299593).*
+
 ![](01.jpg)

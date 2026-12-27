@@ -4,5 +4,7 @@
 
 A view of a wind farm off the coast of Holland.  Followed by sparkling tea at Fortnum and Mason in Heathrow.  Back home for pumpkin carving tonight...
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113273011645163&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)

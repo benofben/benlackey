@@ -4,5 +4,7 @@
 
 Sampling the local delicacies (no, I didn’t order a personal barrel)
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107494012455863&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)

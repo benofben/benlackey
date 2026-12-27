@@ -4,6 +4,8 @@
 
 Bakfiet unboxing and first ride.  Going back up the hill is going to be a struggle since I opted for the fully manual version.  Thanks Amsterdam Bicycle Company!
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112241222798283&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

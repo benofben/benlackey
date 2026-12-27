@@ -2,5 +2,7 @@
 
 # Winter Hike With Husky
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105857940447283&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)

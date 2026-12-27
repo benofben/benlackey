@@ -8,3 +8,5 @@ All better now? #fail
 
 ![Only in America....](01.jpg)
 ![All better now? #fail](02.jpg)
+
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10102950518898373&set=a.10101130531502703).*

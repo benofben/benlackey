@@ -4,4 +4,6 @@
 
 Oh no, another commie.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114626265703183&set=a.720243299593).*
+
 ![](01.jpg)

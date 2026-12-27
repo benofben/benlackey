@@ -15,3 +15,5 @@ I got a coconut drink!
 ![Yum.](03.jpg)
 ![Spd blocking a bus.  Elderly bus driver clearly has no idea what to do.](04.jpg)
 ![I got a coconut drink!](05.jpg)
+
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103130952537913&set=a.10101130531502703).*

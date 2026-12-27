@@ -8,6 +8,8 @@ Someone has been down chainsawing logs to line the trail.  Good for them!
 
 We saw a trail runner out too.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114675346220433&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

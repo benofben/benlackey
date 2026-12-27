@@ -8,6 +8,8 @@ It’s a little too cold to swim and the pools aren’t heated.  Sitting watchin
 
 I kind of like the massage chair.  It’d be a bad way to die.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105827568712483&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

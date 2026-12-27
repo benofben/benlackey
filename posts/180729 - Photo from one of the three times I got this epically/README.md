@@ -4,5 +4,7 @@
 
 Photo from one of the three times I got this epically stuck.  My mother will also be thrilled to learn I’ve now been involved in a roll over vehicle accident for the first time in my life.  There’d be more pictures but Debbie’s phone was lost to the dunes in that one.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106326946081233&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)

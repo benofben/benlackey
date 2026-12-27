@@ -16,4 +16,6 @@ I suspect the best thing for the country would be (1) Trump wins (2) Trump succu
 
 Vance has problems.  But he is clearly literate and can speak.  He also comes with the advantage of knowing what a computer is, something that can’t be said for Trump, Harris or Walz.  The Y Combinator work is a clear endorsement of that.  Given our dependence on these computing machines, it might be nice to elect someone who knows something about them.  Out of the four, I’d take him.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10110997422304443&set=a.720243299593).*
+
 ![](01.jpg)

@@ -14,3 +14,5 @@ And what is this?  It's the size of a grapefruit but colored like a line (and ca
 ![These are interesting.  Found something else on Stinson beach @ 10209670:2048:Laura Waterbury ...](02.jpg)
 ![Yum!](03.jpg)
 ![And what is this?  It's the size of a grapefruit but colored like a line (and came from the line tree).  Smells weird.](04.jpg)
+
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103018400543013&set=a.10101130531502703).*

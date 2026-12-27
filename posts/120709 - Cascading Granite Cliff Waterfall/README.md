@@ -2,5 +2,7 @@
 
 # Cascading Granite Cliff Waterfall
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10100977810731353&set=a.643288971683).*
+
 ![](01.jpg)
 ![](02.jpg)

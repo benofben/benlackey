@@ -2,4 +2,6 @@
 
 # Winter Highway Through Snowy Mountains
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108579270554933&set=a.720243299593).*
+
 ![](01.jpg)

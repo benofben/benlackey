@@ -4,6 +4,8 @@
 
 There was a successful spare fruit shower today.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113033971234063&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

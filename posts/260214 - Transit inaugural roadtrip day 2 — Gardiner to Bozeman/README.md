@@ -10,6 +10,8 @@ Transit inaugural roadtrip day 2 — Gardiner to Bozeman
 
 <video controls preload="metadata" src="video-03.mp4"></video>
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113796639246253&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

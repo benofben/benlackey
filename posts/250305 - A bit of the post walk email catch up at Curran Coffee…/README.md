@@ -4,4 +4,6 @@
 
 A bit of the post walk email catch up at Curran Coffee…
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112201669139133&set=a.720243299593).*
+
 ![](01.jpg)

@@ -4,6 +4,8 @@
 
 A lot more snow than last year.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105204694502393&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

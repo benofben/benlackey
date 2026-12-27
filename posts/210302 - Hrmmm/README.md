@@ -4,4 +4,6 @@
 
 Hrmmm.  https://ourworldindata.org/excess-mortality-covid
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108651220771123&set=a.720243299593).*
+
 ![](01.jpg)

@@ -6,6 +6,8 @@ Olive has become a strawberry connoisseur.  He prefers these high altitude Rhôn
 
 Similarly lentils are enjoyed, though preferably the AOP Le Puy variety.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112861342368693&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

@@ -4,4 +4,6 @@
 
 At Ryanair - "Use of the slide is at your own risk so don't blame us if you hurt or damage yourself.  This slide is not suitable for pregnant women, those with existing injuries or gobshites."
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106166066011183&set=a.643288971683).*
+
 ![](01.jpg)

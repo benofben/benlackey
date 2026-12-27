@@ -4,4 +4,6 @@
 
 Today techies have been going through finding things that are named "master" and saying we need to rename them.  GitHub master branches and AWS/GCP master accounts seem to be particularly troublesome.  I find Bulgakov was insufficiently prescient here as well.  I'd suggest we rename "The Master and Margarita."  I'm not quite sure what to call that graduate degree I spent two years on or my master bedroom either.  Playing D&D has become a bit of an issue as well.  And, don't even get me started on Masterpiece Theatre...
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108040686142413&set=a.720243299593).*
+
 ![](01.jpg)

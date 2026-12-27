@@ -4,6 +4,8 @@
 
 Yesterday I made it from Alki to Tukwila and back in a kayak, partially in the dark, and didn’t even die.  Landing on the Alki sea wall around 10pm shortly after high tide in the dark was exciting.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107202403577393&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

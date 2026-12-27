@@ -8,3 +8,5 @@ Ribs
 
 ![Burning the retro](01.jpg)
 ![Ribs](02.jpg)
+
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=883759746323&set=a.643288971683).*

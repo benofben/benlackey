@@ -4,4 +4,6 @@
 
 San Francisco summer == Seattle winter
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104192405283103&set=a.720243299593).*
+
 ![](01.jpg)

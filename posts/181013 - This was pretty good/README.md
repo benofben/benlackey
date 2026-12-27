@@ -4,4 +4,6 @@
 
 This was pretty good. I like the cups.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106489336225083&set=a.643288971683).*
+
 ![](01.jpg)

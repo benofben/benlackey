@@ -4,6 +4,8 @@
 
 Neat.  Haven’t been here in 15 years.  The memories hold up.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107315658483653&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

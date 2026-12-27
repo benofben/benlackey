@@ -4,6 +4,8 @@
 
 This was a good truck.  Somewhat later that day I put an impressive splinter through one of the tires.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107377822167133&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

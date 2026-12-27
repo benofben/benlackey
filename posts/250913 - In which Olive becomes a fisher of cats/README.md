@@ -16,6 +16,8 @@ We collect a mini van in Walla Walla, making this an all green car family.
 
 All in time to fly to Prague tomorrow for work.  This was a crazy weekend.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113062212498343&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

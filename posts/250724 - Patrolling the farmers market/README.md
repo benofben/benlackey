@@ -4,6 +4,8 @@
 
 Patrolling the farmers market.  We were scolded three times for an underdressed baby.  The French are out in winter jackets.  It’s 62 and sunny.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112840450266633&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

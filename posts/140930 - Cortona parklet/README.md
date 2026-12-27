@@ -5,3 +5,5 @@
 Cortona parklet.
 
 ![Cortona parklet.](01.jpg)
+
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10102612417491303&set=a.10101130531502703).*

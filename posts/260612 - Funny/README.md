@@ -4,6 +4,8 @@
 
 Funny.  Looks like 1 year ago we had just gotten to Yssingeaux.  Same time this year, I'm sitting in the lobby of the Hilton Whistler about to head north of here for my first time ever.  One more baby has accumulated in the intervening year.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112614222568753&set=a.643288971683).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

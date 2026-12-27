@@ -4,5 +4,7 @@
 
 China Southern Airlines - just like United was 20 years ago, but today!
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105817245425433&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)

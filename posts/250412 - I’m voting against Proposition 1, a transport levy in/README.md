@@ -20,4 +20,6 @@ In short, I would encourage you to vote against this.  We need to improve our ro
 
 Regardless of how you feel about the issue, be sure to mail your ballot before 4/22!
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112351315501623&set=a.720243299593).*
+
 ![](01.jpg)

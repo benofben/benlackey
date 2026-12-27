@@ -2,4 +2,6 @@
 
 # White Doraemon Cat Statue
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106537625652683&set=a.720243299593).*
+
 ![](01.jpg)

@@ -4,5 +4,7 @@
 
 Some neighborhood walk Halloween setup spotting...
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113236621211883&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)

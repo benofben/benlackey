@@ -4,4 +4,6 @@
 
 It’s becoming a thing.  I like this.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106527965441823&set=a.720243299593).*
+
 ![](01.jpg)

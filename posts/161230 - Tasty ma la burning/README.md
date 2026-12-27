@@ -4,4 +4,6 @@
 
 Tasty ma la burning...
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104656108383373&set=a.720243299593).*
+
 ![](01.jpg)

@@ -4,6 +4,8 @@
 
 This was neat.  Though funnily enough I think I like my antique ones better than the newest on offer.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112770700845033&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

@@ -4,6 +4,8 @@
 
 Lots of mushrooms.  Blueberries. Huckleberry. Siberian miners lettuce.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104299611231523&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

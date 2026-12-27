@@ -4,6 +4,8 @@
 
 Museum of Flight. Rockets were delivered while we were there.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114767805127043&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

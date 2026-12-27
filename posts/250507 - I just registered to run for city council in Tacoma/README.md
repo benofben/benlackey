@@ -8,4 +8,6 @@ I have a website, etc is coming soon.  This is going to be quite the underdog ra
 
 Wish me luck!
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112455218633913&set=a.720243299593).*
+
 ![](01.jpg)

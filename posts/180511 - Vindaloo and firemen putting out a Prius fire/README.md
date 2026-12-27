@@ -4,6 +4,8 @@
 
 Vindaloo and firemen putting out a Prius fire...
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106154865122853&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

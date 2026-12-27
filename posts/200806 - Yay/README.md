@@ -4,4 +4,6 @@
 
 Yay.  Grass to eat and vomit.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108188441364763&set=a.720243299593).*
+
 ![](01.jpg)

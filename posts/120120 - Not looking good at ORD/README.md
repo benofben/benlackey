@@ -8,3 +8,5 @@ Crazy ice melting machine.
 
 ![Not looking good at ORD.  On my way to SEA too...](01.jpg)
 ![Crazy ice melting machine.](02.jpg)
+
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10100622214548953&set=a.643288971683).*

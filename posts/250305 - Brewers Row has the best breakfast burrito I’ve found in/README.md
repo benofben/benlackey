@@ -8,4 +8,6 @@ My favorite is the chorizo breakfast burrito.  They’ll make it anytime of day.
 
 It's a nice place to sit for a bit and work.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112202414151123&set=a.720243299593).*
+
 ![](01.jpg)

@@ -4,6 +4,8 @@
 
 Walk down the beach.  Sand like a jello pudding cup in places.  Very nice.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106906803457403&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

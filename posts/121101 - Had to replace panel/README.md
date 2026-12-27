@@ -5,3 +5,5 @@
 Had to replace panel.  I now have a lotus with no miles.
 
 ![Had to replace panel.  I now have a lotus with no miles.](01.jpg)
+
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10101152370572033&set=a.10101130531502703).*

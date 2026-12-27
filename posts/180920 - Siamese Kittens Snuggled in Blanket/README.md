@@ -2,5 +2,7 @@
 
 # Siamese Kittens Snuggled in Blanket
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106441077256443&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)

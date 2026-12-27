@@ -4,4 +4,6 @@
 
 How about dem apples?
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10110975373655113&set=a.720243299593).*
+
 ![](01.jpg)

@@ -4,4 +4,6 @@
 
 Flew over the mountain today.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105477381874713&set=a.720243299593).*
+
 ![](01.jpg)

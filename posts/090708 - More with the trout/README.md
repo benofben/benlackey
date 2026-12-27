@@ -8,3 +8,5 @@ Kate's picture is up.
 
 ![More with the trout.](01.jpg)
 ![Kate's picture is up.](02.jpg)
+
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=742341978663&set=a.643288971683).*

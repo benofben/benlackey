@@ -4,6 +4,8 @@
 
 Partial brisket success.  I think the cooking was about right.  It was cut really weird though.  And it cooked faster than I expected.  I pulled it off at 5am and had a few bites before going to bed.  It is making good burritos though.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107779399981973&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

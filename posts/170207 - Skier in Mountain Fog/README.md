@@ -2,5 +2,7 @@
 
 # Skier in Mountain Fog
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104800159638503&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)

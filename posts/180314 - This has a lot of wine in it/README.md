@@ -4,4 +4,6 @@
 
 This has a lot of wine in it.  It’s really good.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106017986024663&set=a.720243299593).*
+
 ![](01.jpg)

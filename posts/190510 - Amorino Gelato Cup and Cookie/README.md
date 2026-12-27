@@ -2,4 +2,6 @@
 
 # Amorino Gelato Cup and Cookie
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106915923076613&set=a.720243299593).*
+
 ![](01.jpg)

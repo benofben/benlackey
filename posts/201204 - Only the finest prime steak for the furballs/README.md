@@ -4,4 +4,6 @@
 
 Only the finest prime steak for the furballs.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108453225096043&set=a.720243299593).*
+
 ![](01.jpg)

@@ -4,6 +4,8 @@
 
 Experiments in smoking.  Left it from 11pm to 10:30am.  Salmon is kind of meh.  It was cheap Costco farmed salmon since the good stuff isn’t in yet.  The tri tip turned out reasonably well. Pronounced smoke ring is kind of neat.  It’s nice and moist on the thicker parts.  Probably should spritz with stuff a bit to get bark going...
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106232986032923&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

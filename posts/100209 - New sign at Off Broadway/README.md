@@ -14,3 +14,5 @@ Veejay's Electronics: one night only
 ![Nike commercial spectacle plus coding and coffee.  Amusing.](02.jpg)
 ![Apparently they're going to destroy this car.](03.jpg)
 ![Veejay's Electronics: one night only](04.jpg)
+
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=817247217963&set=a.643288971683).*

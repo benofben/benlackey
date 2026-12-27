@@ -6,6 +6,8 @@ Morning hike to a hill with a radio tower. Dropped Apple at school, stopped for 
 
 ![](01.jpg)
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112617676666713&set=a.720243299593).*
+
 ![](02.jpg)
 ![](03.jpg)
 ![](04.jpg)

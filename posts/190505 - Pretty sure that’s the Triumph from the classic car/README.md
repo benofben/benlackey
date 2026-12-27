@@ -4,4 +4,6 @@
 
 Pretty sure that’s the Triumph from the classic car rental place I was looking at.  Wonder if I should have stuck around another day and done that...
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106904719738193&set=a.720243299593).*
+
 ![](01.jpg)

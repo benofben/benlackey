@@ -4,6 +4,8 @@
 
 Wandering around Bremerton some more
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106245937388303&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

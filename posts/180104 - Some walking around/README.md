@@ -8,6 +8,8 @@ The scooters seem to be electric now.  I wonder if the skies will clear up once 
 
 This really isn’t like anything in the US.  There are elements of Jersey City, Buckhead, Midtown, Dallas.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105835671055323&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

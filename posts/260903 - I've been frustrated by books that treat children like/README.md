@@ -18,6 +18,8 @@ I fed the output into Illustrator. That includes upscaling them to 8.75" square 
 
 This little project has been a great way to learn more about what AI can and can't do. Next up is a book on dinosaurs...
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114766787346683&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

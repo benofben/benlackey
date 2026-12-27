@@ -2,4 +2,6 @@
 
 # Shaded Park Walkway
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10101141939495993&set=a.10101130531502703).*
+
 ![](01.jpg)

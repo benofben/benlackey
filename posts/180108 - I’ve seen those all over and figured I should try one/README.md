@@ -4,6 +4,8 @@
 
 I’ve seen those all over and figured I should try one before heading off.  Pretty good. Weird chopped pork burger thing with chili peppers mixed in.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105843656876673&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

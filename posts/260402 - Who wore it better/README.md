@@ -4,5 +4,7 @@
 
 Who wore it better?
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114027181637453&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)

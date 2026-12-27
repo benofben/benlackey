@@ -4,6 +4,8 @@
 
 Blewitt pass.  Matchy matchy mountain hardware edition in which I tear both my thermarest pump sack and my hmg pack.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108528303094133&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

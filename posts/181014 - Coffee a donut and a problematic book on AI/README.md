@@ -4,4 +4,6 @@
 
 Coffee a donut and a problematic book on AI
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106491932362403&set=a.720243299593).*
+
 ![](01.jpg)

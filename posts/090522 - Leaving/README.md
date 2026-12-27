@@ -5,3 +5,5 @@
 Leaving.
 
 ![Leaving.](01.jpg)
+
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=727705340603&set=a.643288971683).*

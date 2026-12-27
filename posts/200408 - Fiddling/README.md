@@ -4,6 +4,8 @@
 
 Fiddling.  Also have a pretentious dinner reading list...
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107814219468443&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

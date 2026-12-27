@@ -4,4 +4,6 @@
 
 A sign of the times.  Complete with ubiquitous electric scooter.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106917768802763&set=a.720243299593).*
+
 ![](01.jpg)

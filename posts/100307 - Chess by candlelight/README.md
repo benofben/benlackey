@@ -5,4 +5,7 @@
 Chess by candlelight
 
 ![Chess by candlelight](01.jpg)
+
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=826080855283&set=a.643288971683).*
+
 ![](02.jpg)

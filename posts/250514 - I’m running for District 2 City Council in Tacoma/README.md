@@ -20,4 +20,6 @@ Basic services are the foundation of running a city and we’re failing at them.
 
 I want to reopen the entire Bayside Trails system.  The trails run along Schuster Parkway providing views of Commencement Bay.   Instead of maintaining the existing trail, there’s currently a plan to spend $49 million on a new trail.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112483684183723&set=a.720243299593).*
+
 ![](01.jpg)

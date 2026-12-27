@@ -8,3 +8,5 @@ New board, first game.  Playing Nick
 
 ![Market, market](01.jpg)
 ![New board, first game.  Playing Nick](02.jpg)
+
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=825713551363&set=a.643288971683).*

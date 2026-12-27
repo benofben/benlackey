@@ -4,4 +4,6 @@
 
 Wonder how long that’s been there.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108101370011453&set=a.720243299593).*
+
 ![](01.jpg)

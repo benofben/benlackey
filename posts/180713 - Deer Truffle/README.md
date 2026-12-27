@@ -4,4 +4,6 @@
 
 Deer Truffle
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106291260315793&set=a.720243299593).*
+
 ![](01.jpg)

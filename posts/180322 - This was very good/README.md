@@ -6,6 +6,8 @@ This was very good.  It has me thinking a bit about the conversation with Mateo,
 
 <video controls preload="metadata" src="video-01.mp4"></video>
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106041341340423&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

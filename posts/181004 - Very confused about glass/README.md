@@ -4,4 +4,6 @@
 
 Very confused about glass.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106471878265973&set=a.720243299593).*
+
 ![](01.jpg)

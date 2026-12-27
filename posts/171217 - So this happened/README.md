@@ -8,6 +8,8 @@ So this happened.  It’s like kabuki with robots and lasers.
 
 <video controls preload="metadata" src="video-02.mp4"></video>
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105787886575803&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

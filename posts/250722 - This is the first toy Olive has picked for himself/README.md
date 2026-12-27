@@ -6,4 +6,6 @@ This is the first toy Olive has picked for himself.  At the aircraft museum yest
 
 He’s managed to break the tail fin off.  I glued it back on last night.  Seems all good now.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112831617213143&set=a.720243299593).*
+
 ![](01.jpg)

@@ -4,6 +4,8 @@
 
 Skate skis are fun.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108618879857573&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

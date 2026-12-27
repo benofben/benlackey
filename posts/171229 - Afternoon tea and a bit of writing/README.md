@@ -4,4 +4,6 @@
 
 Afternoon tea and a bit of writing.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105817700089283&set=a.720243299593).*
+
 ![](01.jpg)

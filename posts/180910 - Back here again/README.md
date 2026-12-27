@@ -4,4 +4,6 @@
 
 Back here again...
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106419051461313&set=a.720243299593).*
+
 ![](01.jpg)

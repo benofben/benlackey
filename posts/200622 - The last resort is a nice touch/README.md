@@ -4,4 +4,6 @@
 
 "The last resort" is a nice touch.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108068390822013&set=a.720243299593).*
+
 ![](01.jpg)

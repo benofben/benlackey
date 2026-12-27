@@ -4,4 +4,6 @@
 
 Good way to power a nail gun.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108106390156043&set=a.720243299593).*
+
 ![](01.jpg)

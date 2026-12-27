@@ -4,6 +4,8 @@
 
 day 2 - Eagles Roost to Spray Park, accidental attempt to summit Rainier while lost there and then down and up again to (almost) Yellowstone Cliffs.  Didn't quite make it because of snow and holes in my boots.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105288215455733&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

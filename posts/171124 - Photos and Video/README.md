@@ -8,4 +8,6 @@
 
 <video controls preload="metadata" src="video-03.mp4"></video>
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105723448889443&set=a.720243299593).*
+
 ![](01.jpg)

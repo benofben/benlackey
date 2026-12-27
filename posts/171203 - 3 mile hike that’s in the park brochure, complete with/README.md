@@ -4,6 +4,8 @@
 
 3 mile hike that’s in the park brochure,  complete with ridiculous warning at the trailhead. Nice hike though...
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105748454013973&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

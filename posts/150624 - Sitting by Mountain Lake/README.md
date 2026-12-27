@@ -2,4 +2,6 @@
 
 # Sitting by Mountain Lake
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10103269802970533&set=a.10101130531502703).*
+
 ![](01.jpg)

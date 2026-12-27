@@ -15,3 +15,5 @@ Third time since I got here... My new favorite...
 ![It's 5:30 and I have a coffee and a book.  ...little things.](03.jpg)
 ![](04.jpg)
 ![Third time since I got here... My new favorite...](05.jpg)
+
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=770278074503&set=a.643288971683).*

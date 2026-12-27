@@ -4,4 +4,6 @@
 
 Ghost shifting mystery resolved thanks to Tacoma Bikes — 9 speed quick link on 11 speed chain.  Ewww.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105904043117163&set=a.720243299593).*
+
 ![](01.jpg)

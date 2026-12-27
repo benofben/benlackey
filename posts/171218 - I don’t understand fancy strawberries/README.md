@@ -6,6 +6,8 @@ I don’t understand fancy strawberries.  It’s fine, but maybe not $3 fine.  S
 
 <video controls preload="metadata" src="video-01.mp4"></video>
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105792529301743&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

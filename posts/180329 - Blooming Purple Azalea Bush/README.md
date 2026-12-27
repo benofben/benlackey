@@ -2,4 +2,6 @@
 
 # Blooming Purple Azalea Bush
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106064557110833&set=a.720243299593).*
+
 ![](01.jpg)

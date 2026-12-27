@@ -10,6 +10,8 @@ Parts of the mall are empty.  Others are bustling.  It seems to have apartments.
 
 And, of course, there’s a Starbucks Reserve where I got talked into a $7 premium latte that’s actually quite good.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105838267886253&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

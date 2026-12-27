@@ -6,5 +6,7 @@ The old books at Top Pot Doughnuts in Proctor are pretty good.  This was my go t
 
 My favorite here is the maple old fashioned and a 16oz latte.  Though Apple Lackey cannibalistically prefers the apple fritter.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112213362555433&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)

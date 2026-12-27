@@ -4,4 +4,6 @@
 
 Whelp that wasn't a good use of time.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114619558514443&set=a.720243299593).*
+
 ![](01.jpg)

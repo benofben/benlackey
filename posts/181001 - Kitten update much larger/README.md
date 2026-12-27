@@ -4,5 +4,7 @@
 
 Kitten update: much larger
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106465580541663&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)

@@ -4,4 +4,6 @@
 
 Censorship maybe backfiring a bit....  now we have a separate right wing internet!  Walled gardens are part of the problem... and the key to a civil society isn’t censorship. It’s discourse.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108421154096583&set=a.720243299593).*
+
 ![](01.jpg)

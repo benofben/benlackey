@@ -6,4 +6,6 @@ We were just talking about affordability.  I moved to Washington years ago becau
 
 https://www.usnews.com/news/best-states/rankings/opportunity/affordability/cost-living
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113234164834483&set=a.720243299593).*
+
 ![](01.jpg)

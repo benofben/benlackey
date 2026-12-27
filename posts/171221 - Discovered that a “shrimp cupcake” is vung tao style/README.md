@@ -4,6 +4,8 @@
 
 Discovered that a “shrimp cupcake” is vung tao style. The name of the place in San Jose makes more sense now.  Hue style noodles are good.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105797937164343&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

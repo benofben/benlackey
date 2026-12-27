@@ -15,4 +15,6 @@ $545.70 - Permit Fee
 
 That is $2342.26 in overhead fees for $3600 in actual work.  Only 61% of the total cost was the actual sidewalk work.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112217573247173&set=a.720243299593).*
+
 ![](01.jpg)

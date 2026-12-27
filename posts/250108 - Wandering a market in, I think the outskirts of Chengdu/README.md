@@ -4,6 +4,8 @@
 
 Wandering a market in, I think the outskirts of Chengdu, a long time ago.  I believe this is when I took the metro to the end of the line just to see where it ended -- new apartment buildings and a bustling market was the answer.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105843569975823&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

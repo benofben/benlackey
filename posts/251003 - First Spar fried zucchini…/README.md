@@ -4,4 +4,6 @@
 
 First Spar fried zucchini…
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113150838521083&set=a.720243299593).*
+
 ![](01.jpg)

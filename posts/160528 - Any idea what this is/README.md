@@ -4,4 +4,6 @@
 
 Any idea what this is?  It's not great.  Kind of bitter.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104016864642953&set=a.643288971683).*
+
 ![](01.jpg)

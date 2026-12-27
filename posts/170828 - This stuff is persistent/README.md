@@ -4,4 +4,6 @@
 
 This stuff is persistent.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105476527791303&set=a.720243299593).*
+
 ![](01.jpg)

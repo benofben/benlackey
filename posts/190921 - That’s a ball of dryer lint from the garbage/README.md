@@ -4,4 +4,6 @@
 
 That’s a ball of dryer lint from the garbage.  Thanks kitty!
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107240633339643&set=a.720243299593).*
+
 ![](01.jpg)

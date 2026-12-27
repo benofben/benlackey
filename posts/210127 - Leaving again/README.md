@@ -4,4 +4,6 @@
 
 Leaving again.  I like this place.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108578533112773&set=a.720243299593).*
+
 ![](01.jpg)

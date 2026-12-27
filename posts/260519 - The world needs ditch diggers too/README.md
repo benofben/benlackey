@@ -4,6 +4,8 @@
 
 The world needs ditch diggers too.  The ditch is dug and the remaining 40 boxwood are in the ground.  We’re short maybe 10.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114251217028733&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

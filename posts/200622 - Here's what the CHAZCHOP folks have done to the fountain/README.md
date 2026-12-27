@@ -8,4 +8,6 @@ During happier times this is a place where you'd see people wading, playing fris
 
 via https://www.capitolhillseattle.com/2020/06/spokesperson-mayors-office-meeting-with-capitol-hill-protest-camp-to-address-significant-nighttime-public-safety-concerns-and-issues/
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10108068720710913&set=a.720243299593).*
+
 ![](01.jpg)

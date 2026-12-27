@@ -4,6 +4,8 @@
 
 New bike seat day.  Complete with helper gremlins.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115438119436793&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

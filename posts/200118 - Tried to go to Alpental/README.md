@@ -4,6 +4,8 @@
 
 Tried to go to Alpental.  No parking...   Blewett instead.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10107552889346103&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

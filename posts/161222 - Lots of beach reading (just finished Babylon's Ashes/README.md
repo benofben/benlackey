@@ -4,6 +4,8 @@
 
 Lots of beach reading (just finished Babylon's Ashes, some Alistair Reynolds and working on The new Michael Lewis).  Wild pomegranate sighting.  Tasty food and dancing that I'm not quite sure how I feel about.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104624268091573&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

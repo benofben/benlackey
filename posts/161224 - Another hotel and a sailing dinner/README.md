@@ -4,6 +4,8 @@
 
 Another hotel and a sailing dinner.  I really like this outdoor bed thing they do here.
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104632472819233&set=a.720243299593).*
+
 ![](01.jpg)
 ![](02.jpg)
 ![](03.jpg)

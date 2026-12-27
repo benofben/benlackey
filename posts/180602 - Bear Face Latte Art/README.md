@@ -2,4 +2,6 @@
 
 # Bear Face Latte Art
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106199792423183&set=a.720243299593).*
+
 ![](01.jpg)

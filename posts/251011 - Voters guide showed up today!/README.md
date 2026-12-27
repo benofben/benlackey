@@ -4,4 +4,6 @@
 
 Voters guide showed up today!
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113185271362393&set=a.720243299593).*
+
 ![](01.jpg)

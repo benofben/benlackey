@@ -8,6 +8,8 @@ Wandering around and up to the peak...
 ![](02.jpg)
 ![](03.jpg)
 
+*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10104608451977193&set=a.720243299593).*
+
 ![](04.jpg)
 ![](05.jpg)
 ![](06.jpg)
