@@ -41,3 +41,5 @@ All these companies sell closed platforms.  The days of poking customizing your 
 I see these companies as well established and following a fairly well defined course.  I think really interesting things are going to happen socially and from upstart tech firms able to command resources previously available only to the big guys.
 
 This is all silicon tech.  Bio-tech may surprise us in a big way.  I recall Bruce Sterling writing (in a sci fi book) about how the silicon era was a dead end.  Imagine you have a massively parallel search problem.  Express it as some hideously complex organic molecule (DNA, RNA, something) and drop it in a jar with a bunch of potential solutions expressed as molecules that could potential bond with it.  Shake the jar until that happens, extract and take a peek at your solution.  Clearly we're not there, but most proposed solutions to biological computing benefit from comically massive parallelism.
+
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid09oaX6Yy44GgfjuP6yE7Np8Fy9RrtsVAGXb5g55RDr1zfQySg4uK2koc21ncCRrcWl).*

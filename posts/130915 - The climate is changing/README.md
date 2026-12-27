@@ -23,3 +23,5 @@ Where to Live? – Likely you aren’t a farmer or rancher, so the idea of buyin
 Bonus Points – China is coming up in a big way.  Jim Rogers said London was the place to be in the 1800s.  NYC in the 1900s and China in the 2000s.  The West Coast as the gateway to China seems like a reasonable compromise.  Kim Stanley Robinson’s The Years of Rice and Salt give an idea of what the West Coast could be.
 
 #thefuture #climatechange
+
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/10101770744919883).*

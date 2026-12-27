@@ -11,3 +11,5 @@ Getting wet is just fine.  If you go out in the woods it happens.  It's only an 
 Some people (me) even like the feel of fresh mountain rain.  I'm quite happy in my damp Carhartts (made from cotton, the fabric of death) and like the excuse to go get a warm bowl of soup after a walk.
 
 Side note - if you're not wearing a million layers, you don't have to stop every 1/4 mile to adjust them.  Not that I'm against layering, but there's balance in everything.
+
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02UANkY76QPXsLPgDbuvnjHj6uyBSsdyHP5Qv2845wnL2PhySpEXoLSwygyrdKnTP3l).*
