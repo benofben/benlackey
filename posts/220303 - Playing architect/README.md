@@ -4,6 +4,6 @@
 
 Playing architect.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10109278736988593&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02tCYyRN3HxCGdVeGoSC9J5s69ngWLYyK46cykw1REDc5WWKVdtdwLhQU1iqVCpQukl).*
 
 ![](01.jpg)

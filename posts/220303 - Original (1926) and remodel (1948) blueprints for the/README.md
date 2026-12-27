@@ -4,7 +4,7 @@
 
 Original (1926) and remodel (1948) blueprints for the house...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10109278752906693&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0tGp4pVNfbMoELQHJeNANFnKzBSgM16nkSynenBUknFxFgUt3d6brsuuHMH2h999Cl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -6,7 +6,7 @@ If COVID has you down and you're sick of Seattle, I may have a solution --- rent
 
 Professional pictures coming soon.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10109199017996093&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02zQWUabHZhbFEseWd4GqoBSxvtgdE1hrVAFxZp6Uit6XcYPqrTsQv6kYRN5peer92l).*
 
 ![](01.jpg)
 ![](02.jpg)

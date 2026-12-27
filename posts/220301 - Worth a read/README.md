@@ -4,6 +4,6 @@
 
 Worth a read. https://report.ipcc.ch/ar6wg2/pdf/IPCC_AR6_WGII_Annex-I.pdf
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10109276265755963&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02CfgjSMNzqR6FXScaHE9g26ozdF37rveGG2HzswzCTuAw4vjovMM4srZXeRTBHoThl).*
 
 ![](01.jpg)

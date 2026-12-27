@@ -4,6 +4,6 @@
 
 In which Facebook won't let me browse my old photos.  This is why the internet was important, back when it was open.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10109241462357253&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0SZ7SXV68qCByxMT1P8bbgxStVx7v5maoRNiWVcsU3mxp6Pazvvkw57R3FsP2FqWTl).*
 
 ![](01.jpg)

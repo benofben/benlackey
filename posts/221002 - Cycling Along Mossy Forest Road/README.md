@@ -2,6 +2,6 @@
 
 # Cycling Along Mossy Forest Road
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10109616709558853&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02GwNh5EkxDUiMjUEqTYdb8xfb41m4qC3SQHDuSJSyFSVtHz9iUkWtLyzWWp9nQ8fsl).*
 
 ![](01.jpg)
