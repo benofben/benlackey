@@ -28,7 +28,7 @@ Watermarking is one example. We know the models are influenced by the beliefs of
 Stepping back, we have a few players:
 
 * **Frontier Labs** — Market incentives to lead with high-quality closed-weight models. Incentives to leverage their scale and influence for regulatory capture.
-* **Non-AI Tech** — Existing walled gardens. Incentive to expose their AI within the garden, but refuse access to third parties.
+* **Non-AI Tech** — Existing walled gardens. Incentive to expose their AI within the garden, but restrict access to third parties.
 
 In this environment it seems unlikely the world will open to MCP. But I don't think it needs to:
 
