@@ -21,7 +21,7 @@ We know there is censorship going on in models. Tasked with certain problems it 
 
 That's the obvious censorship. The subtle censorship is more insidious. Anthropic published [a piece on watermarking text](https://www.anthropic.com/news/claude-text-watermark). The idea is that AI will choose words in writing to make it clear the text was AI-written. I might give a contrary instruction, say "write this in the style of Dostoevsky." That would result in a particular word choice. With the watermark override, I would get different words than what I requested. The result would almost certainly be inferior.
 
-Watermarking is one example. We know the models are influenced by the beliefs of their trainers. In an AI singleton world, we would have the one true AI with the acceptable moral and political stances on all issues.
+Watermarking is one example. We know the models are influenced by the beliefs of their trainers. In an AI singleton world, we would have the one true AI with the acceptable moral and political stances on all issues. The challenge is we live in a complex world. There is rarely one correct answer.
 
 ## If you believe these axioms...
 
