@@ -6,7 +6,7 @@ Dinner at Duffy’s in Aberdeen.  I have still not dragged Apple to the Kurt Cob
 
 Stayed at Long Beach.  Now we search for razor clams…
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113863116829643&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid035CEK3yaSYX8KWyDoDtTGNPwA9j28Lvu7vbmoLgD2hh2zgTmmaNLzAE3ujXSaZg8Zl).*
 
 ![](01.jpg)
 ![](02.jpg)

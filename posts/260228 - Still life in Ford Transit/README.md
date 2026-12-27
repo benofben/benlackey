@@ -4,6 +4,6 @@
 
 Still life in Ford Transit.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113863515430843&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0SPPg2DH6NKjEPgRjzmBhLXq476qXMfiPkPzC66FMZPXtjTBaSxg2kYgE46z38wSwl).*
 
 ![](01.jpg)

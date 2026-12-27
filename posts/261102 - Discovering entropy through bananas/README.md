@@ -4,7 +4,7 @@
 
 Discovering entropy through bananas.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115131045949523&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02RHinNqNKhGoAdhQmN1NWisvy5v1fmNCFwsfZit57EBRwDWYhFAU8XXcyg4oJfK4Xl).*
 
 ![](01.jpg)
 ![](02.jpg)

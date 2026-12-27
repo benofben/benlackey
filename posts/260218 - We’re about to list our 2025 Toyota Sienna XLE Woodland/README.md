@@ -10,7 +10,7 @@ We also have two Chicco Fit 360 seats that could go with it.
 
 Happy to figure out a price that’s a win/win.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113814652382783&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02YGLy6xJR9F7tHfJQW7hFCEkf1PzQsdLxyLxfv36XNhjPkeKEBcGF1Hs7n4MYacVdl).*
 
 ![](01.jpg)
 ![](02.jpg)

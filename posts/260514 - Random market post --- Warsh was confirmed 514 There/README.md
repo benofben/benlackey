@@ -14,6 +14,6 @@ My prediction -- I think that will happen again.  Caveat I don't see how the val
 
 I'd like to spend time cherry picking individual stocks with good fundamentals.  However these days I have enough commitments that spending hours every evening doing that isn't really in the cards (cards... har de har).
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114223439954213&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid05LyAcdkjgFXG84zbD7DHSxuorLCM6kDqjNgMEvwirNaQwHMiBH8boXz9KSmcUCFJl).*
 
 ![](01.jpg)

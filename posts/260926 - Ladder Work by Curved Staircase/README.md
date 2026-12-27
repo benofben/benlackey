@@ -2,7 +2,7 @@
 
 # Ladder Work by Curved Staircase
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114881096505213&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02JLdKt2HGvaqfqMZT7j6QxAqvwpncYYGuC8sEBehyZW4cAvJQ8VvuF9Uopcfoypw9l).*
 
 ![](01.jpg)
 ![](02.jpg)

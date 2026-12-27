@@ -2,7 +2,7 @@
 
 # Kitchen Counter Meal Prep
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114628989724223&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0QJH4VTH2oeYZo8pLxt9r3is8sbuTJKf9LnH78W6Mim1iazoFqzievLcC188t7V4Ml).*
 
 ![](01.jpg)
 ![](02.jpg)

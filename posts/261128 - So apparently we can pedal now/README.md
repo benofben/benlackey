@@ -6,7 +6,7 @@ So apparently we can pedal now.  Next up figure it out without the training whee
 
 <video controls preload="metadata" src="video-01.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115331728006073&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02xGkTFExeZDNtRrU8utKaBHMDRwZEEjUYJ5nwDkhJtPrLUnQNkbbzrm9ubBtH4RZl).*
 
 ![](01.jpg)
 ![](02.jpg)

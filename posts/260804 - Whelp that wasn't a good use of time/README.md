@@ -4,6 +4,6 @@
 
 Whelp that wasn't a good use of time.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114619558514443&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid09oUBiMDH8MEsvy6SEwEqMdPQNvrsKx1Jbsi9sEXfzLS7w1dRqwQ75MdagWkQjG3El).*
 
 ![](01.jpg)

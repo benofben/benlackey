@@ -4,7 +4,7 @@
 
 Confit duck
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114629127518083&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02DNK3qk9ABvdkjALpsqvrghyEkZof8rnSDBru4LemMh1i5C7V8URiB8zvN3ieKBzol).*
 
 ![](01.jpg)
 ![](02.jpg)

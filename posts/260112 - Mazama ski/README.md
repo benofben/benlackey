@@ -4,7 +4,7 @@
 
 Mazama ski...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113630827214893&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02sAbWG6h2H7HsTYmGwJwtitHcw38VJK8NSZoE2WiCM4QzCE3iwQFxoxPXUSzK6xeyl).*
 
 ![](01.jpg)
 ![](02.jpg)

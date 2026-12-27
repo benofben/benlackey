@@ -6,7 +6,7 @@ Chalkboard, now with chalk ledge. It’s from NY Blackboard Company.  They appar
 
 <video controls preload="metadata" src="video-01.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115525430454813&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0372GokmRbzPCq2nUu9M8EcCxwmnicP5ySrk1DSFTdDtiRtkgEAg4tRWikwziMtvwBl).*
 
 ![](01.jpg)
 ![](02.jpg)

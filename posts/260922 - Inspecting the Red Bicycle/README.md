@@ -2,7 +2,7 @@
 
 # Inspecting the Red Bicycle
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114857583974513&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid05xa5yUAAV9L4jembUQySGnRYM5fK2M38a4HymTtMSfFnsPpSCHQGBX3RVrndzkD9l).*
 
 ![](01.jpg)
 ![](02.jpg)

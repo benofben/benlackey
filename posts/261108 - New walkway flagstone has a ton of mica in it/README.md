@@ -4,6 +4,6 @@
 
 New walkway flagstone has a ton of mica in it.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115173048640793&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0rfL2aExgkL2HPzqTF2HFWTJZkHCBgF2HWvJHQqABuBGUNLQq5VkxYLwrU4fmf131l).*
 
 ![](01.jpg)

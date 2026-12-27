@@ -4,6 +4,6 @@
 
 Modern dance
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114897685106523&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02E964nqakpTrR9D9yEqvFkZxz4GoVUfz9F9WMKjVYWtsywz7GbJcoVputit5J7h1Ql).*
 
 ![](01.jpg)

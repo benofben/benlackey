@@ -2,6 +2,6 @@
 
 # Siamese Cat Loafing Indoors
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114831515326293&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0226zaitkB885cAVaU1zS2W2aqm7mKw32iirt58Hg4xLxQQihxGRKcHaECx1nCcj7l).*
 
 ![](01.jpg)

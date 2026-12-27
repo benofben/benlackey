@@ -4,6 +4,6 @@
 
 Off to preschool. First day.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114820441503323&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0eya3TFSFSs47qVDunfD5UZmeVyH7mFFYc6px92S1fTnJJ2izUdqRuDpai547xrx9l).*
 
 ![](01.jpg)

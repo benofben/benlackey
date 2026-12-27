@@ -6,7 +6,7 @@ Razor clam success on Long Beach.  19 total between me and Apple.  A limit is 15
 
 <video controls preload="metadata" src="video-01.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113866091683013&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02APehdKuUSKCTCsDw63n4982MrL1eJSyZkdibHEmcSbsocD8ed8CW96j5vGacsZnkl).*
 
 ![](01.jpg)
 ![](02.jpg)

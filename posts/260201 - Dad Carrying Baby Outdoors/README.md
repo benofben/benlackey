@@ -2,6 +2,6 @@
 
 # Dad Carrying Baby Outdoors
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113729999557723&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid07uiJZS4gGwZHEQC6Bk8KzaBFuVLfq4EcqdgEAcpCnH8SKA1NE5duSdq1fCYLmdPSl).*
 
 ![](01.jpg)

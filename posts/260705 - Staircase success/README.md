@@ -4,7 +4,7 @@
 
 Staircase success
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114475560213193&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0WBRhC6Vobph4oxu3qGkG9y1owPTHscMmJAGpxK1XKs2EXaG3tW1gti1CgdoS1ujl).*
 
 ![](01.jpg)
 ![](02.jpg)

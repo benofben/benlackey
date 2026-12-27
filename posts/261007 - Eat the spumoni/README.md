@@ -4,7 +4,7 @@
 
 Eat the spumoni.  Take the cannoli.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114941646826883&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02p6uosbNofNpKxckLPgWW39YoWkRL9h5SRySBkBR2fBEXWiDgqNk3FSSvGvgLVBkRl).*
 
 ![](01.jpg)
 ![](02.jpg)

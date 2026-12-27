@@ -4,7 +4,7 @@
 
 Fort St John to Prince George
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114434830216433&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid035H2zTf9RZ374XMHeQ7tXsxkvjaXyT5AvQ9y9zo5JUTNxoXFW1HKnmsgG9mZ8HDaYl).*
 
 ![](01.jpg)
 ![](02.jpg)

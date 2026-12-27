@@ -4,6 +4,6 @@
 
 As long as I'm railing against Parks Tacoma politicizing tax dollar paid flyers, I should be clear this rot is happening on both sides of the aisle.  Your tax return now includes an ad for Trump ---
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113984360880593&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02MhgBZzEkzWgmgqYj12G41zDhjFVsBhgFBVuXhy82azmw4gk3MYX7Fk8uAxoWztkWl).*
 
 ![](01.jpg)

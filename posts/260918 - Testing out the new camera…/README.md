@@ -4,6 +4,6 @@
 
 Testing out the new camera…
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114836838892823&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02pK2svrWgsPsLYfa1KQTW3WxvqNXVvRebaSxkbcv97xn9G2g4YToHfhJQDwFLEcSpl).*
 
 ![](01.jpg)

@@ -4,7 +4,7 @@
 
 Razor clam lunch
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113869165388283&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0VTqkxc9wASKd2KJCYfP3oYmFdTTdjXVhSGmfrbLYgarXYsR684y7jVEfUR9Rjk2wl).*
 
 ![](01.jpg)
 ![](02.jpg)

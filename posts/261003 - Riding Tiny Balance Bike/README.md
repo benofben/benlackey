@@ -2,7 +2,7 @@
 
 # Riding Tiny Balance Bike
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114917655795103&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0k3nNAULCKBTep1oLhzazBiHGUVz41pyRUtHYKc9ydXxXg2bAErmpx4fCFaUL8V7Cl).*
 
 ![](01.jpg)
 ![](02.jpg)

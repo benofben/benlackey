@@ -4,7 +4,7 @@
 
 Panic stair crawling and off to Alaska…
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114360708791363&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02e2radj46jt1WtCAzuP5DMhxhMu7fGH932hNZK2wMbafogosvAi4aRHHGKXn7Kaydl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -2,7 +2,7 @@
 
 # Baby Carrier Ice Cream Stroll
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114264968820033&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02vF9u9TgYAMEdt3fLMgmyUpCbeGcQCmsta1KmSNV4dDf5aBops5kQkTofLEMED4s9l).*
 
 ![](01.jpg)
 ![](02.jpg)

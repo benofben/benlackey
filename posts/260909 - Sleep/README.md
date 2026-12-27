@@ -4,6 +4,6 @@
 
 Sleep
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114794300939223&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid036qMN3GK3KD2BtphYgMiPheuVmA7tgitzJqQYZgXeLCLEDJu3vG8R2WHfrvpcm1wvl).*
 
 ![](01.jpg)

@@ -20,3 +20,5 @@ https://www.outsideonline.com/outdoor-adventure/hiking-and-backpacking/you-may-h
 I'm really excited about the changes in the park system.  They seem to be shifting parks back to serving the public.
 
 I'm quite looking forward to being able to drive the Road to the Sun again this summer in our own big red bus!
+
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02rgJx7cDPqE4835gFR8EhxXALt3PCDch9EEtdGqw1SfGcWef2Qv36pgDAvxA8yCFQl).*

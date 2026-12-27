@@ -2,6 +2,6 @@
 
 # Mom and Toddler Clinking Cups
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113887507470603&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0ZJXAVr4Q7Fo9QETwaPrjxKWHUxwSm9kGDDyvJkTBb95vMP1QQW5G8d5F5ENuJjp7l).*
 
 ![](01.jpg)

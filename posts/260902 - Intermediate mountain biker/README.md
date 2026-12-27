@@ -6,7 +6,7 @@ Intermediate mountain biker.
 
 <video controls preload="metadata" src="video-01.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114761678839173&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02p3rRigc1pzBGr3Ar3iKFXypvLJQaSmzZKV6VYjMuXNNkG8wqgGK7uHR7QbKMQPyul).*
 
 ![](01.jpg)
 ![](02.jpg)

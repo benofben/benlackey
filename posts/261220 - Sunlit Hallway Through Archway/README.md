@@ -2,7 +2,7 @@
 
 # Sunlit Hallway Through Archway
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115500299247953&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0286rMa7ndNsY8uhQRXqqCrzNHXP6xvYNToNoP2MLT4VtuqnyyqT61PHLhXZEN3Wgul).*
 
 ![](01.jpg)
 ![](02.jpg)

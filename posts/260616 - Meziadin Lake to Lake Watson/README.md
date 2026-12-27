@@ -4,7 +4,7 @@
 
 Meziadin Lake to Lake Watson
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114382414118713&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0m8UATZujMnsybH18uE4Vm8RPZXFNgKfVpk3eJVvhwDgFjY6daFwc6VqoQHtdXaZYl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -2,6 +2,6 @@
 
 # Curled Up Siamese Cat
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113978284143423&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0k4mNcJ8AfmmWEZrRT3BJfUpyhp76ujN9Z4PQ8aPYRmqAWp6NSEjdPX2Tym5UHbjAl).*
 
 ![](01.jpg)

@@ -20,6 +20,6 @@
 
 ![](16.jpg)
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112614222568753&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02187qTo6kzzxoji9aj29NiQc5u8828raJE7g1SDQuqtjShSAjEEevvEzQoySZDxDVl).*
 
 ![](17.jpg)

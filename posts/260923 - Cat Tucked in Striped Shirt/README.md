@@ -2,7 +2,7 @@
 
 # Cat Tucked in Striped Shirt
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10106448399312983&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02HPasWeFmBmPK8iabHcjuHXueoEdfCzrbKDEpFbZh8tm46zFDxbm7hW4A5YdAYhJNl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -6,7 +6,7 @@ Tok to Anchorage
 
 <video controls preload="metadata" src="video-01.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114398930190373&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02vqZCAY4eSWFZ2e3canMwAf7dMYh6MU7JjbJCYgcUE5gPUjoueGNWNUYHqBWig6xyl).*
 
 ![](01.jpg)
 ![](02.jpg)

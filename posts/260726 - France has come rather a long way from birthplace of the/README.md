@@ -20,6 +20,6 @@ https://www.bbc.com/news/articles/cvgdyjeqz8lo
 
 It’s not an accident that the 1st amendment is first.  It’s one of our most fundamental rights.  It’s something that we should protect.  We should not chip away with age exceptions, hate speech exceptions and so on.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114575222219733&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0rcveiYiYUxRcSHLAL4bu3N1EBuF7SSFsxDE1UXGdQ7FVEm9MaJxD3wNJnKK4RTiml).*
 
 ![](01.jpg)

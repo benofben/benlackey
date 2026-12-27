@@ -2,6 +2,6 @@
 
 # Two Cats by Garden Doors
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113904323481183&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02osv1tEvXM5tn1kznEbivBRGgZh8zdmKEEk9LbUVYht8GUsH5uxF6P3QJsip3Wxhjl).*
 
 ![](01.jpg)

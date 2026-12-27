@@ -4,7 +4,7 @@
 
 Lac la hache in British Columbia
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114365616396483&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0Uet4MTcqxoRJsvxSutU18weW77kAjbHCJnCjLQB3yGp5q3Y3njXUbQSttZCHJ8UMl).*
 
 ![](01.jpg)
 ![](02.jpg)

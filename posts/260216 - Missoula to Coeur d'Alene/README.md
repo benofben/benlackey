@@ -14,7 +14,7 @@ In Coeur d'Alene we stopped at a Diners, Drive Ins and Dives suggestion Apple fo
 
 <video controls preload="metadata" src="video-02.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113806400280063&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0iP2FZfzmwH3JeGExCfyjmDE2HP7t8H3ig3iQNomGFV2eeguYqEZU3x5LG6kYQsE7l).*
 
 ![](01.jpg)
 ![](02.jpg)

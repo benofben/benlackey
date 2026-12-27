@@ -4,7 +4,7 @@
 
 Whitehorse to Pine Lake
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114390314326633&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02vMVJnT6Zr7S96tCRSVhEvVK6prABF6pvDjvoX3MgVn6LPZvGuhWeTfon9Mc9sb7el).*
 
 ![](01.jpg)
 ![](02.jpg)

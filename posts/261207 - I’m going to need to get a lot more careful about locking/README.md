@@ -4,6 +4,6 @@
 
 I’m going to need to get a lot more careful about locking my computer….
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115402783585123&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0uFVXvuioFnQ6LRVjxXhYsgTqFwjxezMUaPXsdWMM78NG6LYwwk8TnVAUMHqcawAHl).*
 
 ![](01.jpg)

@@ -4,6 +4,6 @@
 
 Snow in the Olympics from our bedroom window.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115423715786823&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02bdwUGhPg1uT6YVpmgXfKWmuKpQPvzrxhgVmk2kFZfsDgBrLWcTvatFoR8GdeX8mtl).*
 
 ![](01.jpg)

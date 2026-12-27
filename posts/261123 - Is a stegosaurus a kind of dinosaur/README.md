@@ -9,3 +9,5 @@ Yes!
 Are you a kind of dinosaur?
 
 Yes!
+
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02BDA59VDSH12ksrtXsDgXcVTMXfAozQrAiGn7ZJVvUvL53FrU8ixwmqTBvPW86LrYl).*

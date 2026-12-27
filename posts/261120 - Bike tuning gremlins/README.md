@@ -4,7 +4,7 @@
 
 Bike tuning gremlins.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115261182943943&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02r5FhfnaqfRkSzefxLqzxwN1vPzWLAor1USFk8mySf29ocbmDi21Qtkrt6aRE77yAl).*
 
 ![](01.jpg)
 ![](02.jpg)

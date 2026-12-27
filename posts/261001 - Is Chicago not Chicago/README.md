@@ -4,7 +4,7 @@
 
 Is Chicago not Chicago?
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114907693374873&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid023ZewaTEgAgtrLndFPLeGiY5XMWzkNyB2UTLwz4s9agiwGvomKmWDQ8XA1GwBxo5vl).*
 
 ![](01.jpg)
 ![](02.jpg)

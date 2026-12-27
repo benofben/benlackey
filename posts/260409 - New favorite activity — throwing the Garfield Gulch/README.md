@@ -4,6 +4,6 @@
 
 New favorite activity — throwing the Garfield Gulch reclaimed soccer ball down the stairs…
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114062748411353&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02BxQSAyjHkYCPFxMgEUc6cDxLZ8UhMnGkDkvU6gvPz5UMJMA1cxmpC7eNT1RvxWUGl).*
 
 ![](01.jpg)

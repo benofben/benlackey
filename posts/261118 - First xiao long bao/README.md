@@ -4,7 +4,7 @@
 
 First xiao long bao
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115241068204043&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0oshS2HxEkygch675d11kbcbGcYuGDruhebuH8dCBLm3BgH57yWkAfRbwpmJSxkZql).*
 
 ![](01.jpg)
 ![](02.jpg)

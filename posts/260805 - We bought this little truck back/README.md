@@ -4,6 +4,6 @@
 
 We bought this little truck back.  I really like it. 262k miles.  Getting a detail on Saturday!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114622851475323&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02kd6D1pzCCATZZJAENQQhHzBJTmhgdDxHa8yok2NigU5wh5ifLm16b7k7TyrAh5f4l).*
 
 ![](01.jpg)

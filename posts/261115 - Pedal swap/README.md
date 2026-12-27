@@ -4,7 +4,7 @@
 
 Pedal swap
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115217873536343&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid023m84Cy87VCW15DQJjqL8KYb9652KgUTu8Tz6nig5BdcLK5FT61werU7xSuHpCDWvl).*
 
 ![](01.jpg)
 ![](02.jpg)

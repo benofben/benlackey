@@ -4,6 +4,6 @@
 
 I think about it every day.  More often than the Roman Empire even.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113864082449533&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02GUHnhjwk9971BjeP9HbiVRtMq5XxydmPzy2uz8sVUwFu5CnxXMgkmXyzQQMtvqhnl).*
 
 ![](01.jpg)

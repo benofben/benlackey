@@ -4,7 +4,7 @@
 
 Stressing out the observing adults…
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115118779855873&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid09s5BuoUjvSfE5PwTG2DSwogTU3nMu4CjF8bVrQrdHNyi34vh2hxcx2fv4ndMuzejl).*
 
 ![](01.jpg)
 ![](02.jpg)

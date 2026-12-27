@@ -4,7 +4,7 @@
 
 A bit of the old December grilling.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115379996485653&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02TXMVCdsuWVUDjaGdcsdQzwbtSQjqSP3Tw7AGoV6QB7XstuGeK3uUWSALKHykmGLxl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -2,7 +2,7 @@
 
 # Toddlers Riding Balance Bikes
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115491364782693&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02pYgenBrWvDY1NBy4bGrj7r7b5KkYa9acKfQX4jBk8PQm6jxPG8ASonAvFyAFS14ul).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -11,3 +11,5 @@ I have a slightly different hypothesis than real estate cartels --- rapidly incr
 Couple that with lack of law enforcement and little investment in infrastructure and it's no wonder downtown, Stadium and even 6th are suffering vacancy.
 
 I would also be remiss in not mentioning the infamous grease trap fixation of Tacoma inspections, something that seems to have at least hobbled and maybe killed more than a few restaurants.
+
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02W39boxow3TcZzmJTbnCC6p7DCAqw8uAbcsUMkDa25z1cLy6X9ShPWo2VakKVXvJXl).*

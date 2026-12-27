@@ -4,7 +4,7 @@
 
 Who wore it better?
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114027181637453&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid05vPQKR4fv6CGAgqa7EzkFuaYDGWbLnLKFBL9dbRdh8ZndKQyaxS9rp4Z6jECAUfwl).*
 
 ![](01.jpg)
 ![](02.jpg)

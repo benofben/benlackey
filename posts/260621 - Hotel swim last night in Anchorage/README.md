@@ -4,7 +4,7 @@
 
 Hotel swim last night in Anchorage.  Brunch on Wasila this morning.  Drive to and camp at Denali National Park.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114407863497953&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02tuwewQiyeH6RJaJ7VaqBPpDuXLR6XkFfGgzTxHz8t5YvMysaC6jcoRrCX2w6DFyil).*
 
 ![](01.jpg)
 ![](02.jpg)

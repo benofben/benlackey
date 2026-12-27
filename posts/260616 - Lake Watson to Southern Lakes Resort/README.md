@@ -4,7 +4,7 @@
 
 Lake Watson to Southern Lakes Resort. One of the best places I’ve been in a while…
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114382423310293&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02LDWWY5kaWQFnxZNoBFXFDfMUaEnqxKQogtES1uDsnA1ydoL5bSu27RXMnsvzc5Mhl).*
 
 ![](01.jpg)
 ![](02.jpg)

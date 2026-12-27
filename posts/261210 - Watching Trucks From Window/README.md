@@ -2,6 +2,6 @@
 
 # Watching Trucks From Window
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115423800996063&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02Tjate6mZeRfdr4F5wRwV1aRFyCNJT5z2rpsPEn2YfU52wyn6mvJq2tLa3vpCaH7hl).*
 
 ![](01.jpg)

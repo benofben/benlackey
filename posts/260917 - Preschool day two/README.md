@@ -4,7 +4,7 @@
 
 Preschool day two
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114830496458113&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid031NXtXKpr7UVKicnGXRg5kpFYgcSeVDbjdU6VqgnGo3W1T12Hfeyw8AZSG571iLn5l).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,6 +4,6 @@
 
 Cat nap
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114826604168293&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0252HwFXA1esa5jiWHKH8E1vHCPNDYanqQ43iinr3zwPqp8jVqN2kFQivcKwk9F3QUl).*
 
 ![](01.jpg)

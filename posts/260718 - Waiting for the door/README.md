@@ -4,6 +4,6 @@
 
 Waiting for the door.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114537976280893&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02f863qqQWRivnwdwuhiEkMNoKA8wNvuKTdgcp8A3ARcxBYUBvUpmFm6cMzB7ZmVbPl).*
 
 ![](01.jpg)

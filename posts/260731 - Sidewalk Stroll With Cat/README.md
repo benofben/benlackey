@@ -2,7 +2,7 @@
 
 # Sidewalk Stroll With Cat
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114600601918613&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0crP5ee6UFDVHQNBSx3xQTsfcKDTx87cZdGvCU8PEhyVRTaHA9M2aBs6sK6eLk4xGl).*
 
 ![](01.jpg)
 ![](02.jpg)

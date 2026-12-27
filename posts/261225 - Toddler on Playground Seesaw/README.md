@@ -2,7 +2,7 @@
 
 # Toddler on Playground Seesaw
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115533100513953&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0WXyumvbhQXgNDm8G5fMpq9NJ9czVE3S2fXdyaL74kif5KLrdjkVcvsxKivVzx4z3l).*
 
 ![](01.jpg)
 ![](02.jpg)

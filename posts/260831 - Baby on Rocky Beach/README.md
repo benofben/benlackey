@@ -2,7 +2,7 @@
 
 # Baby on Rocky Beach
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113000716910993&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02ceUctZZyTZXsSDXLFkMZYbf3HhrTDtMoHmzy17rdbbeR7b1JqvTzcRrfNNW6SquWl).*
 
 ![](01.jpg)
 ![](02.jpg)

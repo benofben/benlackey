@@ -39,3 +39,5 @@ Evening Routine
 6:00 PM: Mixed a strong cocktail, typically an Americano, a gin and tonic, or his signature martini.
 7:00 PM: Visited friends on the island or hosted dinner guests at his estate.
 11:00 PM: Retired to bed to read or rest before repeating the cycle the next day.
+
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0ehWwch8UpApCgWnojy7zRVNqipNYqZUgepHQtQL3pQF1rpdvJLn3TADaSDJsQitfl).*

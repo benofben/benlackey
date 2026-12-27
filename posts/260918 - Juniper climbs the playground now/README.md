@@ -4,7 +4,7 @@
 
 Juniper climbs the playground now.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114835650509353&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0nRH5gPuMHt3HPNarMCLgwtvk6gXUTceo7gvu7XLw1VwpqRTR7SGWKvNzTZ6sQkMJl).*
 
 ![](01.jpg)
 ![](02.jpg)

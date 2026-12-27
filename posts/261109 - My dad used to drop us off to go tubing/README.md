@@ -12,6 +12,6 @@ My dad saw the tube and came running up the path.  I know he was worried, but th
 
 Here’s a painting he commissioned of us tubing.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115178521777583&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0JNp51JGvvVNhfgWMQ7YBVdz1mscmbH2w7AtkVzjravf2XqMcXGNRZKwib4GErVpwl).*
 
 ![](01.jpg)

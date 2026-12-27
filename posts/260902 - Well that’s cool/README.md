@@ -4,7 +4,7 @@
 
 Well that’s cool.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114761493735123&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0ok41nsUuw4KyYdSud6MbQgVtSbZT7NdoGVTT5SKXTtG5NTkgwwhMSmieYVA1TQo7l).*
 
 ![](01.jpg)
 ![](02.jpg)

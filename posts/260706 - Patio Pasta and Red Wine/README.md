@@ -2,7 +2,7 @@
 
 # Patio Pasta and Red Wine
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114480258008773&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0qUrU7w6tpRJSUQ636vKeraCYitjCvzGgw4tFDHqRNzwDppHKDWaBMUpBv9Z8q9EXl).*
 
 ![](01.jpg)
 ![](02.jpg)

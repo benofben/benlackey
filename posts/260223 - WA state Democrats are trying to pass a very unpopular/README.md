@@ -15,3 +15,5 @@ https://en.wikipedia.org/wiki/Income_tax_in_the_United_States#Early_federal_inco
 All this is straight out of what I'm increasingly considering the textbook on such matters, "How Countries go Broke" by Ray Dalio.
 
 https://www.amazon.com/Principles-Investment-Economic-Ray-Dalio/dp/1501124064/
+
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid031CGVyWX8gjoA1quNWRTXCLxJhXWyJQjtfAwQNxg5aaXvS5akNVRJVMW3Ln3QTkLEl).*

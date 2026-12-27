@@ -4,7 +4,7 @@
 
 Busy sailing afternoon
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114925908037543&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0DQ4TSD7iUKgQ6NgCcSdboskK5SN79MS5WWuZXG2z4jYcgajnwugDGiFub4aSyzktl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,7 +4,7 @@
 
 Ethiopian food went reasonably well.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114768108713653&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02AzGfQoo8ZthqifPfKudzP39XocmLuuRn3cqQYYNEtbqX6bT5EwZyf1gS5pHDKfh9l).*
 
 ![](01.jpg)
 ![](02.jpg)

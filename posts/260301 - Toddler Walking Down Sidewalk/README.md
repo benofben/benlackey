@@ -2,6 +2,6 @@
 
 # Toddler Walking Down Sidewalk
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113868243710333&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0a64Vh89KQ2gGEmkzPG2urVy44sXGCtBcVEurz65t64GSnZznaSNJbTfKmqfR35zTl).*
 
 ![](01.jpg)

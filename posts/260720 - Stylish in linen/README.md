@@ -4,6 +4,6 @@
 
 Stylish in linen
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114547863207413&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0MSPS1bqNcQQzvwnt7pvPVwh3VFthSFht7nCF9tUeNzCz1EAL5ycwfaMNvoRWUFTrl).*
 
 ![](01.jpg)

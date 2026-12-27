@@ -4,6 +4,6 @@
 
 Kinda surprised this didn’t happen sooner….
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114666607702493&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02ZogLEjg4Ys43HqCUZdxTmxi16f6MeFTEFiTS3gPZahu3RbsrcCXgg5mAosXcP68yl).*
 
 ![](01.jpg)

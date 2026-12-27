@@ -4,7 +4,7 @@
 
 State fair
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114777465003573&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0QMzRWLwNNJrGwNkKJd4qQ4TrYmWmr7CwT8mS62R84CFM6bSwmP5q3RraPrENLpjSl).*
 
 ![](01.jpg)
 ![](02.jpg)

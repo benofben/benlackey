@@ -2,7 +2,7 @@
 
 # Toddler Reading on Bed
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114571275309373&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0nHxh2pLT6DrJDnqfDnKFCP6SHpDSY9CB5q2gKPQd4nsg6RJubXYpzz1CFfenNk7Hl).*
 
 ![](01.jpg)
 ![](02.jpg)

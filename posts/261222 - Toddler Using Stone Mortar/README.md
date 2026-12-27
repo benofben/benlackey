@@ -2,7 +2,7 @@
 
 # Toddler Using Stone Mortar
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115514283438523&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02izjUGitv5rV3Lx8JYXUsquGmH9znHewL6ZYk9SnXtDLitLTCjmCM28FM2e9E1K9zl).*
 
 ![](01.jpg)
 ![](02.jpg)

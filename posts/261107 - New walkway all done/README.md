@@ -4,6 +4,6 @@
 
 New walkway all done
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115164612476933&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0SHvzKKBTncVN7QPEby2UF7XoZwthzK4FFghXqw1FkXFZMvn2KU1nUhCFMZDGtLjdl).*
 
 ![](01.jpg)

@@ -4,7 +4,7 @@
 
 Ski swap
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115439172037373&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid034bq3U8qS7EQibC4kCZAtiHsCqyjNbgaidPJYuwjxJeWoi1d7Tgkbcu7pp2LM5xh3l).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,6 +4,6 @@
 
 New rug!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113866095056253&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02MkWr62DoHiijU2evDY8vzCpwBKmGptjG6KQjX7qWEVuszf1jAQqa9W4g4TzjoX2Bl).*
 
 ![](01.jpg)

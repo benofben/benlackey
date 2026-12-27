@@ -4,7 +4,7 @@
 
 All ready.  Beef 5 hours.  Pork 3.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114468854491513&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0dKuKYwvn2wQPqBf3sfeVALuRa6MVeVwN1PaREkU98spJRoRAgqE5EXnGpZMg2ikPl).*
 
 ![](01.jpg)
 ![](02.jpg)

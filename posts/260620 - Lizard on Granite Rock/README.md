@@ -2,7 +2,7 @@
 
 # Lizard on Granite Rock
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10112653953687273&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02iVgaSp8s8pPE8YiEnyD55pmucKyka861tfTYF57efs6RaGrzkPkDWxQC5HoYq51Pl).*
 
 ![](01.jpg)
 ![](02.jpg)

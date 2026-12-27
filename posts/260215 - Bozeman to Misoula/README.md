@@ -6,7 +6,7 @@ Bozeman to Misoula
 
 <video controls preload="metadata" src="video-01.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113800237610103&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02ZFgPe7tzhUk52JHVS8bGSh7Th5qVtzxArnsaLKpkoU9ooJefZEoe1FUgntDTHZEBl).*
 
 ![](01.jpg)
 ![](02.jpg)

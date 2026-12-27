@@ -2,6 +2,6 @@
 
 # Coffee and Laptop Work
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=669309571193&set=a.643288971683).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02gCLY3Mc3bZjjN1SkZi55JzmygHmyVyS2HdkPbAskqcx8qMcd9tHGHau6xviDbeD9l).*
 
 ![](01.jpg)

@@ -4,6 +4,6 @@
 
 Photo by Apple.  Juniper is one.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114887083317593&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid037zqtcWjm3YSaMYKMenrA7GBzqjGvVLLRgifgGouZ45kJqJ6Hx3xN8tY6ERZpnWcxl).*
 
 ![](01.jpg)

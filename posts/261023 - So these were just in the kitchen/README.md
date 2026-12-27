@@ -4,6 +4,6 @@
 
 So these were just in the kitchen.  Benefits of having a “classically trained” wife I suppose. Thank you ENSP.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115059763674773&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0c6NQNxwJ7QrpzTFon28ye5GtUaxSH7L2mQv38BGsch9fBd93nroMDFgWAzZ93PKfl).*
 
 ![](01.jpg)

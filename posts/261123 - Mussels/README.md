@@ -4,7 +4,7 @@
 
 Mussels
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115297175624323&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0CE8cmPJzsKJhjmhQcY4xxh2DQtzki4FfPNuPxBmAizAksNKXbiVswfUqGt6TsFa1l).*
 
 ![](01.jpg)
 ![](02.jpg)

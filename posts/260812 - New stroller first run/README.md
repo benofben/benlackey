@@ -4,7 +4,7 @@
 
 New stroller first run.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114657239167113&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0oYhFynzMPAcJxHhrvCi8uWjGDDPKjQUnG3rv5uECoMVAmgNhEb57q7x4qcxoEoBWl).*
 
 ![](01.jpg)
 ![](02.jpg)

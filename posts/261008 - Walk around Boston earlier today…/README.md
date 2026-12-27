@@ -4,7 +4,7 @@
 
 Walk around Boston earlier today….
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114947654223013&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02La3K4x17Cf2YvGD4SwPWqQb4gMaKjbN6zNTFsFxLS2ytAMZzpgSu7w5oRdEQbcF4l).*
 
 ![](01.jpg)
 ![](02.jpg)

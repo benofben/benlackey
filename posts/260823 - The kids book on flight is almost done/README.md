@@ -4,6 +4,6 @@
 
 The kids book on flight is almost done. 70 pages.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114713374925603&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0mp7UR8svMgJ6JFs9KGQisHkA9Vp3PEfcKsXKVeTr8US3CrVqUb8dDrCdBtsSPKHjl).*
 
 ![](01.jpg)

@@ -2,7 +2,7 @@
 
 # Toddler in Playground Swing
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115023529233883&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02Y6jXytF9cHyz9sg17L9Bouw2hNZH1AhhzJApLWGbsmaPFncXAdCphUBUFeLvAeNal).*
 
 ![](01.jpg)
 ![](02.jpg)

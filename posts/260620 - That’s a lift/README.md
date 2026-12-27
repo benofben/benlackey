@@ -4,6 +4,6 @@
 
 That’s a lift.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114403443036593&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0sR81eGyDBhXnRUPCPnzSkhhRodn2RorHN4HBZ3WxQjfxjXfkWrSTg9DY8F8EZRLkl).*
 
 ![](01.jpg)

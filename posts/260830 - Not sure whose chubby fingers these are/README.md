@@ -4,6 +4,6 @@
 
 Not sure whose chubby fingers these are.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114746924137713&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02uuH6uoxf3L99oTzRdv8kdYjoxegtHULjzof5VM7CanB7EadHGJWem3Eh6p6o5RQFl).*
 
 ![](01.jpg)

@@ -4,6 +4,6 @@
 
 The haute cuisine delight that is the Taco Burger has returned to Taco Time!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114650725650253&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0298b8XjzFMg2KZzRzjAxsytdYSQ3RRjXNPa1DzV1tM3L25b5e8woeL8hn25ss92Z6l).*
 
 ![](01.jpg)

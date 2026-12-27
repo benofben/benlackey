@@ -4,7 +4,7 @@
 
 New bike seat day.  Complete with helper gremlins.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115438119436793&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02jbgQmaQoAPQL6c2vVqksPJSvKC6dBBTpwTox7MzswLPDWbRh8jLDH7eydMsb234Ql).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,7 +4,7 @@
 
 Glass museum!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115247507574493&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0ztMkfVeFsDCkKVnjXBDE1j2WCfe6WaQgL9V2Xv6UipvHfmH1rJrMbzttbQTZTMuGl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -6,6 +6,6 @@ Extremely patient cat.
 
 <video controls preload="metadata" src="video-01.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115345338430673&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0QbRXbGmeZM2iny25TYYJRhdEkpaE6zc9xGSzi6pg2obopwA8mpfDoVeAnrqztUiyl).*
 
 ![](01.jpg)

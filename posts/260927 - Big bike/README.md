@@ -4,6 +4,6 @@
 
 Big bike. Little bike.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114886761472573&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid022a6pqeVSvDiNw4JiPomPf2yDuX2DmmdcHLy42JQST5S2FUBK5rvVyRCPztU5p9gJl).*
 
 ![](01.jpg)

@@ -2,7 +2,7 @@
 
 # Toddler Playing on Rug
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115320357996663&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02fiNz3UPjwAXSVUu1rBoozrDcKyA4kkT8ohtqWYBV18P3snE1PzUt7gHTwt1iz4iHl).*
 
 ![](01.jpg)
 ![](02.jpg)

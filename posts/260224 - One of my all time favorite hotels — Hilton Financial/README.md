@@ -6,7 +6,7 @@ One of my all time favorite hotels — Hilton Financial District SF… morning c
 
 <video controls preload="metadata" src="video-01.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113843666792673&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid037eRRTrF1HCBfUmnr6kCT2mMPrYf8q6yAkzTaQ3YZ5pg6XcfZ4zdgVg3YRi4EdZdjl).*
 
 ![](01.jpg)
 ![](02.jpg)

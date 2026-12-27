@@ -4,7 +4,7 @@
 
 Crystal Mountain
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115433754424313&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0wbEvkprfDaV8S5ipstQvh7PcFXnjCuksvQ2EA8aNSmJoKDia7XWNQovKE11omP2bl).*
 
 ![](01.jpg)
 ![](02.jpg)

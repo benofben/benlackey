@@ -4,7 +4,7 @@
 
 From a kids book about flight I'm working on...
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114705052718373&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02VrtDG9WDcbyHUhJmDDkeoQS1QuSMzMSViJ5M69KhWzuuVx3Fr2dnVnGLYJh6JZW2l).*
 
 ![](01.jpg)
 ![](02.jpg)

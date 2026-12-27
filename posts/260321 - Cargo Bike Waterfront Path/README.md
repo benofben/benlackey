@@ -2,7 +2,7 @@
 
 # Cargo Bike Waterfront Path
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113968718118813&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02A91wmQQmsaKZPcLCsPXdbUGnx1ongfaGkmXAx3RjffyqVE5qvvnsrC3iNwgfWbCEl).*
 
 ![](01.jpg)
 ![](02.jpg)

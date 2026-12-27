@@ -4,7 +4,7 @@
 
 Apple is in a boat. Meanwhile.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114817910774923&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid036u4j49yNsoqEeaQ18JozzBhWDLZ2onvTsdFyQmM6L4kimtU4SsYoZB7CE4rntzTAl).*
 
 ![](01.jpg)
 ![](02.jpg)

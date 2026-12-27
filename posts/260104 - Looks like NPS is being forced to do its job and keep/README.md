@@ -9,7 +9,7 @@ https://wideopenweb.github.io/feed/index.html?owner=benofben&repo=benlackey&post
 
 Olive will now be able to snowshoe at Paradise any day of the week!  Also, please enjoy this National Park pass we bought the other day.  That man knows how to troll!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113592466614843&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02heKXRCzjWmU6XxZfHSxckLXBa8R4PUgKSKPr62vaF6dCvDjvTkU7qQCsfZ4c359Ml).*
 
 ![](01.jpg)
 ![](02.jpg)

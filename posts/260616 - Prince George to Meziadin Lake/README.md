@@ -6,7 +6,7 @@ Prince George to Meziadin Lake.
 
 <video controls preload="metadata" src="video-01.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114382373360393&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0RCv9194QHC92pGFxxAmE7khWrfM5MiB8YUBCzsHxNw4jVcQJwv6pjMUadVHr4Tzpl).*
 
 ![](01.jpg)
 ![](02.jpg)

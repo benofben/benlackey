@@ -4,6 +4,6 @@
 
 His first work on a canvas.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114309136841963&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02VSXgtxCUb9x2HCvhzM4pV4U2a2nX8M1DuBPsyvPnRNVSmc6QfBMekrvfbodggKsql).*
 
 ![](01.jpg)

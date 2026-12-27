@@ -4,7 +4,7 @@
 
 Lots of biking…
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114178055749523&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0QXGq3a6DHDRKEPRYWNVckMWS67DQ9eoYev2GPtzngHBofk4CWCj1eCXu1bJHMQ52l).*
 
 ![](01.jpg)
 ![](02.jpg)

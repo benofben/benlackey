@@ -4,7 +4,7 @@
 
 Olive got an Opinel cooking knife.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114619471204413&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0i1wn7nyNbwf2echUWwmLC8AnLF14du4EFY1XpmSKjcTpRX1Lpydsr4jdvCkoHBHMl).*
 
 ![](01.jpg)
 ![](02.jpg)

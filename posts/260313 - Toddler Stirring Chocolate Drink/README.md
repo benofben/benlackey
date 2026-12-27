@@ -2,7 +2,7 @@
 
 # Toddler Stirring Chocolate Drink
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113931218413523&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0ZyqUJomGKab5bPMgry3xdHUWzN3RBQFrchkhC4Y1eMT2uz4VdLMnU8EGTZTBogzJl).*
 
 ![](01.jpg)
 ![](02.jpg)

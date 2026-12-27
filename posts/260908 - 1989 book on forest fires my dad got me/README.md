@@ -6,7 +6,7 @@
 
 It is different from the contemporary forest management regime of put out all fires and remove fire roads wherever possible.  It does seem like we’re reverting to sanity however.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114790392881003&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02YNgKsUSF9k2EqFtDasr4G3CUXZeKnJiqPTpmLCUgvSxwjtvSdvqY3XS2eEYGkNDxl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,6 +4,6 @@
 
 We have completed the very hard work of dining at Hanks, Parkway, Coles, Terry's Office Tavern, etc.  Free T shirts for all!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114521297375553&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02zRpVB2Lrqfs6SHs41MWPXjVrmLEz5h2kiZBW8ZrWYhDTvkPup1mhRrAK1dvgE4M8l).*
 
 ![](01.jpg)

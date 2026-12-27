@@ -4,7 +4,7 @@
 
 We did not put the duplo guy in the skeleton cats.  That was Olive…
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115341752980943&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0PHCGPoxxZNDuZviinqDz5Ne7VWGkqdPf6hDCUvYA7dR7XhDwSpvMGL5yU3XWzt6Zl).*
 
 ![](01.jpg)
 ![](02.jpg)

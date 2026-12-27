@@ -2,6 +2,6 @@
 
 # Toddler at Wooden Table
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113884963633473&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0EXuzherv7x6om51xyS52HmsUeDieYiWTWVyjmCyaKxNHZFctqXknYXWj8pHo9kdul).*
 
 ![](01.jpg)

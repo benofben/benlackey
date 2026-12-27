@@ -2,7 +2,7 @@
 
 # Baby Sitting on Backyard Lawn
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114155947120393&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid05wNQmEreGmrkZV218t92ucBWmcykhtt6afsHXLKfM3b9faPnyqxNeBYZBGjBdbZcl).*
 
 ![](01.jpg)
 ![](02.jpg)

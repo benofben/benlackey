@@ -4,7 +4,7 @@
 
 Measuring for laminator and butter practice....
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113765008075373&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0zgfyGaFGh6hGT6b8idBcti6WKWCxGQb2rNcDQJwEgXUrHPrXoDn7hHxcxdHb8oVpl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -19,3 +19,5 @@ Itâ€™s interesting it functions as a traditional IRA but the contributions arenâ
 This is part of a larger trend that includes "Freedom Fuel" and Mamdani's public grocery stores.  This populist trends are happening on both sides of the aisle.  It's been a generation or two since we privatized things, so now the pendulum is swinging back?
 
 <https://trumpaccount.com/us/en/support/articles/overview/#FAQforeveryone>
+
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0MwSMGkEXPzPzYn351pSMZoHAEo5nxVpe3t5Mf9XQy77GUAeighUn67phC7frAjk3l).*

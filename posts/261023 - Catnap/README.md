@@ -4,6 +4,6 @@
 
 Catnap.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115062630055523&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid034tKUqWAJTChEZ4CXQ7Hqmb2UECdcBXwJ64uh3epdtLKYMfxoZLe68QZx4oMZk3P4l).*
 
 ![](01.jpg)

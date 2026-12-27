@@ -4,6 +4,6 @@
 
 On the road again…
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114929353173463&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid05e7cHDcFb8D1BW2xLKEGoVs88khJ6segdHCzEgJQ4LXwLjhtbbqzXjqY2XhMgNZWl).*
 
 ![](01.jpg)

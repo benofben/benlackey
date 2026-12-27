@@ -4,6 +4,6 @@
 
 Oh no, another commie.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114626265703183&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02YtVZNoUibRTe3H8RLQ6EKVLFqapwH6vKwLs9qG2EQCYCU4CaoPVPSQ4edh7hdeLjl).*
 
 ![](01.jpg)

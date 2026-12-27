@@ -4,7 +4,7 @@
 
 Out in Chugach National Forest today. Staying in Anchorage again.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114402883098713&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02vEHE5qeLjZToc5wTLLxmM2bUwtnihcUmUu8RrT7wvpdry1cnQg6CNzxgj2fmY16Wl).*
 
 ![](01.jpg)
 ![](02.jpg)

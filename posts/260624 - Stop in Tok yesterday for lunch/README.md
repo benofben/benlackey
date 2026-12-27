@@ -6,7 +6,7 @@ Stop in Tok yesterday for lunch.  Lake Creek campground in the Yukon overnight.
 
 <video controls preload="metadata" src="video-01.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114420324990023&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0D4Hzam9cGzEKLF7PWqEJuaoNmLRieQdTKCwuG9VETZC4C8yMr88cPvXarRt9iUZhl).*
 
 ![](01.jpg)
 ![](02.jpg)

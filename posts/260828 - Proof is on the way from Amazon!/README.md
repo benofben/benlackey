@@ -4,6 +4,6 @@
 
 Proof is on the way from Amazon!
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114739089483423&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0294snx5y1daHhiTVQy1UbgrSvBADi4RBPndC7j1mstHQjXvzkzoFRJuVPiyJXgsZYl).*
 
 ![](01.jpg)

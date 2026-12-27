@@ -8,7 +8,7 @@ Denali to Fairbanks.  Moose sighting. Yet more crab. Driving back to the Yukon t
 
 <video controls preload="metadata" src="video-02.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114415732752903&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02Mf48wtV4sUwfN5d6DntrrSVFM33tWbFBEyFsHzRR4wFewTELzDZg5rqxbSqek7Hfl).*
 
 ![](01.jpg)
 ![](02.jpg)

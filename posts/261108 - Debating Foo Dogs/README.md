@@ -8,7 +8,7 @@ For some reason Gemini insists on making them a bit larger than they would be.  
 
 I could totally see the kids riding them.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115173186893733&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0dDgGjPud7pypbq1y5xiqarGQnygZrjNPDNPmh1Q8bXggCoEe5CmXCg3S8nhbN2Pzl).*
 
 ![](01.jpg)
 ![](02.jpg)

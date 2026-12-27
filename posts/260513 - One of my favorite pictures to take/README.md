@@ -4,6 +4,6 @@
 
 One of my favorite pictures to take.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10105106979029983&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0ASbnS2BYw3eoVo8U1EG7Tycam5ezC9moRiT79BcphjhBhBr6cVTuPfxjuxQ5gn5Ml).*
 
 ![](01.jpg)

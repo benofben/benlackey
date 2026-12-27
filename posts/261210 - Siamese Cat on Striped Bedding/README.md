@@ -2,6 +2,6 @@
 
 # Siamese Cat on Striped Bedding
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115427444614223&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0pKMxyvKGvgQBh2G8EEaDf5ej19atuuhf5yK3A3TwciydXcoFvcG57BMMM4YPHFcWl).*
 
 ![](01.jpg)

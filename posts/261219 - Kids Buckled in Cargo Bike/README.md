@@ -2,7 +2,7 @@
 
 # Kids Buckled in Cargo Bike
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115490675369283&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02HkLPgPJ3R1o26DTshTzpXoszCmro2gvvPPjv4pohMToPKomJJmRFydKqfogi7esVl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -2,7 +2,7 @@
 
 # Toddler at the Chessboard
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115208221035033&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02dt1VC5HFhi4GSYf9wJQdfKCeqqoFzLkt7ZT8JHPDBYVndzpmaXQrxyahNUDqyygGl).*
 
 ![](01.jpg)
 ![](02.jpg)

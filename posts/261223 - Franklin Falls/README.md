@@ -4,7 +4,7 @@
 
 Franklin Falls
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115521125801373&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0339JPBGfsYqdtYjXwY5FqhKMzs56PCWYRi7GKNpqz4YHmLVNJCst6L3UUsJbenXFKl).*
 
 ![](01.jpg)
 ![](02.jpg)

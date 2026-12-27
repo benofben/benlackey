@@ -2,7 +2,7 @@
 
 # Baby With Plush Capybara
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115067408269943&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02RtEPLss74WC4FQ1SgngYv6hPERbLNUo9L1SNNkXS3p9UFhCxPLJahNBiGfSe6YCLl).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -4,7 +4,7 @@
 
 Doing the rounds —- Javier’s in Dallas
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114289060275563&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid08RkEGQFoR53uFrfaZRKPmYriuNxpvjd8MY2UFQhU6vwu6doA9ipjJfpTSSK5DJnPl).*
 
 ![](01.jpg)
 ![](02.jpg)

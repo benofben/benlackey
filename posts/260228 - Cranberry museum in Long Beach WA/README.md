@@ -4,7 +4,7 @@
 
 Cranberry museum in Long Beach WA
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10113866084327753&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid022uYLQxUS1CwukfJSJVra9sAz29Cbu1CHeVbWDYEYAfEQsE5VjXb1rRzQxqNn5pk9l).*
 
 ![](01.jpg)
 ![](02.jpg)

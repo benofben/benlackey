@@ -4,7 +4,7 @@
 
 Today in "remodeling with Gemini" we're considering rose bushes out front.
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114580971083963&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02nBJGeU38sKfuXBi6fdYuDUxirxJGBj4yYcxZYtuHPaWx7oT4xF1MN87d4mtsMbmRl).*
 
 ![](01.jpg)
 ![](02.jpg)

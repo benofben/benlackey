@@ -2,6 +2,6 @@
 
 # Siamese Cat Watching Outside
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114912570461153&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0313RQXrkHeX7WSi2cdgscdaQ6ULhVyyXNkLWBxN3vjCTYPHYrh9MGWgxNsxRNWy46l).*
 
 ![](01.jpg)

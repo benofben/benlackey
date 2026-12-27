@@ -6,7 +6,7 @@ Chambers Bay
 
 <video controls preload="metadata" src="video-01.mp4"></video>
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114766871917203&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0gwobsEtWX3yprXmMwxQzMJVdLJ5k3DJfiKNk96ANi9GfLFt95W986QWsszykU93Jl).*
 
 ![](01.jpg)
 ![](02.jpg)

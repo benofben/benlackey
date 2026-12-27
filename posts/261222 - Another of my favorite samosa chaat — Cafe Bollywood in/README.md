@@ -4,6 +4,6 @@
 
 Another of my favorite samosa chaat — Cafe Bollywood in Bellevue
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10115511796128113&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0FQ3MySeNQBUXZRXsyfvr3GQRH4q7neVAtfbWqCMW3QCZs7feLVfCqovAVv7fW8SDl).*
 
 ![](01.jpg)

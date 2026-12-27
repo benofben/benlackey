@@ -4,7 +4,7 @@
 
 Farmers market and point defiance loop
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114670749996303&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0hAoNRMhgznagKdnsextZ64cMVLmxeKw86zPFXTh9AnVpNPfMQU6sS3N9o2cLzhK3l).*
 
 ![](01.jpg)
 ![](02.jpg)

@@ -2,7 +2,7 @@
 
 # Waterfront Patio Lunch
 
-*Originally posted on [Facebook](https://www.facebook.com/photo/?fbid=10114246026271053&set=a.720243299593).*
+*Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0342jm3VWcyHtte3bzfvafLUMWVxQ4auU7cgUibVmzxiXZLt7ux7cwrb9Sc3e5hqQol).*
 
 ![](01.jpg)
 ![](02.jpg)
