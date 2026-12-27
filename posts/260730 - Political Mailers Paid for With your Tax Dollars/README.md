@@ -41,8 +41,3 @@ The tax payers would appreciate it if you take action here.
 \-Ben Lackey
 
 *Originally posted on [r/TacomaPolitics](https://www.reddit.com/r/TacomaPolitics/comments/1vb0fr7/political_mailers_paid_for_with_your_tax_dollars/).*
-
-![](01.jpg)
-![](02.jpg)
-![](03.jpg)
-![](04.jpg)

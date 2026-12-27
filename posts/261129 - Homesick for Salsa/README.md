@@ -20,5 +20,3 @@ It turns out you can mail order the stuff.  I did that a few years back and just
 See here: [https://silverstatefoods.com/products/original-salsa](https://silverstatefoods.com/products/original-salsa)
 
 *Originally posted on [r/boulder](https://www.reddit.com/r/boulder/comments/1y8x7jp/homesick_for_salsa/).*
-
-![](01.jpg)

@@ -23,5 +23,3 @@ Thanks,
 Ben
 
 *Originally posted on [r/TacomaPolitics](https://www.reddit.com/r/TacomaPolitics/comments/1vlrqrj/a_note_to_the_mayor_on_streets/).*
-
-![](01.jpg)

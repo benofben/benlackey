@@ -50,5 +50,3 @@ The local housing market remains competitive.  That is because Tacoma functions 
 Given our open hostility to business, it is difficult to see things changing.  And, so long as the broader Puget Sound economy remains healthy, it is hard to imagine housing prices dropping.  That is because supply will remain restricted so long as we discourage investment and the building it would bring.
 
 *Originally posted on [r/TacomaPolitics](https://www.reddit.com/r/TacomaPolitics/comments/1y0fg52/what_is_the_impact_of_the_xitco_sales/).*
-
-![](01.jpg)

@@ -19,5 +19,3 @@ One fix in this would be electing people who actually pass the laws the citizens
 Representatives passing laws is how this republic of ours was designed to work.  The workaround seems to be a malfunctioning attempt at direct democracy.
 
 *Originally posted on [r/TacomaPolitics](https://www.reddit.com/r/TacomaPolitics/comments/1yd22ik/on_ballot_measures/).*
-
-![](01.jpg)

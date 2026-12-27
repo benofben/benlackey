@@ -19,5 +19,3 @@ We’re underfunding basic services.  Roads and sidewalks are damaged.  Animal
 I want to reopen the entire Bayside Trails system.  The trails run along Schuster Parkway providing views of Commencement Bay.   Instead of maintaining the existing trail, there’s currently a plan to spend $49 million on a new trail.
 
 *Originally posted on [r/radiofreetacoma](https://www.reddit.com/r/radiofreetacoma/comments/1kmqlam/running_for_district_2_city_council/).*
-
-![](01.jpg)

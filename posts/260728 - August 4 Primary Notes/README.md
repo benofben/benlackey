@@ -109,5 +109,3 @@ I'm a strong no on this.  It will not fix out streets.  Instead it will create a
 Detail -- [https://www.reddit.com/r/TacomaPolitics/comments/1uwaz46/a\_socratic\_dialogue\_on\_the\_road\_measure/](https://www.reddit.com/r/TacomaPolitics/comments/1uwaz46/a_socratic_dialogue_on_the_road_measure/)
 
 *Originally posted on [r/TacomaPolitics](https://www.reddit.com/r/TacomaPolitics/comments/1v958m1/august_4_primary_notes/).*
-
-![](01.jpg)

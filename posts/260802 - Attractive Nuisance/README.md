@@ -13,5 +13,3 @@ Bad roads hurt everyone.  Well, everyone except my kid who likes picking rocks 
 Please vote this stupid thing down so we don’t waste $200m pretending to repair things!
 
 *Originally posted on [r/TacomaPolitics](https://www.reddit.com/r/TacomaPolitics/comments/1vdwjed/attractive_nuisance/).*
-
-![](01.jpg)

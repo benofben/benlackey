@@ -3,5 +3,3 @@
 # Greeting on returning home.
 
 *Originally posted on [r/Siamesecats](https://www.reddit.com/r/Siamesecats/comments/1o2rg2l/greeting_on_returning_home/).*
-
-![](01.jpg)

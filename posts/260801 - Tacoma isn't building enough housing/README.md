@@ -13,5 +13,3 @@ My favorite easy win to pick on is this -- right now the Tacoma Permit office ha
 Likely more controversially, we probably don't want to pass laws that make it harder or less appealing to build house.  The new rental measure is a prime example of such a law.  If passed developers will have yet another reason to invest in places other than Tacoma.
 
 *Originally posted on [r/TacomaPolitics](https://www.reddit.com/r/TacomaPolitics/comments/1vd22gg/tacoma_isnt_building_enough_housing/).*
-
-![](01.jpg)

@@ -13,5 +13,3 @@ The Ukrainians have been using drones for military purposes for years.  [Now Ren
 People aren't great at closing Pandora's box.  I don't think we will this time either.
 
 *Originally posted on [r/TacomaPolitics](https://www.reddit.com/r/TacomaPolitics/comments/1yaff9d/renton_has_police_drones/).*
-
-![](01.jpg)

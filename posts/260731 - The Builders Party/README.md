@@ -14,5 +14,3 @@ I'm giving up on saying I'm a Democrat.  The Builders Party is my attempt to rea
 [https://github.com/benofben/buildersparty/blob/main/README.md](https://github.com/benofben/buildersparty/blob/main/README.md)
 
 *Originally posted on [r/TacomaPolitics](https://www.reddit.com/r/TacomaPolitics/comments/1vc7eit/the_builders_party/).*
-
-![](01.jpg)

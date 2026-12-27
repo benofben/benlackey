@@ -15,5 +15,3 @@ The solution I can see is to vote this measure down.   We should then demand a b
 [https://www.king5.com/article/news/local/tacoma-voters-to-decide-road-improvement-tax-increase/281-3977fc2a-cc6d-459c-a171-ada87fe4f2ae](https://www.king5.com/article/news/local/tacoma-voters-to-decide-road-improvement-tax-increase/281-3977fc2a-cc6d-459c-a171-ada87fe4f2ae)
 
 *Originally posted on [r/TacomaPolitics](https://www.reddit.com/r/TacomaPolitics/comments/1v7e3kg/king_5_story_on_the_streets_measure/).*
-
-![](01.jpg)

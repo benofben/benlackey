@@ -29,5 +29,3 @@ This sorta thing makes it worse to cycle, not better.  Just before this I was on
 It is so crazy that we're building all this weird stuff instead of just paving the streets.
 
 *Originally posted on [r/TacomaPolitics](https://www.reddit.com/r/TacomaPolitics/comments/1vb8573/6th_and_sprague_intersection/).*
-
-![](01.jpg)

@@ -30,5 +30,3 @@ Thoughts?  Is Boulder a good place to raise young kids?  I haven't lived full ti
 Photo of some guys not sure what to make of our tall bike at The Trident, way back in the day, just because...
 
 *Originally posted on [r/boulder](https://www.reddit.com/r/boulder/comments/1xmbbae/can_you_go_home_again/).*
-
-![](01.jpg)

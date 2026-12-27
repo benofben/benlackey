@@ -3,5 +3,3 @@
 # Help. I can’t move.
 
 *Originally posted on [r/Siamesecats](https://www.reddit.com/r/Siamesecats/comments/1o2ngt3/help_i_cant_move/).*
-
-![](01.jpg)

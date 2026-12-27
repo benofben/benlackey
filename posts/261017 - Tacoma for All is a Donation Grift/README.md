@@ -86,5 +86,3 @@ I'm really curious to see how November turns out.  For 250 years, the country ha
 If they did this, I would still disagree with the measure but at least Tacoma for All wouldn't be grifter hypocrites as well.  I'm all for principled disagreement.
 
 *Originally posted on [r/TacomaPolitics](https://www.reddit.com/r/TacomaPolitics/comments/1x8no72/tacoma_for_all_is_a_donation_grift/).*
-
-![](01.jpg)

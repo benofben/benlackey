@@ -29,6 +29,3 @@ We would really appreciate proper maintenance of Garfield Park.  We certainly p
 And, just because, here's a picture of my kid playing on a working part of the equipment connected to the broken piece that parks removed rather than repairing.
 
 *Originally posted on [r/TacomaPolitics](https://www.reddit.com/r/TacomaPolitics/comments/1wxpolf/garfield_park_repair_requests/).*
-
-![](01.jpg)
-![](02.jpg)

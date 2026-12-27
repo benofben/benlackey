@@ -3,5 +3,3 @@
 # Is this normal?
 
 *Originally posted on [r/Siamesecats](https://www.reddit.com/r/Siamesecats/comments/1o962ie/is_this_normal/).*
-
-![](01.jpg)

@@ -7,5 +7,3 @@ I asked Gemini to make me a futuristic Port of Tacoma (in the style of a 1970s R
 I'm reminded a bit of Klein's book, Abundance: [https://www.amazon.com/Abundance-Progress-Takes-Ezra-Klein/dp/1668023482](https://www.amazon.com/Abundance-Progress-Takes-Ezra-Klein/dp/1668023482)
 
 *Originally posted on [r/TacomaPolitics](https://www.reddit.com/r/TacomaPolitics/comments/1sboh24/future_tacoma/).*
-
-![](01.jpg)

@@ -37,5 +37,3 @@ I have a couple problems with this.
 I hope things are changing at Parks and they will use our money more prudently.  I have skepticism.
 
 *Originally posted on [r/TacomaPolitics](https://www.reddit.com/r/TacomaPolitics/comments/1vb8cb0/where_is_parks_tacoma_spending_money/).*
-
-![](01.jpg)

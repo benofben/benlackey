@@ -31,5 +31,3 @@ I do enjoy the TFA roadmap:
 3. Declare that communist housing is the solution.
 
 *Originally posted on [r/TacomaPolitics](https://www.reddit.com/r/TacomaPolitics/comments/1xxzrl9/tfa_pushes_for_communist_housing_in_tacoma/).*
-
-![](01.jpg)

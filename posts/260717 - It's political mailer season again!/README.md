@@ -15,6 +15,3 @@ It said "Tacoma has approximately 93,033 households."
 So that's $41,864.85 on these mailers.  The irony of them spending money to mail us to ask for more of our money to spend is a bit much for me.
 
 *Originally posted on [r/TacomaPolitics](https://www.reddit.com/r/TacomaPolitics/comments/1uz81vr/its_political_mailer_season_again/).*
-
-![](01.jpg)
-![](02.jpg)

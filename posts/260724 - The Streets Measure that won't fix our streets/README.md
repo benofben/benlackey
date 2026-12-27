@@ -9,5 +9,3 @@ Many of the people I've spoken with on the streets measure are ignorant of the f
 If this passes we're going to have shitty streets for another decade at least.  The solution is to vote it down.  Then we should ask the city to put forward a measure actually focused on fixing our awful awful streets.
 
 *Originally posted on [r/TacomaPolitics](https://www.reddit.com/r/TacomaPolitics/comments/1v5drlr/the_streets_measure_that_wont_fix_our_streets/).*
-
-![](01.jpg)

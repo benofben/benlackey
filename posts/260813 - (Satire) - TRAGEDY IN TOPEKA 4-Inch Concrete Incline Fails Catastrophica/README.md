@@ -65,5 +65,3 @@ Meanwhile, federal transportation officials have announced plans to launch an em
 Until then, citizens are urged to exercise extreme caution when transitioning from concrete to asphalt. As Mrs. Flatlander reminded the public in her closing remarks: "Step flat, stay safe, and never trust a slope you didn't pay five figures for."
 
 *Originally posted on [r/TacomaPolitics](https://www.reddit.com/r/TacomaPolitics/comments/1vnt3ru/satire_tragedy_in_topeka_4inch_concrete_incline/).*
-
-![](01.jpg)
