@@ -2,6 +2,8 @@
 
 # Magic the Censoring
 
+![](01.jpg)
+
 The Puget Sound area is home to Magic the Gathering. Way back in 1993 Richard Garfield designed Magic.  That was released by Wizards of the Coast, based in Renton.  The business employs roughly 1000 people in Puget Sound.
 
 Wizard of the Coast was later subsumed by Hasbro.  Hasbro now uses it as an IP licensing engine for everything for Star Trek to SpongeBob.  It has become staggeringly successful, on track to about $2B in revenue this year.
@@ -79,5 +81,3 @@ A core ideal of the Enlightenment is freedom of speech.  We're seeing that chipp
 The left used to be the "read banned books" people.  The left is increasingly the "burn books and heretics" crowd.  As always, I would like more openness and more conversations.  That can't happen when you censor.
 
 *Originally posted on [r/TacomaPolitics](https://www.reddit.com/r/TacomaPolitics/comments/1yga0i7/magic_the_censoring/).*
-
-![](01.jpg)
