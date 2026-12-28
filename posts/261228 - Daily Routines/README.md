@@ -21,7 +21,8 @@ A few years back I intentionally bought a large house where we could host dinner
 
 I'm a huge skeptic of the modern routine stuff.  People claim to sleep 4 hours, wake at 5am and work for 12 hours.  Maybe some do.  I bet a lot is posturing.  To contrast, I find some of the routines that follow, collated with the help of Gemini, interesting and amusing.
 
-## Winston Churchill — Two Days in One
+## Winston Churchill
+
 At Chartwell in the 1920s and 1930s (and in adapted form through World War II), Churchill structured his day to squeeze two working shifts out of every twenty-four hours:
 
 - **7:30–11:00 AM:** Woke up and stayed in bed. Ate a full breakfast, read all the major newspapers (tossing finished sheets onto the floor), and dictated letters, memos, and books to his secretaries from under the covers.
@@ -31,7 +32,8 @@ At Chartwell in the 1920s and 1930s (and in adapted form through World War II), 
 - **6:30–11:00 PM:** Second bath, formal dress, and a long dinner with guests, champagne, brandy, and cigars.
 - **11:00 PM–2:30 AM:** His real creative shift. Fueled by whiskey-sodas and cigars, he dictated hundreds of thousands of words of history and war memoirs while the house slept.
 
-## Ian Fleming — Six Weeks in Jamaica
+## Ian Fleming
+
 Every winter, Fleming escaped to Goldeneye, his estate on the north coast of Jamaica, and knocked out a James Bond novel in six weeks:
 
 - **7:30 AM:** Woke with the birds, walked down to the beach for a morning ocean swim, then ate scrambled eggs and coffee in the garden.
@@ -43,7 +45,8 @@ Every winter, Fleming escaped to Goldeneye, his estate on the north coast of Jam
 
 Fleming's explanation was blunt: *"If I just wait for genius to arrive from the skies, it just doesn't arrive. I just get on with the work."*
 
-## Charles Darwin — Four Hours at Down House
+## Charles Darwin
+
 Documented by his son Francis in *The Life and Letters of Charles Darwin* (1887), Darwin's routine was built around chronic illness — roughly four hours of real work per day, which still produced *On the Origin of Species* and eighteen other books:
 
 - **7:00 AM:** Short brisk walk alone, then a quiet breakfast.
@@ -56,7 +59,8 @@ Documented by his son Francis in *The Life and Letters of Charles Darwin* (1887)
 - **4:00–5:30 PM:** Final work block in his study or greenhouse experiments (plants, earthworms).
 - **6:00–10:30 PM:** Family dinner, piano, two games of backgammon with Emma, and bed by 10:30.
 
-## Immanuel Kant — The Clock of Königsberg
+## Immanuel Kant
+
 Recorded by his friend and biographer E. A. C. Wasianski, Kant's schedule was famously metronomic:
 
 - **4:55–5:00 AM:** Woken strictly on the dot by his servant Martin Lampe, winter or summer.
@@ -66,7 +70,8 @@ Recorded by his friend and biographer E. A. C. Wasianski, Kant's schedule was fa
 - **4:00–5:00 PM:** His solitary daily walk along the exact same route (mouth shut, breathing strictly through his nose to protect his lungs). Locals supposedly set their pocket watches by him.
 - **5:00–10:00 PM:** Light reading, travel books, newspapers, and bed precisely at 10:00 PM.
 
-## Ludwig van Beethoven — 60 Beans and Long Walks
+## Ludwig van Beethoven
+
 According to his secretary Anton Schindler (who occasionally embellished, though the broad rhythm is well-attested):
 
 - **6:00–7:00 AM:** Rose at daybreak and went straight to his desk.
@@ -76,7 +81,8 @@ According to his secretary Anton Schindler (who occasionally embellished, though
 - **Afternoon:** A long, aggressive walk through streets and fields in any weather — muttering, humming, and jotting down melodies as they hit him.
 - **Evening–10:00 PM:** Tavern for newspapers, a pipe, and a glass of beer; in bed by 10:00 PM.
 
-## Henry Miller — The Paris "Daily Program" (1932–33)
+## Henry Miller (1932–33)
+
 While writing *Tropic of Cancer* in Paris, Miller pinned up a Daily Program and his *11 Commandments of Writing* (later published in *Henry Miller on Writing*). Despite the wildness of his prose, his operating rules were remarkably pragmatic:
 
 - **Mornings:** If groggy, type notes and organize them as stimulus. If in fine fettle, write.
@@ -84,7 +90,8 @@ While writing *Tropic of Cancer* in Paris, Miller pinned up a Daily Program and 
 - **Evenings:** See friends, read in cafés, explore unfamiliar neighborhoods (on foot if wet, on a bicycle if dry). Write only if in the mood, and only on a minor project. Paint if empty or tired.
 - **His best rules:** *"Work according to Program and not according to mood. Stop at the appointed time!"* · *"When you can't create you can work."* · *"Keep human! See people, go places, drink if you feel like it."* · *"Cut the movies!"*
 
-## Benjamin Franklin — The Enlightenment Grid
+## Benjamin Franklin
+
 In his *Autobiography*, Franklin laid out a 24-hour schedule built around his virtue of "Order" — bookended by a morning and evening question:
 
 - **Morning Question:** *"What good shall I do this day?"*
@@ -98,7 +105,8 @@ In his *Autobiography*, Franklin laid out a 24-hour schedule built around his vi
 
 (In fairness, Franklin cheerfully admitted in the same chapter that "Order" gave him the most trouble of all his virtues — he was constantly falling off his own grid.)
 
-## Warren Buffett & Charlie Munger — The Empty Calendar
+## Warren Buffett
+
 Buffett and Munger famously built their workday around an almost completely empty calendar — Buffett estimates he spends **80% of his working day reading and thinking**, and Munger's kids joked that their dad was *"a book with a couple of legs sticking out."*
 
 - **6:45 AM:** Buffett wakes naturally without an alarm, checks the news, puts on a suit, and drives five minutes to his Omaha office.
@@ -106,9 +114,12 @@ Buffett and Munger famously built their workday around an almost completely empt
 - **8:30 AM–5:00 PM:** Sits at a desk with no computer, working through stacks of newspapers (*Wall Street Journal*, *Financial Times*, *New York Times*, *Omaha World-Herald*), 10-Ks, annual reports, and trade journals (his famous advice to MBA students: *"Read 500 pages like this every day. That's how knowledge works. It builds up, like compound interest."*). Takes a few phone calls from subsidiary CEOs, eats a simple lunch at his desk with a Cherry Coke, and makes very few, deliberate decisions.
 - **5:00–10:45 PM:** Heads home for a simple dinner, plays online bridge (often 12+ hours a week) or reads, and gets a full eight hours of sleep.
 
+## Charlie Munger
+
 Munger's version was virtually identical — clearing his calendar to read across history, science, psychology, and business, famously calling the secret to Berkshire's success *"sitting on your ass."*
 
-## Hunter S. Thompson — The Gonzo Outlier
+## Hunter S. Thompson
+
 No list of routines is complete without the infamous minute-by-minute schedule opening E. Jean Carroll's 1993 biography *Hunter* (widely understood as half-truth, half-Gonzo mythmaking):
 
 - **3:00 PM:** Rise.
