@@ -4,7 +4,7 @@
 
 I used to travel 200+ days for work.  As such, I didn't have much of a routine.  Days were plane flights, work and customer dinners, with walks stuck in between.  I've been in a different role the past year, so my routine stabilized a bit.  Of course, it sounds like things are changing again next year and I may be back on the road a bit.
 
-A few years back I intentionally bought a large house where we could host dinners and have kids.  The routine that has evolved from time home is something like this.
+A few years back I intentionally bought a large house where we could host dinners and have kids.  The routine that has evolved from time home is something like this, barring the periodic 6am calls with Europe and such...
 
 - **7:30 AM:** Wake up. Check emails. Shower. Make latte.
 - **8:00 AM–1:00 PM:** Sit at computer. Phone calls. Interaction.
