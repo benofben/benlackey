@@ -10,7 +10,7 @@ A few years back I intentionally bought a large house where we could host dinner
 - **8:00 AM–1:00 PM:** Sit at computer. Phone calls. Interaction.
   - **8:20 AM:** Olive wakes up.
   - **9:00 AM:** Juniper wakes up.
-- **1:00–1:15 PM:** Head out to lunch — ideally a breakfast burrito at Brewers Row or Taco Time.
+- **1:00–1:15 PM:** Head out to lunch — ideally a breakfast burrito at Brewers Row or two bean soft tacos at Taco Time.
 - **1:15–2:00 PM:** Eat lunch, work, catch up on emails.
 - **2:30–5:00 PM:** Back home. Focus work.
 - **5:00–6:00 PM:** Nap.
