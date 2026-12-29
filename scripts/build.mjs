@@ -217,10 +217,15 @@ async function loadIdentity() {
   const readmePath = path.join(IDENTITY_DIR, 'README.md');
   const raw = fs.existsSync(readmePath) ? fs.readFileSync(readmePath, 'utf8') : '';
 
+  fs.mkdirSync(path.join(DIST_DIR, 'identity'), { recursive: true });
+  if (fs.existsSync(readmePath)) {
+    fs.copyFileSync(readmePath, path.join(DIST_DIR, 'identity', 'README.md'));
+  }
+
   let avatarWebUrl = '/identity/benlackey.jpg';
+  let avatarOriginalUrl = `${SITE_URL}/identity/benlackey.jpg`;
   const avatarSrc = path.join(IDENTITY_DIR, 'benlackey.jpg');
   if (fs.existsSync(avatarSrc)) {
-    fs.mkdirSync(path.join(DIST_DIR, 'identity'), { recursive: true });
     fs.copyFileSync(avatarSrc, path.join(DIST_DIR, 'identity', 'benlackey.jpg'));
     const outName = 'avatar.webp';
     await sharp(avatarSrc)
@@ -229,21 +234,50 @@ async function loadIdentity() {
       .webp({ quality: 84 })
       .toFile(path.join(MEDIA_DIR, outName));
     avatarWebUrl = `/media/${outName}`;
+  } else {
+    avatarOriginalUrl = '';
   }
 
   const lines = raw.split(/\r?\n/);
+  const meta = {
+    name: 'Ben Lackey',
+    id: SITE_URL,
+    handle: '',
+    email: '',
+    keys: [],
+    proofs: [],
+  };
   const bioLines = [];
   const links = [];
+  const allLinks = [];
 
   for (const line of lines) {
     const trimmed = line.trim();
     if (!trimmed) continue;
-    if (trimmed.startsWith('#')) continue;
+    const commentMatch = trimmed.match(/^<!--\s*([a-zA-Z0-9_-]+)\s*:\s*(.+?)\s*-->$/);
+    if (commentMatch) {
+      const k = commentMatch[1].toLowerCase();
+      const v = commentMatch[2].trim();
+      if (k === 'name') meta.name = v;
+      else if (k === 'id') meta.id = v;
+      else if (k === 'handle') meta.handle = v;
+      else if (k === 'email') meta.email = v;
+      else if (k === 'key') meta.keys.push(v);
+      else if (k === 'proof') meta.proofs.push(v);
+      continue;
+    }
+    if (trimmed.startsWith('#')) {
+      if (!meta.handle) {
+        meta.handle = trimmed.replace(/^#+\s*/, '').trim();
+      }
+      continue;
+    }
     if (/^!\[.*\]\(.*\)$/.test(trimmed)) continue;
     const linkMatch = trimmed.match(/^[-*]\s+\[([^\]]+)\]\(([^)]+)\)/);
     if (linkMatch) {
       const label = linkMatch[1].trim();
       const href = linkMatch[2].trim();
+      allLinks.push({ label, href });
       if (label.toLowerCase() !== 'website') {
         links.push({ label, href });
       }
@@ -253,11 +287,92 @@ async function loadIdentity() {
   }
 
   return {
+    id: meta.id,
+    name: meta.name,
+    handle: meta.handle || 'benlackey',
+    email: meta.email,
+    keys: meta.keys,
+    proofs: meta.proofs,
     avatarUrl: avatarWebUrl,
+    avatarOriginalUrl,
     ogImageUrl: `${SITE_URL}/og/home.jpg`,
+    bioText: bioLines.join(' '),
     bioHtml: bioLines.map((p) => `<p>${marked.parseInline(p)}</p>`).join('\n'),
     links,
+    allLinks,
   };
+}
+
+function escapeVCard(value) {
+  return String(value || '')
+    .replace(/\\/g, '\\\\')
+    .replace(/\r?\n/g, '\\n')
+    .replace(/;/g, '\\;')
+    .replace(/,/g, '\\,');
+}
+
+function renderVCard(identity) {
+  const parts = (identity.name || '').trim().split(/\s+/);
+  const firstName = parts[0] || '';
+  const lastName = parts.length > 1 ? parts.slice(1).join(' ') : '';
+
+  const lines = [
+    'BEGIN:VCARD',
+    'VERSION:4.0',
+    `FN:${escapeVCard(identity.name)}`,
+    `N:${escapeVCard(lastName)};${escapeVCard(firstName)};;;`,
+  ];
+
+  if (identity.handle) {
+    lines.push(`NICKNAME:${escapeVCard(identity.handle)}`);
+  }
+  if (identity.id) {
+    lines.push(`URL;TYPE=home:${identity.id}`);
+  }
+  if (identity.email) {
+    lines.push(`EMAIL:${escapeVCard(identity.email)}`);
+  }
+  if (identity.avatarOriginalUrl) {
+    lines.push(`PHOTO;MEDIATYPE=image/jpeg:${identity.avatarOriginalUrl}`);
+  }
+  if (identity.bioText) {
+    lines.push(`NOTE:${escapeVCard(identity.bioText)}`);
+  }
+  for (const key of identity.keys) {
+    lines.push(`KEY:${escapeVCard(key)}`);
+  }
+  for (const link of identity.links) {
+    const type = link.label.toLowerCase().replace(/[^a-z0-9-]/g, '');
+    lines.push(`URL;TYPE=${type || 'social'}:${link.href}`);
+    lines.push(`X-SOCIALPROFILE;TYPE=${type || 'social'}:${link.href}`);
+  }
+
+  lines.push('END:VCARD', '');
+  return lines.join('\r\n');
+}
+
+function renderWowIdentityJson(identity) {
+  const doc = {
+    spec: 'https://wideopenweb.com/spec#identity',
+    id: identity.id,
+    name: identity.name,
+    handle: identity.handle,
+    bio: identity.bioText,
+    avatar: identity.avatarOriginalUrl || `${SITE_URL}${identity.avatarUrl}`,
+    vcard: `${SITE_URL}/identity.vcf`,
+    source: `${SITE_URL}/identity/README.md`,
+  };
+  if (identity.email) {
+    doc.email = identity.email;
+  }
+  if (identity.proofs.length > 0) {
+    doc.proofs = identity.proofs;
+  }
+  if (identity.keys.length > 0) {
+    doc.keys = identity.keys;
+  }
+  doc.links = identity.allLinks.map((l) => ({ label: l.label, url: l.href }));
+  return `${JSON.stringify(doc, null, 2)}\n`;
 }
 
 async function loadPosts() {
@@ -1714,6 +1829,8 @@ function renderLayout({
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
   <link rel="canonical" href="${safeUrl}" />
   <link rel="alternate" type="application/rss+xml" title="${escapeHtml(SITE_TITLE)} RSS" href="/rss.xml" />
+  <link rel="alternate" type="text/vcard" title="${escapeHtml(identity.name)} vCard" href="/identity.vcf" />
+${identity.links.map((l) => `  <link rel="me" href="${escapeHtml(l.href)}" />`).join('\n')}
   <meta property="og:type" content="${escapeHtml(ogType)}" />
   <meta property="og:site_name" content="${escapeHtml(SITE_TITLE)}" />
   <meta property="og:title" content="${safeOgTitle}" />
@@ -1754,7 +1871,8 @@ function renderLayout({
   <footer class="site-footer">
     Open GitHub feed in <a href="https://wideopenweb.com/" target="_blank" rel="noreferrer">Wide Open Web</a> format ·
     <a href="${REPO_URL}" target="_blank" rel="noreferrer">benofben/benlackey</a> ·
-    <a href="/rss.xml">RSS</a>
+    <a href="/rss.xml">RSS</a> ·
+    <a href="/identity.vcf">vCard</a>
   </footer>
 
   <div id="lightbox" class="feed-lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
@@ -1775,7 +1893,7 @@ function renderFeedPage(pagePosts, totalPosts, pageNum, totalPages, identity) {
   const socialPills = identity.links
     .map(
       (l) =>
-        `<a href="${escapeHtml(l.href)}" target="_blank" rel="noreferrer" class="social-pill">${escapeHtml(l.label)}</a>`
+        `<a href="${escapeHtml(l.href)}" target="_blank" rel="me noreferrer" class="social-pill">${escapeHtml(l.label)}</a>`
     )
     .join('\n');
 
@@ -2203,6 +2321,13 @@ async function main() {
 
   fs.writeFileSync(path.join(DIST_DIR, '404.html'), render404Page(posts, identity));
   fs.writeFileSync(path.join(DIST_DIR, 'rss.xml'), renderRss(posts));
+  fs.writeFileSync(path.join(DIST_DIR, 'identity.vcf'), renderVCard(identity));
+  const wellKnownDir = path.join(DIST_DIR, '.well-known');
+  fs.mkdirSync(wellKnownDir, { recursive: true });
+  fs.writeFileSync(
+    path.join(wellKnownDir, 'wow-identity.json'),
+    renderWowIdentityJson(identity)
+  );
 
   const elapsed = ((Date.now() - t0) / 1000).toFixed(1);
   console.log(`Built benlackey.com static site: ${posts.length} posts (${totalPages} pages) rendered into dist/ in ${elapsed}s`);

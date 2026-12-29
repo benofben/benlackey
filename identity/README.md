@@ -1,3 +1,7 @@
+<!-- name: Ben Lackey -->
+<!-- id: https://benlackey.com -->
+<!-- proof: github:benofben -->
+
 # benlackey
 
 ![](benlackey.jpg)
