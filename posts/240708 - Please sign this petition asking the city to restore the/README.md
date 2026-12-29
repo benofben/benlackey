@@ -3,3 +3,5 @@
 # Please sign this petition asking the city to restore the
 
 Please sign this petition asking the city to restore the Bayside Trails! https://chng.it/Ysg2F7htBP
+
+*Originally posted on [Facebook](https://www.facebook.com/groups/baysidetrails/posts/1043176560711343/).*

@@ -1,0 +1,6 @@
+<!-- date: 2023-07-18T12:00:00-08:00 -->
+# It’s Google official now…
+
+It’s Google official now…
+
+*Originally posted on [Facebook](https://www.facebook.com/groups/baysidetrails/posts/840662680962733/).*

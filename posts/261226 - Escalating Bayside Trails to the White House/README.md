@@ -22,3 +22,5 @@ Here is the message I sent to the White House:
 > Full public records and the December 2025 inspection report are documented at https://baysidetrails.org/history.html and https://baysidetrails.org/history/2025-rco-inspection-4477.pdf. Please direct the Department of the Interior / National Park Service to enforce the LWCF grant obligation and require Tacoma to reopen the Bayside Trails.
 
 You can read the full timeline, archival photos, and primary-source inspection reports at [baysidetrails.org/history.html](https://baysidetrails.org/history.html).
+
+*Cross-posted to [Facebook](https://www.facebook.com/groups/baysidetrails/posts/1777365240625801/) and [Reddit](https://www.reddit.com/r/baysidetrails/comments/1yucmki/escalating_bayside_trails_to_the_white_house/).*

@@ -12,3 +12,5 @@ Let's welcome our new members:
 
 If you guys are interested there's a work party this Saturday, July 20.  Come by to walk the trail, fix it up or just for some donuts and coffee!
 https://www.facebook.com/events/1634933980589246/
+
+*Originally posted on [Facebook](https://www.facebook.com/groups/baysidetrails/posts/1047367263625606/).*

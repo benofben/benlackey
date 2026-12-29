@@ -7,3 +7,5 @@ This story is pretty good.  I think it’s applicable to the Bayside Trails. The
 https://www.thefp.com/p/why-blue-states-cant-have-nice-things
 
 *Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0NepyvKe1Qi5huJoXQsJaJQcJ5RTce3UDbSXJHZnKNnQAKpbJxRfS2mn5iwNC8XLUl).*
+
+*Originally posted on [Facebook](https://www.facebook.com/groups/baysidetrails/posts/1326722349023428/).*

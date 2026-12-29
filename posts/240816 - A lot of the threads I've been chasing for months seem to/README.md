@@ -7,3 +7,5 @@ A lot of the threads I've been chasing for months seem to be winding down.  Here
 If you want the trails back, I'd suggest putting pressure on her.  Email is one way.  SRumbaugh@cityoftacoma.org
 
 Email here -https://drive.google.com/file/d/1woWhCKs7BCUPX2JqJOmgOo1NvYiu2jPQ/view?usp=sharing
+
+*Originally posted on [Facebook](https://www.facebook.com/groups/baysidetrails/posts/1067913561570976/).*

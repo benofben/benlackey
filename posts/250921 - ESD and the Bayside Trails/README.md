@@ -22,3 +22,5 @@ In this we got to the heart of the matter -- ESD will never reopen the trail. It
 I would put this squarely on the new mayor. The ask is simple -- we want our park reopened. Assign the land it is on to Parks Tacoma with the directive to reopen it. Engage with the nonprofit group Friends of Bayside Trails to provide volunteer labor to restore the trails as Parks Tacoma has neither the funds nor the skills for trail work.
 
 *Originally posted on [r/baysidetrails](https://www.reddit.com/r/baysidetrails/comments/1nn3ft2/esd_and_the_bayside_trails/).*
+
+*Originally posted on [Facebook](https://www.facebook.com/groups/baysidetrails/posts/1367708871591442/).*

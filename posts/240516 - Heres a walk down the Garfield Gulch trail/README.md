@@ -7,3 +7,5 @@ Heres a walk down the Garfield Gulch trail. Today we’re going on the lower tra
 https://www.tiktok.com/@benlackey/video/7369679790560808234
 
 *Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0DChhd8d9vWrQFEuYXQMhS8jhNMcZQFAxBBiNBWdAfEx2zMfA3vhjmmiUcMBNAJpCl).*
+
+*Originally posted on [Facebook](https://www.facebook.com/groups/baysidetrails/posts/1008786630817003/).*

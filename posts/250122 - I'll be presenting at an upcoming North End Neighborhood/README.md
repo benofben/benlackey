@@ -7,3 +7,5 @@ I'll be presenting at an upcoming North End Neighborhood Council (NENC) meeting 
 Hope to see you there.
 
 https://www.facebook.com/events/2221331308261783/
+
+*Originally posted on [Facebook](https://www.facebook.com/groups/baysidetrails/posts/1180598410302490/).*

@@ -22,3 +22,5 @@ We saw a trail runner out too.
 ![](10.jpg)
 ![](11.jpg)
 ![](12.jpg)
+
+*Originally posted on [Facebook](https://www.facebook.com/groups/baysidetrails/posts/1642413857454274/).*

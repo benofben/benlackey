@@ -7,3 +7,5 @@ The National Park Service is considering (read as planning to) make the timed en
 You can write to them here: https://parkplanning.nps.gov/document.cfm?documentID=137857
 
 *Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid02ezZ1s5yAD2ssUMu9dn6ERVF9vU5ZLw97iH7RHN7B6UkUVqXi1YV5siBvMoG1v4Phl).*
+
+*Originally posted on [Facebook](https://www.facebook.com/groups/baysidetrails/posts/1088555156173483/).*

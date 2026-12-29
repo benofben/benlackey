@@ -32,4 +32,6 @@ While the one year trespass period had already lapsed, I still felt this letter 
 
 I sent the apology to the TNT and was pleasantly surprised to see they [wrote a story setting the record straight](https://www.thenewstribune.com/news/local/article317720825.html).
 
-I am proud of my work repairing the Bayside Trails and the fact that the public is now legally allowed to walk one third of the trail in Garfield Gulch. I will continue to advocate to reopen the remaining two thirds of the trail, which is on City of Tacoma property and still remains closed. 
+I am proud of my work repairing the Bayside Trails and the fact that the public is now legally allowed to walk one third of the trail in Garfield Gulch. I will continue to advocate to reopen the remaining two thirds of the trail, which is on City of Tacoma property and still remains closed.
+
+*Originally posted on [Facebook](https://www.facebook.com/groups/baysidetrails/posts/1706237364405256/).*

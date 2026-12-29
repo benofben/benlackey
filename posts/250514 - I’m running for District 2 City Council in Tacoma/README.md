@@ -23,3 +23,5 @@ I want to reopen the entire Bayside Trails system.  The trails run along Schuste
 *Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0uWEdB2yGkBpWmEm6RDt33mDz5UJfcbpwoRgoXBujS9YtE9FnKrJx55smLwcNDct6l).*
 
 ![](01.jpg)
+
+*Originally posted on [Facebook](https://www.facebook.com/groups/baysidetrails/posts/1265538335141830/).*

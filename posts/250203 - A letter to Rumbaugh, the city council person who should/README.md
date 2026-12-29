@@ -12,3 +12,5 @@ Can you step in and hold our local government accountable to doing its job?
 -Ben
 
 <https://seeclickfix.com/issues/18069356-homeless-encampment-and-requests-for-outreach>
+
+*Originally posted on [Facebook](https://www.facebook.com/groups/baysidetrails/posts/1188962629466068/).*

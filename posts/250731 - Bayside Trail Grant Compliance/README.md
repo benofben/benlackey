@@ -82,3 +82,5 @@ Thanks,
 Ben Lackey
 
 *Originally posted on [r/TacomaPolitics](https://www.reddit.com/r/TacomaPolitics/comments/1me2ypy/bayside_trail_grant_compliance/).*
+
+*Originally posted on [Facebook](https://www.facebook.com/groups/baysidetrails/posts/1325006452528351/) and [Reddit](https://www.reddit.com/r/baysidetrails/comments/1me2yy3/bayside_trail_grant_compliance/).*

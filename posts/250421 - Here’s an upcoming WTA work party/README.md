@@ -14,3 +14,5 @@ Do you think this is dumb too?  Then write —
 https://www.wta.org/volunteer/schedule/workparty/a2mPB000001aLq9/
 
 *Originally posted on [Facebook](https://www.facebook.com/benton.lackey/posts/pfbid0hym6Tjst34MvgHbKqsYmqzyHGHWWUfaWWjLQJuaJYZMaMrKvGjftmCFws3WJ1s8nl).*
+
+*Originally posted on [Facebook](https://www.facebook.com/groups/baysidetrails/posts/1248914253470905/).*
