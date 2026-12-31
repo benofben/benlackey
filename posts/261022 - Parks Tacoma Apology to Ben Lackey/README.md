@@ -34,4 +34,9 @@ I sent the apology to the TNT and was pleasantly surprised to see they [wrote a 
 
 I am proud of my work repairing the Bayside Trails and the fact that the public is now legally allowed to walk one third of the trail in Garfield Gulch. I will continue to advocate to reopen the remaining two thirds of the trail, which is on City of Tacoma property and still remains closed.
 
+![](01.jpg)
+![](02.jpg)
+![](03.jpg)
+![](04.jpg)
+
 *Originally posted on [Facebook](https://www.facebook.com/groups/baysidetrails/posts/1706237364405256/).*
