@@ -2533,7 +2533,6 @@ function renderCommentsSection(post) {
     <section class="feed-card comments-section" id="comments" data-post-slug="${escapeHtml(post.slug)}" data-wowa-issuer="${escapeHtml(WOWA_ISSUER)}" data-comments-api="${escapeHtml(COMMENTS_API)}">
       <div class="comments-header">
         <h2 class="comments-title">Replies (<span id="commentsCount">${replies.length}</span>)</h2>
-        <span class="comments-subtitle">Open WOW Markdown · WOW Auth</span>
       </div>
       <div class="comments-list" id="commentsList">
         ${itemsHtml}
@@ -2542,7 +2541,6 @@ function renderCommentsSection(post) {
       <div class="comment-composer">
         <div class="comment-signin-row" id="commentSigninWrap">
           <a class="btn comment-btn-primary" id="commentSigninBtn" href="${escapeHtml(signinUrl)}">Sign in with WOW Auth</a>
-          <span class="comments-subtitle">GitHub, Google &amp; more · stored as open Markdown in Git</span>
         </div>
         <div id="commentFormWrap" hidden>
           <div class="comment-user-bar">
@@ -2555,11 +2553,12 @@ function renderCommentsSection(post) {
           <form id="commentForm">
             <textarea class="comment-textarea" id="commentTextarea" placeholder="Write a reply (Markdown supported)…" required maxlength="10000"></textarea>
             <div class="comment-actions">
-              <span class="comment-status" id="commentStatus"></span>
+              <span></span>
               <button type="submit" class="btn comment-btn-primary" id="commentSubmitBtn">Post reply</button>
             </div>
           </form>
         </div>
+        <div class="comment-status" id="commentStatus"></div>
       </div>
     </section>`;
 }
