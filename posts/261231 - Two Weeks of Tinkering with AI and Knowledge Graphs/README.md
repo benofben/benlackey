@@ -129,4 +129,6 @@ I asked Gemini to help me understand the value of the knowledge graph. It had th
 
 I think we are in the very early days of big changes. To my mind, it is quite possible that we are within the singularity and about to experience some of the wild stuff Stross described in *Accelerando* or that Kurzweil has been writing about for decades. [Musk believes yes](https://www.inc.com/kit-eaton/elon-musk-says-were-in-the-singularity-right-now-but-these-2-big-questions-remain/91439859). Others, like Gemini, tell me no.
 
+I think the biggest changes are going to be as AI leaks into the physical world. We’re already seeing some of that with offloading of work freeing labor for other tasks. We’re seeing it with optimizations changing the way we do things. However, I think we’re going to see much greater impacts as direct physical changes happen. Humanoid robots seem a possibility. If that comes to pass, manual labor costs will collapse in much the same way certain knowledge worker costs have already. We might end up with significant deflationary pressure.
+
 I’m very excited for the new year and to see what we can build!
