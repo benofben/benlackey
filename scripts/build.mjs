@@ -646,11 +646,26 @@ a:hover {
   text-decoration: underline;
 }
 
+.pollock-bg {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+  display: block;
+}
+
+main, .site-footer {
+  position: relative;
+  z-index: 1;
+}
+
 .site-header {
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(12, 17, 27, 0.86);
+  background: rgba(12, 17, 27, 0.82);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border-subtle);
 }
@@ -710,7 +725,8 @@ a:hover {
 }
 
 .banner {
-  background: var(--bg-banner);
+  background: rgba(14, 21, 35, 0.76);
+  backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--border-subtle);
 }
 
@@ -880,7 +896,8 @@ a:hover {
   padding: 10px 36px 10px 36px;
   border-radius: var(--radius-md);
   border: 1px solid var(--border-subtle);
-  background: var(--bg-surface);
+  background: rgba(17, 25, 40, 0.88);
+  backdrop-filter: blur(8px);
   color: var(--text-primary);
   font-size: 0.92rem;
 }
@@ -930,7 +947,8 @@ a:hover {
 .search-result-item {
   display: block;
   padding: 14px 18px;
-  background: var(--bg-surface);
+  background: rgba(17, 25, 40, 0.88);
+  backdrop-filter: blur(8px);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-sm);
   color: var(--text-primary);
@@ -978,7 +996,8 @@ a:hover {
 }
 
 .feed-card {
-  background: var(--bg-surface);
+  background: rgba(17, 25, 40, 0.88);
+  backdrop-filter: blur(8px);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-md);
   padding: 22px 24px;
@@ -1281,7 +1300,8 @@ a:hover {
   justify-content: space-between;
   gap: 16px;
   padding: 10px 14px;
-  background: var(--bg-surface);
+  background: rgba(17, 25, 40, 0.88);
+  backdrop-filter: blur(8px);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-sm);
   transition: border-color 0.15s ease;
@@ -1327,7 +1347,8 @@ a:hover {
   flex-direction: column;
   gap: 4px;
   padding: 14px 16px;
-  background: var(--bg-surface);
+  background: rgba(17, 25, 40, 0.88);
+  backdrop-filter: blur(8px);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-md);
   color: var(--text-primary);
@@ -1688,6 +1709,274 @@ a:hover {
 `;
 
 const CLIENT_JS = `(() => {
+  // Endless Jackson Pollock-esque procedural action-painting background
+  const pollockCanvas = document.getElementById('pollockBg');
+  if (pollockCanvas && pollockCanvas.getContext) {
+    const ctx = pollockCanvas.getContext('2d');
+    const CHUNK_H = 1000;
+    const BLEED = 220;
+    const chunkCache = new Map();
+    let dpr = Math.min(window.devicePixelRatio || 1, 2);
+    let viewW = window.innerWidth;
+    let viewH = window.innerHeight;
+
+    // Seed per path so every page has its own continuous endless canvas
+    let pageSeed = 19480130;
+    const pathStr = window.location.pathname || '/';
+    for (let i = 0; i < pathStr.length; i++) {
+      pageSeed = (Math.imul(pageSeed, 31) + pathStr.charCodeAt(i)) >>> 0;
+    }
+
+    function mulberry32(seed) {
+      let a = seed >>> 0;
+      return function () {
+        a |= 0;
+        a = (a + 0x6d2b79f5) | 0;
+        let t = Math.imul(a ^ (a >>> 15), 1 | a);
+        t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+        return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+      };
+    }
+
+    const UNDER_PALETTE = [
+      'rgba(32, 52, 84, 0.36)',
+      'rgba(68, 44, 28, 0.34)',
+      'rgba(34, 58, 54, 0.32)',
+      'rgba(54, 34, 44, 0.30)',
+    ];
+    const DRIP_PALETTE = [
+      { color: '#c9963b', alpha: 0.52, weight: 1.0 },  // raw ochre
+      { color: '#e6dcc8', alpha: 0.44, weight: 0.9 },  // warm bone / titanium cream
+      { color: '#b84a39', alpha: 0.48, weight: 0.85 }, // Venetian rust
+      { color: '#8b9bb0', alpha: 0.40, weight: 0.8 },  // slate silver
+      { color: '#05070c', alpha: 0.72, weight: 1.2 },  // enamel black
+      { color: '#4ecdc4', alpha: 0.36, weight: 0.65 }, // verdigris / mint accent
+      { color: '#e3b341', alpha: 0.42, weight: 0.55 }, // cadmium gold
+      { color: '#f4efe6', alpha: 0.34, weight: 0.5 },  // fine ivory
+    ];
+
+    function pick(rng, arr) {
+      return arr[Math.floor(rng() * arr.length)];
+    }
+
+    function drawDripRibbon(c, rng, w, yOffset, style, steps, baseWidth) {
+      let x = rng() * (w + 160) - 80;
+      let y = yOffset + rng() * CHUNK_H;
+      let angle = rng() * Math.PI * 2;
+      let angVel = (rng() - 0.5) * 0.45;
+      let speed = 10 + rng() * 24;
+
+      c.save();
+      c.fillStyle = style.color;
+      c.strokeStyle = style.color;
+      c.globalAlpha = style.alpha;
+      c.lineCap = 'round';
+      c.lineJoin = 'round';
+
+      let prevX = x;
+      let prevY = y;
+      for (let i = 0; i < steps; i++) {
+        // Periodic whip-snaps & sweeping gesture curves
+        if (rng() < 0.09) {
+          angVel = (rng() - 0.5) * 0.9;
+          speed = 8 + rng() * 32;
+        } else {
+          angVel += (rng() - 0.5) * 0.22;
+          angVel *= 0.92;
+          speed = Math.max(4, Math.min(44, speed + (rng() - 0.5) * 6));
+        }
+        angle += angVel;
+        const nx = x + Math.cos(angle) * speed;
+        const ny = y + Math.sin(angle) * speed;
+
+        // Paint thins on fast whips and pools on slow turns
+        const width = Math.max(0.55, (baseWidth * 14) / (speed + 6));
+        c.lineWidth = width;
+        c.beginPath();
+        c.moveTo(prevX, prevY);
+        const mx = (prevX + nx) * 0.5;
+        const my = (prevY + ny) * 0.5;
+        c.quadraticCurveTo(x, y, mx, my);
+        c.stroke();
+
+        // Organic paint pool bead on slow turns
+        if (speed < 11 && rng() < 0.32) {
+          const r = width * (0.9 + rng() * 1.4);
+          c.beginPath();
+          c.ellipse(x, y, r, r * (0.7 + rng() * 0.5), angle, 0, Math.PI * 2);
+          c.fill();
+        }
+
+        // Satellite micro-splatters flung off fast arcs
+        if (speed > 20 && rng() < 0.28) {
+          const count = 1 + Math.floor(rng() * 3);
+          for (let s = 0; s < count; s++) {
+            const perp = angle + (rng() < 0.5 ? 1 : -1) * (Math.PI * 0.4 + rng() * 0.6);
+            const dist = 4 + rng() * 28;
+            const sr = 0.6 + rng() * 2.2;
+            c.beginPath();
+            c.arc(x + Math.cos(perp) * dist, y + Math.sin(perp) * dist, sr, 0, Math.PI * 2);
+            c.fill();
+          }
+        }
+
+        prevX = mx;
+        prevY = my;
+        x = nx;
+        y = ny;
+      }
+      c.restore();
+    }
+
+    function drawSplatterBurst(c, rng, w, yOffset, style) {
+      const cx = rng() * w;
+      const cy = yOffset + rng() * CHUNK_H;
+      const dir = rng() * Math.PI * 2;
+      const drops = 8 + Math.floor(rng() * 18);
+      c.save();
+      c.fillStyle = style.color;
+      c.globalAlpha = style.alpha * 0.85;
+      for (let i = 0; i < drops; i++) {
+        const spread = (rng() - 0.5) * 1.1;
+        const dist = Math.pow(rng(), 1.4) * 95;
+        const dx = cx + Math.cos(dir + spread) * dist;
+        const dy = cy + Math.sin(dir + spread) * dist;
+        const r = Math.max(0.7, (1 - dist / 110) * (1.2 + rng() * 4.8));
+        c.beginPath();
+        c.ellipse(dx, dy, r * (1 + rng() * 0.5), r, dir + spread, 0, Math.PI * 2);
+        c.fill();
+      }
+      c.restore();
+    }
+
+    function renderChunk(chunkIndex) {
+      const off = document.createElement('canvas');
+      off.width = Math.max(1, Math.ceil(viewW * dpr));
+      off.height = Math.ceil((CHUNK_H + BLEED * 2) * dpr);
+      const c = off.getContext('2d');
+      c.scale(dpr, dpr);
+
+      const seed = (pageSeed ^ Math.imul(chunkIndex + 10007, 0x9e3779b1)) >>> 0;
+      const rng = mulberry32(seed);
+      const density = Math.max(0.65, Math.min(1.5, viewW / 1100));
+
+      // Layer 1: Broad atmospheric under-pours
+      const underCount = Math.round(7 * density);
+      for (let i = 0; i < underCount; i++) {
+        drawDripRibbon(
+          c,
+          rng,
+          viewW,
+          BLEED,
+          { color: pick(rng, UNDER_PALETTE), alpha: 1 },
+          18 + Math.floor(rng() * 16),
+          5.5 + rng() * 5.0
+        );
+      }
+
+      // Layer 2: Primary sweeping enamel drip ribbons
+      const dripCount = Math.round(28 * density);
+      for (let i = 0; i < dripCount; i++) {
+        const style = pick(rng, DRIP_PALETTE);
+        drawDripRibbon(
+          c,
+          rng,
+          viewW,
+          BLEED,
+          style,
+          24 + Math.floor(rng() * 34),
+          (1.2 + rng() * 2.6) * style.weight
+        );
+      }
+
+      // Layer 3: Whipped splatter bursts
+      const burstCount = Math.round(18 * density);
+      for (let i = 0; i < burstCount; i++) {
+        drawSplatterBurst(c, rng, viewW, BLEED, pick(rng, DRIP_PALETTE));
+      }
+
+      // Layer 4: Fine high-energy ink & ivory filaments
+      const fineCount = Math.round(16 * density);
+      for (let i = 0; i < fineCount; i++) {
+        const style = pick(rng, DRIP_PALETTE);
+        drawDripRibbon(
+          c,
+          rng,
+          viewW,
+          BLEED,
+          { color: style.color, alpha: style.alpha * 0.9 },
+          30 + Math.floor(rng() * 28),
+          0.55 + rng() * 0.85
+        );
+      }
+
+      return off;
+    }
+
+    function getChunk(idx) {
+      let tile = chunkCache.get(idx);
+      if (!tile) {
+        tile = renderChunk(idx);
+        chunkCache.set(idx, tile);
+      }
+      return tile;
+    }
+
+    let rafPending = false;
+    function drawViewport() {
+      rafPending = false;
+      const scrollY = window.scrollY || window.pageYOffset || 0;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.fillStyle = '#0b0f18';
+      ctx.fillRect(0, 0, viewW, viewH);
+
+      const firstChunk = Math.floor((scrollY - BLEED) / CHUNK_H);
+      const lastChunk = Math.floor((scrollY + viewH + BLEED) / CHUNK_H);
+
+      for (let idx = firstChunk; idx <= lastChunk; idx++) {
+        const tile = getChunk(idx);
+        const destY = idx * CHUNK_H - BLEED - scrollY;
+        ctx.drawImage(tile, 0, destY, viewW, CHUNK_H + BLEED * 2);
+      }
+
+      // Evict far-away chunks so memory stays tiny during infinite scroll
+      if (chunkCache.size > 10) {
+        for (const key of chunkCache.keys()) {
+          if (key < firstChunk - 2 || key > lastChunk + 2) {
+            chunkCache.delete(key);
+          }
+        }
+      }
+    }
+
+    function scheduleDraw() {
+      if (!rafPending) {
+        rafPending = true;
+        requestAnimationFrame(drawViewport);
+      }
+    }
+
+    function resizeCanvas() {
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const newW = window.innerWidth;
+      const newH = window.innerHeight;
+      const widthChanged = Math.abs(newW - viewW) > 2;
+      viewW = newW;
+      viewH = newH;
+      pollockCanvas.width = Math.max(1, Math.ceil(viewW * dpr));
+      pollockCanvas.height = Math.max(1, Math.ceil(viewH * dpr));
+      if (widthChanged) chunkCache.clear();
+      drawViewport();
+    }
+
+    resizeCanvas();
+    window.addEventListener('scroll', scheduleDraw, { passive: true });
+    window.addEventListener('resize', () => {
+      clearTimeout(resizeCanvas._t);
+      resizeCanvas._t = setTimeout(resizeCanvas, 120);
+    });
+  }
+
   // Lightbox with keyboard arrow, button, and mobile swipe navigation
   const lightbox = document.getElementById('lightbox');
   const lightboxImg = document.getElementById('lightboxImg');
@@ -2268,6 +2557,7 @@ ${identity.links.map((l) => `  <link rel="me" href="${escapeHtml(l.href)}" />`).
   <link rel="stylesheet" href="/styles.css?v=${CSS_HASH}" />
 </head>
 <body>
+  <canvas id="pollockBg" class="pollock-bg" aria-hidden="true"></canvas>
   <header class="site-header">
     <div class="site-header-inner">
       <a href="/" class="brand">
