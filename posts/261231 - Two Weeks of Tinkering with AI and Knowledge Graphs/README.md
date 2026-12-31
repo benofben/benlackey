@@ -62,7 +62,7 @@ I’ve pretty much stopped using an IDE to code. I now use Antigravity. It write
 
 Writing tends to be more hands on. I may draft something (like this post) in a text editor, then dump it into Antigravity. It cleans it up and writes it where I desire. For whatever reason, the prose AI creates is still very awkward.
 
-Underlying all this is a knowledge graph. That is stored locally in [Relate](https://relatedb.ai/). It is then synced to a Neo4j Aura instance. I’m using [Aura Free](https://neo4j.com/product/auradb/) as my personal knowledge graph is not terribly large. I’m using the [Neo4j Antigravity plugin](https://github.com/neo4j/agent-skills).
+Underlying all this is a knowledge graph. That is stored locally in [Relate](https://relatedb.ai/). It is then synced to a Neo4j Aura instance. I’m using [Aura Free](https://neo4j.com/product/auradb/) as my personal knowledge graph is not terribly large. I’m using the [Neo4j Antigravity plugin](https://antigravity.google/blog/plugin-ecosystem-momentum/).
 
 ![A slice of the personal knowledge graph](kg.jpg)
 
