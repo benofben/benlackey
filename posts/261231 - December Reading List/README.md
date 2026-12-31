@@ -51,3 +51,9 @@ A curated roundup of the best articles, papers, essays, and podcasts that came t
 - [Banned Words List](https://pen.org/banned-words-list/) — PEN America.
 - [Festivus Report — December 2026 (PDF)](https://www.paul.senate.gov/wp-content/uploads/2026/12/FESTIVUS-REPORT-December-2026.pdf) — Senator Rand Paul.
 - [*Gods Don’t Give Gifts* Review](https://www.indiewire.com/criticism/movies/gods-dont-give-gifts-ai-movie-review-1235234403/) — IndieWire on the AI film.
+
+## Podcasts & Listening
+
+- [Tetragrammaton with Rick Rubin](https://www.tetragrammaton.com/) ([Playlists](https://www.tetragrammaton.com/playlists)) — especially his conversations with [Brian Chau](https://podcasts.apple.com/us/podcast/tetragrammaton-with-rick-rubin/id1671669052?i=1000805213922) and [Arianna Huffington](https://podcasts.apple.com/us/podcast/tetragrammaton-with-rick-rubin/id1671669052?i=1000806518576).
+- [A Layman Thinks About AI](https://podcasts.apple.com/us/podcast/the-memo-by-howard-marks/id1521551570?i=1000801235804) — The Memo by Howard Marks.
+- [What to Expect in 2027](https://podcasts.apple.com/us/podcast/honestly-with-bari-weiss/id1570872415?i=1000809940140) — Honestly with Bari Weiss.
