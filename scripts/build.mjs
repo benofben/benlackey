@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { marked } from 'marked';
 import sharp from 'sharp';
@@ -1446,6 +1447,9 @@ a:hover {
 }
 
 /* Comments (WOW Replies) */
+[hidden] {
+  display: none !important;
+}
 .comments-section {
   margin-top: 24px;
 }
@@ -1980,11 +1984,13 @@ const CLIENT_JS = `(() => {
     }
 
     // Capture #wowa_token=... on OAuth callback return
+    let justSignedIn = false;
     if (window.location.hash && window.location.hash.includes('wowa_token=')) {
       const params = new URLSearchParams(window.location.hash.slice(1));
       const incoming = params.get('wowa_token');
       if (incoming && decodeJwtPayload(incoming)) {
         localStorage.setItem(TOKEN_KEY, incoming);
+        justSignedIn = true;
       }
       history.replaceState(null, '', window.location.pathname + window.location.search + '#comments');
     }
@@ -1993,7 +1999,7 @@ const CLIENT_JS = `(() => {
       const auth = getStoredAuth();
       if (signinBtn) {
         const redirectUri = window.location.origin + window.location.pathname;
-        signinBtn.href = wowaIssuer + '/auth/github?redirect_uri=' + encodeURIComponent(redirectUri);
+        signinBtn.href = wowaIssuer + '/login?redirect_uri=' + encodeURIComponent(redirectUri);
       }
       if (auth) {
         if (signinWrap) signinWrap.hidden = true;
@@ -2067,6 +2073,10 @@ const CLIENT_JS = `(() => {
     }
 
     renderAuthState();
+    if (justSignedIn) {
+      commentsEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      if (textarea) setTimeout(() => textarea.focus(), 250);
+    }
 
     // Hydrate any newly committed replies from the relay (instant, before GH Pages rebuilds)
     fetch(commentsApi + '/replies?post=' + encodeURIComponent(slug))
@@ -2086,6 +2096,10 @@ const CLIENT_JS = `(() => {
           statusEl.className = 'comment-status';
         }
         renderAuthState();
+    if (justSignedIn) {
+      commentsEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      if (textarea) setTimeout(() => textarea.focus(), 250);
+    }
       });
     }
 
@@ -2095,6 +2109,10 @@ const CLIENT_JS = `(() => {
         const auth = getStoredAuth();
         if (!auth) {
           renderAuthState();
+    if (justSignedIn) {
+      commentsEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      if (textarea) setTimeout(() => textarea.focus(), 250);
+    }
           return;
         }
         const body = (textarea.value || '').trim();
@@ -2118,6 +2136,10 @@ const CLIENT_JS = `(() => {
             if (res.status === 401) {
               localStorage.removeItem(TOKEN_KEY);
               renderAuthState();
+    if (justSignedIn) {
+      commentsEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      if (textarea) setTimeout(() => textarea.focus(), 250);
+    }
             }
             throw new Error(data.error || 'Failed to publish reply (' + res.status + ')');
           }
@@ -2138,6 +2160,8 @@ const CLIENT_JS = `(() => {
 `;
 
 const CALENDAR_SVG = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>`;
+const CSS_HASH = crypto.createHash('sha256').update(CSS).digest('hex').slice(0, 8);
+const JS_HASH = crypto.createHash('sha256').update(CLIENT_JS).digest('hex').slice(0, 8);
 const EXTERNAL_SVG = `<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>`;
 const SEARCH_SVG = `<svg class="feed-search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>`;
 
@@ -2215,7 +2239,7 @@ ${identity.links.map((l) => `  <link rel="me" href="${escapeHtml(l.href)}" />`).
   <meta name="twitter:title" content="${safeOgTitle}" />
   <meta name="twitter:description" content="${safeDesc}" />
   <meta name="twitter:image" content="${safeImg}" />
-  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/styles.css?v=${CSS_HASH}" />
 </head>
 <body>
   <header class="site-header">
@@ -2252,7 +2276,7 @@ ${identity.links.map((l) => `  <link rel="me" href="${escapeHtml(l.href)}" />`).
     <div id="lightboxCounter" class="feed-lightbox-counter" hidden></div>
   </div>
 
-  <script src="/app.js" defer></script>
+  <script src="/app.js?v=${JS_HASH}" defer></script>
 </body>
 </html>
 `;
@@ -2503,13 +2527,13 @@ function renderCommentsSection(post) {
     )
     .join('\n');
 
-  const signinUrl = `${WOWA_ISSUER}/auth/github?redirect_uri=${encodeURIComponent(`${SITE_URL}${post.url}`)}`;
+  const signinUrl = `${WOWA_ISSUER}/login?redirect_uri=${encodeURIComponent(`${SITE_URL}${post.url}`)}`;
 
   return `
     <section class="feed-card comments-section" id="comments" data-post-slug="${escapeHtml(post.slug)}" data-wowa-issuer="${escapeHtml(WOWA_ISSUER)}" data-comments-api="${escapeHtml(COMMENTS_API)}">
       <div class="comments-header">
         <h2 class="comments-title">Replies (<span id="commentsCount">${replies.length}</span>)</h2>
-        <span class="comments-subtitle">Open WOW Markdown · WOWA Auth</span>
+        <span class="comments-subtitle">Open WOW Markdown · WOW Auth</span>
       </div>
       <div class="comments-list" id="commentsList">
         ${itemsHtml}
@@ -2517,8 +2541,8 @@ function renderCommentsSection(post) {
       <p class="comments-empty" id="commentsEmpty"${replies.length > 0 ? ' hidden' : ''}>No replies yet. Be the first to reply.</p>
       <div class="comment-composer">
         <div class="comment-signin-row" id="commentSigninWrap">
-          <a class="btn comment-btn-primary" id="commentSigninBtn" href="${escapeHtml(signinUrl)}">Sign in with GitHub to reply</a>
-          <span class="comments-subtitle">Verified via WOWA · stored as open Markdown in Git</span>
+          <a class="btn comment-btn-primary" id="commentSigninBtn" href="${escapeHtml(signinUrl)}">Sign in with WOW Auth</a>
+          <span class="comments-subtitle">GitHub, Google &amp; more · stored as open Markdown in Git</span>
         </div>
         <div id="commentFormWrap" hidden>
           <div class="comment-user-bar">
