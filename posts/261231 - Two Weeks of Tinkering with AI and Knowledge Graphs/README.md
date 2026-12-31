@@ -14,7 +14,7 @@ We bought a house in 2022. It’s in Tacoma near what was an entirely closed tra
 
 ## JRUCS
 
-I really like games. In January last year I began using AI to build a new card game, JRUCS Alchemy. Over the past few weeks, things have gotten much more rapid. I’ve improved the website. I’ve designed a new game, JRUCS Megafauna. You play a park ranger introducing extinct megafauna into national parks. I printed a prototype, cajoled my wife into testing it and then iterated. I’m currently waiting for 6x decks to get here from a printer.
+I really like games. In January last year I began using AI to build a new card game, JRUCS Alchemy. Over the past few weeks, things have gotten much more rapid. I’ve improved the website. I’ve designed a new game, [JRUCS Megafauna](https://jrucs.com/sets/megafauna). You play a park ranger introducing extinct megafauna into national parks. I printed a prototype, cajoled my wife into testing it and then iterated. I’m currently waiting for 6x decks to get here from a printer.
 
 [https://jrucs.com/](https://jrucs.com/)
 
