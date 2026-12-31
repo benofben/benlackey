@@ -862,7 +862,8 @@ a:hover {
 .feed-search-wrap {
   position: relative;
   flex: 1;
-  min-width: 220px;
+  min-width: 0;
+  width: 100%;
 }
 
 .feed-search-icon {
@@ -918,6 +919,8 @@ a:hover {
   flex-direction: column;
   gap: 10px;
   margin-bottom: 20px;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .search-results[hidden] {
@@ -932,6 +935,9 @@ a:hover {
   border-radius: var(--radius-sm);
   color: var(--text-primary);
   transition: border-color 0.15s ease;
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
 }
 
 .search-result-item:hover {
@@ -945,16 +951,20 @@ a:hover {
   gap: 12px;
   align-items: baseline;
   margin-bottom: 4px;
+  min-width: 0;
 }
 
 .search-result-title {
   font-weight: 600;
   color: var(--text-primary);
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .search-result-excerpt {
   font-size: 0.86rem;
   color: var(--text-secondary);
+  overflow-wrap: anywhere;
 }
 
 .feed-list {
@@ -1275,6 +1285,8 @@ a:hover {
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-sm);
   transition: border-color 0.15s ease;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .archive-item[hidden] {
@@ -1288,6 +1300,8 @@ a:hover {
 .archive-title {
   font-weight: 600;
   color: var(--text-primary);
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .archive-title:hover {
@@ -1303,7 +1317,7 @@ a:hover {
 
 .feed-post-nav {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 14px;
   margin-top: 24px;
 }
@@ -1318,6 +1332,7 @@ a:hover {
   border-radius: var(--radius-md);
   color: var(--text-primary);
   transition: border-color 0.15s ease;
+  min-width: 0;
 }
 
 .feed-nav-card:hover {
@@ -1340,6 +1355,7 @@ a:hover {
 .feed-nav-title {
   font-weight: 600;
   font-size: 0.94rem;
+  overflow-wrap: anywhere;
 }
 
 .feed-lightbox {
@@ -1651,7 +1667,17 @@ a:hover {
     grid-template-columns: 1fr;
   }
   .feed-post-nav {
-    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .feed-nav-card {
+    padding: 12px;
+  }
+  .feed-nav-title {
+    font-size: 0.86rem;
+  }
+  .search-result-top {
+    flex-direction: column;
+    gap: 2px;
   }
   .archive-item {
     flex-direction: column;
