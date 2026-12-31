@@ -6,6 +6,7 @@ import sharp from 'sharp';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const POSTS_DIR = path.join(ROOT, 'posts');
+const REPLIES_DIR = path.join(ROOT, 'replies');
 const IDENTITY_DIR = path.join(ROOT, 'identity');
 const DIST_DIR = path.join(ROOT, 'dist');
 const MEDIA_DIR = path.join(DIST_DIR, 'media');
@@ -17,6 +18,8 @@ const SITE_DESCRIPTION = 'The Wide Open Web (WOW) feed for Ben Lackey.';
 const REPO_URL = 'https://github.com/benofben/benlackey';
 const REPO_RAW_BASE = 'https://raw.githubusercontent.com/benofben/benlackey/master';
 const REPO_BRANCH = 'master';
+const WOWA_ISSUER = 'https://wowa-authentication.wowa-authentication.workers.dev';
+const COMMENTS_API = 'https://wow-comments.wowa-authentication.workers.dev';
 const POSTS_PER_PAGE = 30;
 const BESPOKE_OG_LIMIT = 80;
 const LOCAL_MEDIA_POST_LIMIT = 150;
@@ -1442,6 +1445,171 @@ a:hover {
   color: var(--text-secondary);
 }
 
+/* Comments (WOW Replies) */
+.comments-section {
+  margin-top: 24px;
+}
+.comments-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+.comments-title {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+.comments-subtitle {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+.comments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.comments-empty {
+  margin: 0 0 16px;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+.comment-item {
+  padding: 14px 16px;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+}
+.comment-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+  font-size: 0.84rem;
+}
+.comment-avatar {
+  width: 26px;
+  height: 26px;
+  border-radius: 999px;
+  object-fit: cover;
+  border: 1px solid var(--border-subtle);
+  flex-shrink: 0;
+}
+.comment-author {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+.comment-handle {
+  color: var(--text-muted);
+  font-size: 0.78rem;
+}
+.comment-date {
+  margin-left: auto;
+  color: var(--text-muted);
+  font-size: 0.78rem;
+}
+.comment-body {
+  font-size: 0.94rem;
+  color: var(--text-primary);
+  line-height: 1.6;
+}
+.comment-body p {
+  margin: 0 0 10px;
+}
+.comment-body p:last-child {
+  margin-bottom: 0;
+}
+.comment-composer {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-subtle);
+}
+.comment-signin-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.comment-user-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+}
+.comment-user-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.comment-textarea {
+  width: 100%;
+  min-height: 96px;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: 0.94rem;
+  line-height: 1.5;
+  resize: vertical;
+}
+.comment-textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+.comment-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 10px;
+}
+.comment-btn-primary {
+  background: var(--accent);
+  color: #0b1220;
+  border-color: var(--accent);
+  font-weight: 600;
+  cursor: pointer;
+}
+.comment-btn-primary:hover {
+  opacity: 0.92;
+  text-decoration: none;
+}
+.comment-btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.comment-signout {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  cursor: pointer;
+  padding: 2px 6px;
+}
+.comment-signout:hover {
+  color: var(--text-primary);
+  text-decoration: underline;
+}
+.comment-status {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}
+.comment-status.error {
+  color: #feb2b2;
+}
+.comment-status.ok {
+  color: var(--accent);
+}
+
 @media (max-width: 640px) {
   .site-header-inner {
     padding: 10px 14px;
@@ -1765,6 +1933,207 @@ const CLIENT_JS = `(() => {
       });
     }
   }
+
+  // WOW Comments (WOWA auth + git-native comment relay)
+  const commentsEl = document.getElementById('comments');
+  if (commentsEl) {
+    const slug = commentsEl.dataset.postSlug;
+    const wowaIssuer = commentsEl.dataset.wowaIssuer;
+    const commentsApi = commentsEl.dataset.commentsApi;
+    const listEl = document.getElementById('commentsList');
+    const emptyEl = document.getElementById('commentsEmpty');
+    const countEl = document.getElementById('commentsCount');
+    const signinWrap = document.getElementById('commentSigninWrap');
+    const signinBtn = document.getElementById('commentSigninBtn');
+    const formWrap = document.getElementById('commentFormWrap');
+    const form = document.getElementById('commentForm');
+    const textarea = document.getElementById('commentTextarea');
+    const submitBtn = document.getElementById('commentSubmitBtn');
+    const signoutBtn = document.getElementById('commentSignoutBtn');
+    const userAvatar = document.getElementById('commentUserAvatar');
+    const userName = document.getElementById('commentUserName');
+    const statusEl = document.getElementById('commentStatus');
+
+    const TOKEN_KEY = 'wowa_token_v1';
+
+    function decodeJwtPayload(token) {
+      try {
+        const part = token.split('.')[1];
+        const b64 = part.replace(/-/g, '+').replace(/_/g, '/');
+        const padded = b64 + '==='.slice((b64.length + 3) % 4);
+        const bytes = Uint8Array.from(atob(padded), (c) => c.charCodeAt(0));
+        return JSON.parse(new TextDecoder().decode(bytes));
+      } catch {
+        return null;
+      }
+    }
+
+    function getStoredAuth() {
+      const token = localStorage.getItem(TOKEN_KEY);
+      if (!token) return null;
+      const payload = decodeJwtPayload(token);
+      if (!payload || (payload.exp && payload.exp * 1000 < Date.now() + 15000)) {
+        localStorage.removeItem(TOKEN_KEY);
+        return null;
+      }
+      return { token, payload };
+    }
+
+    // Capture #wowa_token=... on OAuth callback return
+    if (window.location.hash && window.location.hash.includes('wowa_token=')) {
+      const params = new URLSearchParams(window.location.hash.slice(1));
+      const incoming = params.get('wowa_token');
+      if (incoming && decodeJwtPayload(incoming)) {
+        localStorage.setItem(TOKEN_KEY, incoming);
+      }
+      history.replaceState(null, '', window.location.pathname + window.location.search + '#comments');
+    }
+
+    function renderAuthState() {
+      const auth = getStoredAuth();
+      if (signinBtn) {
+        const redirectUri = window.location.origin + window.location.pathname;
+        signinBtn.href = wowaIssuer + '/auth/github?redirect_uri=' + encodeURIComponent(redirectUri);
+      }
+      if (auth) {
+        if (signinWrap) signinWrap.hidden = true;
+        if (formWrap) formWrap.hidden = false;
+        if (userName) userName.textContent = (auth.payload.name || auth.payload.handle || 'Signed in') + ' (' + (auth.payload.handle || '') + ')';
+        if (userAvatar) {
+          if (auth.payload.avatar) {
+            userAvatar.src = auth.payload.avatar;
+            userAvatar.hidden = false;
+          } else {
+            userAvatar.hidden = true;
+          }
+        }
+      } else {
+        if (signinWrap) signinWrap.hidden = false;
+        if (formWrap) formWrap.hidden = true;
+      }
+    }
+
+    function escHtml(s) {
+      return String(s || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function formatReplyDate(iso) {
+      const d = new Date(iso);
+      if (Number.isNaN(d.getTime())) return iso || '';
+      return d.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' });
+    }
+
+    function renderPlainMarkdown(body) {
+      return String(body || '')
+        .trim()
+        .split(/\\n{2,}/)
+        .map((p) => '<p>' + escHtml(p).replace(/\\n/g, '<br>') + '</p>')
+        .join('');
+    }
+
+    function appendReplyNode(reply) {
+      if (!listEl || !reply || !reply.id) return;
+      if (listEl.querySelector('[data-reply-id="' + CSS.escape(reply.id) + '"]')) return;
+      if (emptyEl) emptyEl.hidden = true;
+      const art = document.createElement('article');
+      art.className = 'comment-item';
+      art.dataset.replyId = reply.id;
+      const avatarHtml = reply.authorAvatar
+        ? '<img class="comment-avatar" src="' + escHtml(reply.authorAvatar) + '" alt="" loading="lazy">'
+        : '';
+      const authorLabel = reply.authorUrl
+        ? '<a class="comment-author" href="' + escHtml(reply.authorUrl) + '" target="_blank" rel="noreferrer">' + escHtml(reply.authorName || reply.author) + '</a>'
+        : '<span class="comment-author">' + escHtml(reply.authorName || reply.author) + '</span>';
+      const dateLink = reply.githubUrl
+        ? '<a class="comment-date" href="' + escHtml(reply.githubUrl) + '" target="_blank" rel="noreferrer" title="View raw Markdown on GitHub">' + escHtml(formatReplyDate(reply.date)) + '</a>'
+        : '<time class="comment-date" datetime="' + escHtml(reply.date) + '">' + escHtml(formatReplyDate(reply.date)) + '</time>';
+      art.innerHTML =
+        '<div class="comment-meta">' +
+        avatarHtml +
+        authorLabel +
+        '<span class="comment-handle">' + escHtml(reply.author) + '</span>' +
+        dateLink +
+        '</div>' +
+        '<div class="comment-body">' + renderPlainMarkdown(reply.body) + '</div>';
+      listEl.appendChild(art);
+      if (countEl) {
+        const total = listEl.querySelectorAll('.comment-item').length;
+        countEl.textContent = String(total);
+      }
+    }
+
+    renderAuthState();
+
+    // Hydrate any newly committed replies from the relay (instant, before GH Pages rebuilds)
+    fetch(commentsApi + '/replies?post=' + encodeURIComponent(slug))
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data) => {
+        if (data && Array.isArray(data.replies)) {
+          data.replies.forEach(appendReplyNode);
+        }
+      })
+      .catch(() => {});
+
+    if (signoutBtn) {
+      signoutBtn.addEventListener('click', () => {
+        localStorage.removeItem(TOKEN_KEY);
+        if (statusEl) {
+          statusEl.textContent = '';
+          statusEl.className = 'comment-status';
+        }
+        renderAuthState();
+      });
+    }
+
+    if (form) {
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const auth = getStoredAuth();
+        if (!auth) {
+          renderAuthState();
+          return;
+        }
+        const body = (textarea.value || '').trim();
+        if (!body) return;
+
+        submitBtn.disabled = true;
+        statusEl.className = 'comment-status';
+        statusEl.textContent = 'Publishing to git…';
+
+        try {
+          const res = await fetch(commentsApi + '/replies', {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              Authorization: 'Bearer ' + auth.token,
+            },
+            body: JSON.stringify({ post: slug, body }),
+          });
+          const data = await res.json().catch(() => ({}));
+          if (!res.ok) {
+            if (res.status === 401) {
+              localStorage.removeItem(TOKEN_KEY);
+              renderAuthState();
+            }
+            throw new Error(data.error || 'Failed to publish reply (' + res.status + ')');
+          }
+          appendReplyNode(data.reply);
+          textarea.value = '';
+          statusEl.className = 'comment-status ok';
+          statusEl.textContent = 'Reply saved to GitHub!';
+        } catch (err) {
+          statusEl.className = 'comment-status error';
+          statusEl.textContent = err.message || 'Could not post reply.';
+        } finally {
+          submitBtn.disabled = false;
+        }
+      });
+    }
+  }
 })();
 `;
 
@@ -2067,6 +2436,110 @@ function renderArchivePage(posts, identity) {
   });
 }
 
+function loadRepliesForSlug(slug) {
+  const dir = path.join(REPLIES_DIR, slug);
+  if (!fs.existsSync(dir)) return [];
+  const files = fs
+    .readdirSync(dir)
+    .filter((f) => f.endsWith('.md'))
+    .sort();
+  const replies = [];
+  for (const file of files) {
+    const raw = fs.readFileSync(path.join(dir, file), 'utf8');
+    const lines = raw.split(/\r?\n/);
+    const meta = {};
+    let i = 0;
+    while (i < lines.length) {
+      const trimmed = lines[i].trim();
+      if (!trimmed) {
+        i++;
+        continue;
+      }
+      const m = trimmed.match(/^<!--\s*([a-zA-Z0-9_-]+)\s*:\s*(.+?)\s*-->$/);
+      if (m) {
+        meta[m[1].toLowerCase()] = m[2].trim();
+        i++;
+        continue;
+      }
+      break;
+    }
+    const bodyMd = lines.slice(i).join('\n').trim();
+    const id = meta.id || file.replace(/\.md$/i, '');
+    const relPath = `replies/${slug}/${file}`;
+    replies.push({
+      id,
+      author: meta.author || 'anonymous',
+      authorName: meta['author-name'] || meta.author || 'Anonymous',
+      authorAvatar: meta['author-avatar'] || '',
+      authorUrl: meta['author-url'] || '',
+      date: meta.date || '',
+      dateShort: meta.date ? formatDateShort(meta.date) : '',
+      bodyHtml: marked.parse(bodyMd),
+      githubUrl: `${REPO_URL}/blob/${REPO_BRANCH}/${encodeGithubPath(relPath)}`,
+    });
+  }
+  replies.sort((a, b) => (a.date || a.id).localeCompare(b.date || b.id));
+  return replies;
+}
+
+function renderCommentsSection(post) {
+  const replies = loadRepliesForSlug(post.slug);
+  const itemsHtml = replies
+    .map(
+      (r) => `
+        <article class="comment-item" data-reply-id="${escapeHtml(r.id)}">
+          <div class="comment-meta">
+            ${r.authorAvatar ? `<img class="comment-avatar" src="${escapeHtml(r.authorAvatar)}" alt="" loading="lazy">` : ''}
+            ${
+              r.authorUrl
+                ? `<a class="comment-author" href="${escapeHtml(r.authorUrl)}" target="_blank" rel="noreferrer">${escapeHtml(r.authorName)}</a>`
+                : `<span class="comment-author">${escapeHtml(r.authorName)}</span>`
+            }
+            <span class="comment-handle">${escapeHtml(r.author)}</span>
+            <a class="comment-date" href="${escapeHtml(r.githubUrl)}" target="_blank" rel="noreferrer" title="View raw Markdown on GitHub">${escapeHtml(r.dateShort || r.date)}</a>
+          </div>
+          <div class="comment-body">${r.bodyHtml}</div>
+        </article>`
+    )
+    .join('\n');
+
+  const signinUrl = `${WOWA_ISSUER}/auth/github?redirect_uri=${encodeURIComponent(`${SITE_URL}${post.url}`)}`;
+
+  return `
+    <section class="feed-card comments-section" id="comments" data-post-slug="${escapeHtml(post.slug)}" data-wowa-issuer="${escapeHtml(WOWA_ISSUER)}" data-comments-api="${escapeHtml(COMMENTS_API)}">
+      <div class="comments-header">
+        <h2 class="comments-title">Replies (<span id="commentsCount">${replies.length}</span>)</h2>
+        <span class="comments-subtitle">Open WOW Markdown · WOWA Auth</span>
+      </div>
+      <div class="comments-list" id="commentsList">
+        ${itemsHtml}
+      </div>
+      <p class="comments-empty" id="commentsEmpty"${replies.length > 0 ? ' hidden' : ''}>No replies yet. Be the first to reply.</p>
+      <div class="comment-composer">
+        <div class="comment-signin-row" id="commentSigninWrap">
+          <a class="btn comment-btn-primary" id="commentSigninBtn" href="${escapeHtml(signinUrl)}">Sign in with GitHub to reply</a>
+          <span class="comments-subtitle">Verified via WOWA · stored as open Markdown in Git</span>
+        </div>
+        <div id="commentFormWrap" hidden>
+          <div class="comment-user-bar">
+            <div class="comment-user-info">
+              <img class="comment-avatar" id="commentUserAvatar" src="" alt="" hidden>
+              <span id="commentUserName"></span>
+            </div>
+            <button type="button" class="comment-signout" id="commentSignoutBtn">Sign out</button>
+          </div>
+          <form id="commentForm">
+            <textarea class="comment-textarea" id="commentTextarea" placeholder="Write a reply (Markdown supported)…" required maxlength="10000"></textarea>
+            <div class="comment-actions">
+              <span class="comment-status" id="commentStatus"></span>
+              <button type="submit" class="btn comment-btn-primary" id="commentSubmitBtn">Post reply</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>`;
+}
+
 function renderPostPage(post, newerPost, olderPost, identity) {
   const body = `
   <section class="banner">
@@ -2094,6 +2567,8 @@ function renderPostPage(post, newerPost, olderPost, identity) {
       ${renderGallery(post.galleryImages, post.title)}
       ${post.originHtml ? `<p class="post-origin">${post.originHtml}</p>` : ''}
     </article>
+
+    ${renderCommentsSection(post)}
 
     <nav class="feed-post-nav" aria-label="Adjacent posts">
       ${
