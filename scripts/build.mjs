@@ -84,7 +84,7 @@ async function makeCircularAvatar(avatarPath, size) {
     .toBuffer();
 }
 
-async function generateTextOgCard({ outFile, avatarBuf, title, subtitle, excerpt }) {
+async function generateTextOgCard({ outFile, bgPath, avatarBuf, title, subtitle, excerpt }) {
   const W = 1200;
   const H = 630;
   const titleLines = wrapText(title, 28, 3);
@@ -97,7 +97,7 @@ async function generateTextOgCard({ outFile, avatarBuf, title, subtitle, excerpt
   const titleSvg = titleLines
     .map(
       (line, i) =>
-        `<text x="80" y="${titleStartY + i * titleLineHeight}" font-family="${FONT}" font-size="56" font-weight="700" fill="#edf2f7">${escapeXml(line)}</text>`
+        `<text x="80" y="${titleStartY + i * titleLineHeight}" font-family="${FONT}" font-size="56" font-weight="700" fill="#f7fafc">${escapeXml(line)}</text>`
     )
     .join('\n');
 
@@ -105,10 +105,11 @@ async function generateTextOgCard({ outFile, avatarBuf, title, subtitle, excerpt
   const excerptSvg = excerptLines
     .map(
       (line, i) =>
-        `<text x="80" y="${excerptStartY + i * 38}" font-family="${FONT}" font-size="27" font-weight="400" fill="#94a3b8">${escapeXml(line)}</text>`
+        `<text x="80" y="${excerptStartY + i * 38}" font-family="${FONT}" font-size="27" font-weight="400" fill="#cbd5e1">${escapeXml(line)}</text>`
     )
     .join('\n');
 
+  const hasBg = bgPath && fs.existsSync(bgPath);
   const svg = Buffer.from(`<svg width="${W}" height="${H}" xmlns="http://www.w3.org/2000/svg">
     <defs>
       <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -116,17 +117,64 @@ async function generateTextOgCard({ outFile, avatarBuf, title, subtitle, excerpt
         <stop offset="100%" stop-color="#0a0f18"/>
       </linearGradient>
     </defs>
-    <rect width="100%" height="100%" fill="url(#bg)"/>
-    <rect x="0" y="0" width="1200" height="8" fill="#6ee7b7"/>
-    <rect x="44" y="44" width="1112" height="542" rx="20" fill="#111927" stroke="rgba(255,255,255,0.09)" stroke-width="2"/>
-    <text x="182" y="114" font-family="${FONT}" font-size="28" font-weight="700" fill="#edf2f7">Ben Lackey</text>
+    ${hasBg ? '' : '<rect width="100%" height="100%" fill="url(#bg)"/>'}
+    <rect x="0" y="0" width="1200" height="6" fill="#6ee7b7"/>
+    <rect x="44" y="44" width="1112" height="542" rx="20" fill="${hasBg ? 'rgba(15, 14, 26, 0.74)' : '#111927'}" stroke="rgba(230, 220, 200, 0.22)" stroke-width="2"/>
+    <text x="182" y="114" font-family="${FONT}" font-size="28" font-weight="700" fill="#f7fafc">Ben Lackey</text>
     <text x="182" y="148" font-family="${FONT}" font-size="21" font-weight="500" fill="#6ee7b7">${escapeXml(subtitle)}</text>
     ${titleSvg}
     ${excerptSvg}
   </svg>`);
 
-  const composites = avatarBuf ? [{ input: avatarBuf, left: 80, top: 82 }] : [];
-  await sharp(svg).composite(composites).jpeg({ quality: 88, mozjpeg: true }).toFile(outFile);
+  if (hasBg) {
+    const composites = [{ input: svg, left: 0, top: 0 }];
+    if (avatarBuf) composites.push({ input: avatarBuf, left: 80, top: 82 });
+    await sharp(bgPath)
+      .resize(W, H, { fit: 'cover', position: 'center' })
+      .composite(composites)
+      .jpeg({ quality: 88, mozjpeg: true })
+      .toFile(outFile);
+  } else {
+    const composites = avatarBuf ? [{ input: avatarBuf, left: 80, top: 82 }] : [];
+    await sharp(svg).composite(composites).jpeg({ quality: 88, mozjpeg: true }).toFile(outFile);
+  }
+}
+
+async function generateHomeOgCard({ outFile, bgPath, avatarPath, postCount }) {
+  const W = 1200;
+  const H = 630;
+  const FONT =
+    "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Liberation Sans', 'DejaVu Sans', Helvetica, Arial, sans-serif";
+
+  const avatarSize = 112;
+  const avatarBuf = avatarPath && fs.existsSync(avatarPath) ? await makeCircularAvatar(avatarPath, avatarSize) : null;
+
+  const overlaySvg = Buffer.from(`<svg width="${W}" height="${H}" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="scrim" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#0b0914" stop-opacity="0.05"/>
+        <stop offset="48%" stop-color="#0b0914" stop-opacity="0.18"/>
+        <stop offset="100%" stop-color="#0b0914" stop-opacity="0.88"/>
+      </linearGradient>
+    </defs>
+    <rect width="100%" height="100%" fill="url(#scrim)"/>
+    <rect x="0" y="0" width="1200" height="6" fill="#6ee7b7"/>
+    <circle cx="${72 + avatarSize / 2}" cy="${472 + avatarSize / 2}" r="${avatarSize / 2 + 4}" fill="none" stroke="rgba(230, 220, 200, 0.85)" stroke-width="3"/>
+    <text x="212" y="520" font-family="${FONT}" font-size="56" font-weight="800" fill="#f7fafc" letter-spacing="-0.5">Ben Lackey</text>
+    <text x="214" y="564" font-family="${FONT}" font-size="27" font-weight="600" fill="#6ee7b7">benlackey.com</text>
+    <text x="424" y="564" font-family="${FONT}" font-size="24" font-weight="400" fill="#cbd5e1">·  ${escapeXml(postCount.toLocaleString())} posts · Wide Open Web</text>
+  </svg>`);
+
+  const composites = [{ input: overlaySvg, left: 0, top: 0 }];
+  if (avatarBuf) {
+    composites.push({ input: avatarBuf, left: 72, top: 472 });
+  }
+
+  await sharp(bgPath)
+    .resize(W, H, { fit: 'cover', position: 'center' })
+    .composite(composites)
+    .jpeg({ quality: 88, mozjpeg: true })
+    .toFile(outFile);
 }
 
 async function generateImageOgCard(srcImgPath, outFile) {
@@ -3059,7 +3107,7 @@ function renderFeedPage(pagePosts, totalPosts, pageNum, totalPages, identity) {
     title: pageNum === 1 ? SITE_TITLE : `Page ${pageNum} — ${SITE_TITLE}`,
     description: SITE_DESCRIPTION,
     url: pageUrl,
-    image: `${SITE_URL}/og/home.jpg`,
+    image: `${SITE_URL}/og/home.jpg?v=2`,
     activeNav: 'feed',
     identity,
     body,
@@ -3130,7 +3178,7 @@ function renderArchivePage(posts, identity) {
     title: `Archive — ${SITE_TITLE}`,
     description: `All ${posts.length.toLocaleString()} posts on benlackey.com.`,
     url: `${SITE_URL}/posts/`,
-    image: `${SITE_URL}/og/home.jpg`,
+    image: `${SITE_URL}/og/home.jpg?v=2`,
     activeNav: 'archive',
     identity,
     body,
@@ -3350,7 +3398,7 @@ function render404Page(posts, identity) {
     title: `Not Found — ${SITE_TITLE}`,
     description: SITE_DESCRIPTION,
     url: `${SITE_URL}/`,
-    image: `${SITE_URL}/og/home.jpg`,
+    image: `${SITE_URL}/og/home.jpg?v=2`,
     activeNav: '',
     identity,
     body,
@@ -3568,13 +3616,23 @@ async function main() {
     fs.writeFileSync(path.join(DIST_DIR, 'apple-touch-icon.png'), await makeCircularAvatar(avatarSrc, 180));
   }
 
-  await generateTextOgCard({
-    outFile: path.join(OG_DIR, 'home.jpg'),
-    avatarBuf,
-    title: 'benlackey.com',
-    subtitle: `${posts.length.toLocaleString()} posts · Wide Open Web feed`,
-    excerpt: SITE_DESCRIPTION,
-  });
+  const ogBgPath = path.join(IDENTITY_DIR, 'og-bg.jpg');
+  if (fs.existsSync(ogBgPath)) {
+    await generateHomeOgCard({
+      outFile: path.join(OG_DIR, 'home.jpg'),
+      bgPath: ogBgPath,
+      avatarPath: avatarSrc,
+      postCount: posts.length,
+    });
+  } else {
+    await generateTextOgCard({
+      outFile: path.join(OG_DIR, 'home.jpg'),
+      avatarBuf,
+      title: 'benlackey.com',
+      subtitle: `${posts.length.toLocaleString()} posts · Wide Open Web feed`,
+      excerpt: SITE_DESCRIPTION,
+    });
+  }
 
   // Assign OG images: bespoke 1200x630 cards for latest posts; direct lead JPEG or home.jpg for older archive
   for (let i = 0; i < posts.length; i++) {
@@ -3593,6 +3651,7 @@ async function main() {
       if (!generated) {
         await generateTextOgCard({
           outFile: ogOut,
+          bgPath: ogBgPath,
           avatarBuf,
           title: post.title,
           subtitle: `benlackey.com · ${post.dateShort}`,
