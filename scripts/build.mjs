@@ -850,7 +850,7 @@ a:hover {
   z-index: 0;
   pointer-events: none;
   background-color: #1c1724;
-  background-image: url('/media/space-bg.jpg?v=3');
+  background-image: url('/media/space-bg.jpg?v=4');
   background-repeat: repeat-y;
   background-position: center 0px;
   background-size: max(100vw, 1280px) auto;
