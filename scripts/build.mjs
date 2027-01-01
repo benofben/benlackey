@@ -332,7 +332,9 @@ function renderVCard(identity) {
     lines.push(`NICKNAME:${escapeVCard(identity.handle)}`);
   }
   if (identity.id) {
-    lines.push(`URL;TYPE=home:${identity.id}`);
+    const cleanId = identity.id.replace(/\/+$/, '');
+    lines.push(`SOURCE:${cleanId}/identity.vcf`);
+    lines.push(`URL;TYPE=home:${cleanId}`);
   }
   if (identity.email) {
     lines.push(`EMAIL:${escapeVCard(identity.email)}`);
@@ -2975,7 +2977,10 @@ function renderFeedPage(pagePosts, totalPosts, pageNum, totalPages, identity) {
       <div class="qr-modal-svg">
         <img src="/identity/qr.svg" alt="QR code for benlackey.com vCard" />
       </div>
-      <a href="/identity.vcf" download="benlackey.vcf" class="btn">Download identity.vcf</a>
+      <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap">
+        <a href="/identity.vcf" download="benlackey.vcf" class="btn">Download vCard</a>
+        <a href="/card/" class="btn">Full-Screen Card</a>
+      </div>
     </div>
   </div>`
       : `<section class="banner">
@@ -3345,6 +3350,163 @@ ${items}
 `;
 }
 
+function renderShareCardPage(identity) {
+  const pills = identity.links
+    .map(
+      (l) =>
+        `<a href="${escapeHtml(l.href)}" target="_blank" rel="me noreferrer" class="card-pill">${escapeHtml(l.label)}</a>`
+    )
+    .join('\n        ');
+
+  return `<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>${escapeHtml(identity.name)} — Contact Card</title>
+  <meta name="description" content="Scan or tap to save ${escapeHtml(identity.name)}'s Wide Open Web contact card." />
+  <meta name="theme-color" content="#0b0e14" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="${escapeHtml(identity.name)}" />
+  <link rel="manifest" href="/card/manifest.webmanifest" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png" />
+  <link rel="alternate" type="text/vcard" title="${escapeHtml(identity.name)} vCard" href="/identity.vcf" />
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background: #0b0e14;
+      color: #eef2f7;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .share-card {
+      width: 100%;
+      max-width: 380px;
+      background: #121722;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 22px;
+      padding: 28px 24px 24px;
+      text-align: center;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+    .avatar {
+      width: 80px;
+      height: 80px;
+      border-radius: 999px;
+      object-fit: cover;
+      border: 2px solid rgba(255, 255, 255, 0.22);
+      margin-bottom: 12px;
+    }
+    h1 { margin: 0 0 4px; font-size: 1.45rem; letter-spacing: -0.02em; }
+    .domain { color: #60a5fa; text-decoration: none; font-size: 0.9rem; }
+    .qr-wrap {
+      width: 224px;
+      height: 224px;
+      margin: 18px auto;
+      background: #fff;
+      border-radius: 16px;
+      padding: 10px;
+    }
+    .qr-wrap img { width: 100%; height: 100%; display: block; }
+    .actions { display: flex; gap: 10px; justify-content: center; margin-bottom: 16px; }
+    .btn {
+      flex: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 14px;
+      border-radius: 12px;
+      font: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: #182030;
+      color: #eef2f7;
+    }
+    .btn-primary {
+      background: #3b82f6;
+      border-color: #3b82f6;
+      color: #fff;
+    }
+    .pills { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
+    .card-pill {
+      font-size: 0.78rem;
+      color: #b9c4d4;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      padding: 4px 10px;
+      border-radius: 999px;
+      text-decoration: none;
+    }
+    .hint { margin: 16px 0 0; font-size: 0.76rem; color: #7f8da3; }
+    .hint a { color: #7f8da3; }
+  </style>
+</head>
+<body>
+  <main class="share-card">
+    <img src="${escapeHtml(identity.avatarUrl)}" alt="${escapeHtml(identity.name)}" class="avatar" />
+    <h1>${escapeHtml(identity.name)}</h1>
+    <a href="/" class="domain">${escapeHtml(SITE_URL.replace(/^https?:\/\//, ''))}</a>
+    <div class="qr-wrap">
+      <img src="/identity/qr.svg" alt="QR code for ${escapeHtml(identity.name)} vCard" />
+    </div>
+    <div class="actions">
+      <a href="/identity.vcf" download="benlackey.vcf" class="btn btn-primary">Save Contact</a>
+      <button type="button" id="shareBtn" class="btn">Share</button>
+    </div>
+    <div class="pills">
+      ${pills}
+    </div>
+    <p class="hint">Tip: Use <strong>Add to Home Screen</strong> to keep this card handy offline · <a href="/">Back to feed</a></p>
+  </main>
+  <script>
+    const btn = document.getElementById('shareBtn');
+    if (btn) {
+      btn.addEventListener('click', async () => {
+        const shareData = { title: ${JSON.stringify(identity.name)}, text: 'Save my Wide Open Web contact card', url: ${JSON.stringify(`${SITE_URL}/card/`)} };
+        if (navigator.share) {
+          try { await navigator.share(shareData); } catch {}
+        } else if (navigator.clipboard) {
+          await navigator.clipboard.writeText(shareData.url);
+          btn.textContent = 'Link Copied';
+          setTimeout(() => { btn.textContent = 'Share'; }, 1500);
+        }
+      });
+    }
+  </script>
+</body>
+</html>`;
+}
+
+function renderShareCardManifest(identity) {
+  return JSON.stringify(
+    {
+      name: `${identity.name} — Contact Card`,
+      short_name: identity.name,
+      start_url: '/card/',
+      display: 'standalone',
+      background_color: '#0b0e14',
+      theme_color: '#0b0e14',
+      icons: [
+        { src: '/favicon-192.png', sizes: '192x192', type: 'image/png' },
+        { src: '/apple-touch-icon.png', sizes: '180x180', type: 'image/png' },
+      ],
+    },
+    null,
+    2
+  );
+}
+
 async function main() {
   const t0 = Date.now();
   fs.rmSync(DIST_DIR, { recursive: true, force: true });
@@ -3464,6 +3626,10 @@ async function main() {
   fs.writeFileSync(path.join(DIST_DIR, 'rss.xml'), renderRss(posts));
   fs.writeFileSync(path.join(DIST_DIR, 'identity.vcf'), renderVCard(identity));
   fs.writeFileSync(path.join(DIST_DIR, 'identity', 'qr.svg'), renderQrSvg(`${SITE_URL}/identity.vcf`));
+  const cardDir = path.join(DIST_DIR, 'card');
+  fs.mkdirSync(cardDir, { recursive: true });
+  fs.writeFileSync(path.join(cardDir, 'index.html'), renderShareCardPage(identity));
+  fs.writeFileSync(path.join(cardDir, 'manifest.webmanifest'), renderShareCardManifest(identity));
   const wellKnownDir = path.join(DIST_DIR, '.well-known');
   fs.mkdirSync(wellKnownDir, { recursive: true });
   fs.writeFileSync(
