@@ -849,7 +849,11 @@ a:hover {
   height: 100%;
   z-index: 0;
   pointer-events: none;
-  background: #0b0f18 url('/media/space-bg.jpg') center center / cover no-repeat;
+  background-color: #13111f;
+  background-image: url('/media/space-bg.jpg?v=2');
+  background-repeat: repeat-y;
+  background-position: center 0px;
+  background-size: max(100vw, 1280px) auto;
 }
 
 main, .site-footer {
@@ -2260,6 +2264,28 @@ const CLIENT_JS = `(() => {
       clearTimeout(resizeCanvas._t);
       resizeCanvas._t = setTimeout(resizeCanvas, 120);
     });
+  }
+
+  // Parallax endless scroll for the seamless looping retro-futurist space mural
+  const spaceBgEl = document.querySelector('.space-bg');
+  if (spaceBgEl) {
+    let spaceTicking = false;
+    function updateSpaceBg() {
+      spaceTicking = false;
+      const y = -(window.scrollY || window.pageYOffset || 0) * 0.35;
+      spaceBgEl.style.backgroundPosition = 'center ' + y.toFixed(1) + 'px';
+    }
+    window.addEventListener(
+      'scroll',
+      () => {
+        if (!spaceTicking) {
+          spaceTicking = true;
+          requestAnimationFrame(updateSpaceBg);
+        }
+      },
+      { passive: true }
+    );
+    updateSpaceBg();
   }
 
   // Lightbox with keyboard arrow, button, and mobile swipe navigation
