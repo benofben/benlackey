@@ -897,8 +897,8 @@ a:hover {
   height: 100%;
   z-index: 0;
   pointer-events: none;
-  background-color: #1c1724;
-  background-image: url('/media/space-bg.jpg?v=4');
+  background-color: #151312;
+  background-image: url('/media/space-bg.jpg?v=5');
   background-repeat: repeat-y;
   background-position: center 0px;
   background-size: max(100vw, 1280px) auto;
@@ -3107,7 +3107,7 @@ function renderFeedPage(pagePosts, totalPosts, pageNum, totalPages, identity) {
     title: pageNum === 1 ? SITE_TITLE : `Page ${pageNum} — ${SITE_TITLE}`,
     description: SITE_DESCRIPTION,
     url: pageUrl,
-    image: `${SITE_URL}/og/home.jpg?v=2`,
+    image: `${SITE_URL}/og/home.jpg?v=3`,
     activeNav: 'feed',
     identity,
     body,
@@ -3178,7 +3178,7 @@ function renderArchivePage(posts, identity) {
     title: `Archive — ${SITE_TITLE}`,
     description: `All ${posts.length.toLocaleString()} posts on benlackey.com.`,
     url: `${SITE_URL}/posts/`,
-    image: `${SITE_URL}/og/home.jpg?v=2`,
+    image: `${SITE_URL}/og/home.jpg?v=3`,
     activeNav: 'archive',
     identity,
     body,
@@ -3398,7 +3398,7 @@ function render404Page(posts, identity) {
     title: `Not Found — ${SITE_TITLE}`,
     description: SITE_DESCRIPTION,
     url: `${SITE_URL}/`,
-    image: `${SITE_URL}/og/home.jpg?v=2`,
+    image: `${SITE_URL}/og/home.jpg?v=3`,
     activeNav: '',
     identity,
     body,
