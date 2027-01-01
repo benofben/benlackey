@@ -243,6 +243,11 @@ async function loadIdentity() {
     avatarOriginalUrl = '';
   }
 
+  const spaceBgSrc = path.join(IDENTITY_DIR, 'space-bg.jpg');
+  if (fs.existsSync(spaceBgSrc)) {
+    fs.copyFileSync(spaceBgSrc, path.join(MEDIA_DIR, 'space-bg.jpg'));
+  }
+
   const lines = raw.split(/\r?\n/);
   const meta = {
     name: 'Ben Lackey',
@@ -837,14 +842,14 @@ a:hover {
   text-decoration: underline;
 }
 
-.pollock-bg {
+.space-bg {
   position: fixed;
   inset: 0;
   width: 100%;
   height: 100%;
   z-index: 0;
   pointer-events: none;
-  display: block;
+  background: #0b0f18 url('/media/space-bg.jpg') center center / cover no-repeat;
 }
 
 main, .site-footer {
@@ -2868,7 +2873,7 @@ ${identity.links.map((l) => `  <link rel="me" href="${escapeHtml(l.href)}" />`).
   <link rel="stylesheet" href="/styles.css?v=${CSS_HASH}" />
 </head>
 <body>
-  <canvas id="pollockBg" class="pollock-bg" aria-hidden="true"></canvas>
+  <div class="space-bg" aria-hidden="true"></div>
   <header class="site-header">
     <div class="site-header-inner">
       <a href="/" class="brand">
@@ -2963,6 +2968,7 @@ function renderFeedPage(pagePosts, totalPosts, pageNum, totalPages, identity) {
           <div class="social-pills">
             <a href="/identity.vcf" download="benlackey.vcf" class="social-pill social-pill-accent">Save Contact (vCard)</a>
             <button type="button" id="openQrBtn" class="social-pill social-pill-accent">QR Code</button>
+            <span style="flex-basis:100%;height:0" aria-hidden="true"></span>
             ${socialPills}
           </div>
         </div>
@@ -3115,7 +3121,12 @@ function loadRepliesForSlug(slug) {
   const replies = [];
   for (const file of files) {
     const raw = fs.readFileSync(path.join(dir, file), 'utf8');
-    const lines = raw.split(/\r?\n/);
+    const spaceBgSrc = path.join(IDENTITY_DIR, 'space-bg.jpg');
+  if (fs.existsSync(spaceBgSrc)) {
+    fs.copyFileSync(spaceBgSrc, path.join(MEDIA_DIR, 'space-bg.jpg'));
+  }
+
+  const lines = raw.split(/\r?\n/);
     const meta = {};
     let i = 0;
     while (i < lines.length) {
