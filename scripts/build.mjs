@@ -21,6 +21,7 @@ const REPO_RAW_BASE = 'https://raw.githubusercontent.com/benofben/benlackey/mast
 const REPO_BRANCH = 'master';
 const WOWA_ISSUER = 'https://wowa-authentication.wowa-authentication.workers.dev';
 const COMMENTS_API = 'https://wow-comments.wowa-authentication.workers.dev';
+const WOWI_APP_URL = 'https://wideopenweb.github.io/identity/';
 const POSTS_PER_PAGE = 30;
 const BESPOKE_OG_LIMIT = 80;
 const LOCAL_MEDIA_POST_LIMIT = 150;
@@ -377,6 +378,194 @@ function renderWowIdentityJson(identity) {
   }
   doc.links = identity.allLinks.map((l) => ({ label: l.label, url: l.href }));
   return `${JSON.stringify(doc, null, 2)}\n`;
+}
+
+// Compact ISO 18004 QR Code (Byte mode, ECC Level M, Versions 1-10) SVG generator
+const QR_GF_EXP = new Uint8Array(512);
+const QR_GF_LOG = new Uint8Array(256);
+{
+  let x = 1;
+  for (let i = 0; i < 255; i++) {
+    QR_GF_EXP[i] = x;
+    QR_GF_LOG[x] = i;
+    x <<= 1;
+    if (x & 0x100) x ^= 0x11d;
+  }
+  for (let i = 255; i < 512; i++) QR_GF_EXP[i] = QR_GF_EXP[i - 255];
+}
+const QR_VERSION_M = [
+  null,
+  [26, 10, 1, 16, 0, 0, []],
+  [44, 16, 1, 28, 0, 0, [6, 18]],
+  [70, 26, 1, 44, 0, 0, [6, 22]],
+  [100, 18, 2, 32, 0, 0, [6, 26]],
+  [134, 24, 2, 43, 0, 0, [6, 30]],
+  [172, 16, 4, 27, 0, 0, [6, 34]],
+  [196, 18, 4, 31, 0, 0, [6, 22, 38]],
+  [242, 22, 2, 38, 2, 39, [6, 24, 42]],
+  [292, 22, 3, 36, 2, 37, [6, 26, 46]],
+  [346, 26, 4, 43, 1, 44, [6, 28, 50]],
+];
+function qrGfMul(a, b) {
+  return a === 0 || b === 0 ? 0 : QR_GF_EXP[QR_GF_LOG[a] + QR_GF_LOG[b]];
+}
+function qrRsRemainder(data, ecCount) {
+  let gen = [1];
+  for (let i = 0; i < ecCount; i++) {
+    const next = new Array(gen.length + 1).fill(0);
+    const factor = QR_GF_EXP[i];
+    for (let j = 0; j < gen.length; j++) {
+      next[j] ^= gen[j];
+      next[j + 1] ^= qrGfMul(gen[j], factor);
+    }
+    gen = next;
+  }
+  const res = new Uint8Array(ecCount);
+  for (const b of data) {
+    const factor = b ^ res[0];
+    res.copyWithin(0, 1);
+    res[ecCount - 1] = 0;
+    for (let i = 0; i < ecCount; i++) res[i] ^= qrGfMul(gen[i + 1], factor);
+  }
+  return res;
+}
+function renderQrSvg(text) {
+  const bytes = new TextEncoder().encode(String(text || ''));
+  let version = 1;
+  for (let v = 1; v <= 10; v++) {
+    const [, , b1, d1, b2, d2] = QR_VERSION_M[v];
+    const maxBytes = Math.floor(((b1 * d1 + b2 * d2) * 8 - 4 - (v < 10 ? 8 : 16)) / 8);
+    if (bytes.length <= maxBytes) {
+      version = v;
+      break;
+    }
+  }
+  const [, ecPerBlock, b1, d1, b2, d2, align] = QR_VERSION_M[version];
+  const totalData = b1 * d1 + b2 * d2;
+  const bits = [];
+  const pushBits = (val, len) => {
+    for (let i = len - 1; i >= 0; i--) bits.push((val >>> i) & 1);
+  };
+  pushBits(0b0100, 4);
+  pushBits(bytes.length, version < 10 ? 8 : 16);
+  for (const b of bytes) pushBits(b, 8);
+  pushBits(0, Math.min(4, totalData * 8 - bits.length));
+  while (bits.length % 8 !== 0) bits.push(0);
+  const data = [];
+  for (let i = 0; i < bits.length; i += 8) {
+    let v = 0;
+    for (let j = 0; j < 8; j++) v = (v << 1) | bits[i + j];
+    data.push(v);
+  }
+  for (let p = 0; data.length < totalData; p++) data.push(p % 2 === 0 ? 0xec : 0x11);
+  const blocks = [];
+  const ecs = [];
+  let offset = 0;
+  for (let i = 0; i < b1; i++) {
+    const blk = data.slice(offset, offset + d1);
+    offset += d1;
+    blocks.push(blk);
+    ecs.push(qrRsRemainder(blk, ecPerBlock));
+  }
+  for (let i = 0; i < b2; i++) {
+    const blk = data.slice(offset, offset + d2);
+    offset += d2;
+    blocks.push(blk);
+    ecs.push(qrRsRemainder(blk, ecPerBlock));
+  }
+  const codewords = [];
+  const maxD = Math.max(d1, d2);
+  for (let i = 0; i < maxD; i++) for (const blk of blocks) if (i < blk.length) codewords.push(blk[i]);
+  for (let i = 0; i < ecPerBlock; i++) for (const ec of ecs) codewords.push(ec[i]);
+  const size = version * 4 + 17;
+  const grid = Array.from({ length: size }, () => new Int8Array(size));
+  const isFunc = Array.from({ length: size }, () => new Uint8Array(size));
+  const setFunc = (r, c, dark) => {
+    if (r >= 0 && r < size && c >= 0 && c < size) {
+      grid[r][c] = dark ? 1 : -1;
+      isFunc[r][c] = 1;
+    }
+  };
+  const drawFinder = (tr, tc) => {
+    for (let r = -1; r <= 7; r++) {
+      for (let c = -1; c <= 7; c++) {
+        const dark =
+          r >= 0 && r <= 6 && c >= 0 && c <= 6 &&
+          (r === 0 || r === 6 || c === 0 || c === 6 || (r >= 2 && r <= 4 && c >= 2 && c <= 4));
+        setFunc(tr + r, tc + c, dark);
+      }
+    }
+  };
+  drawFinder(0, 0);
+  drawFinder(0, size - 7);
+  drawFinder(size - 7, 0);
+  for (let i = 8; i < size - 8; i++) {
+    setFunc(6, i, i % 2 === 0);
+    setFunc(i, 6, i % 2 === 0);
+  }
+  for (const ar of align) {
+    for (const ac of align) {
+      if (isFunc[ar][ac]) continue;
+      for (let r = -2; r <= 2; r++) {
+        for (let c = -2; c <= 2; c++) setFunc(ar + r, ac + c, Math.max(Math.abs(r), Math.abs(c)) !== 1);
+      }
+    }
+  }
+  for (let i = 0; i < 9; i++) {
+    if (!isFunc[8][i]) isFunc[8][i] = 1;
+    if (!isFunc[i][8]) isFunc[i][8] = 1;
+  }
+  for (let i = 0; i < 8; i++) {
+    isFunc[8][size - 1 - i] = 1;
+    isFunc[size - 1 - i][8] = 1;
+  }
+  setFunc(size - 8, 8, true);
+  if (version >= 7) {
+    let rem = version;
+    for (let i = 0; i < 12; i++) rem = (rem << 1) ^ ((rem >>> 11) * 0x1f25);
+    const vBits = (version << 12) | rem;
+    for (let i = 0; i < 18; i++) {
+      const dark = Boolean((vBits >>> i) & 1);
+      const a = Math.floor(i / 3);
+      const b = size - 11 + (i % 3);
+      setFunc(a, b, dark);
+      setFunc(b, a, dark);
+    }
+  }
+  const bitStream = [];
+  for (const cw of codewords) for (let i = 7; i >= 0; i--) bitStream.push((cw >>> i) & 1);
+  let bitIdx = 0;
+  for (let right = size - 1; right >= 1; right -= 2) {
+    if (right === 6) right = 5;
+    const upward = ((right + 1) & 2) === 0;
+    for (let vert = 0; vert < size; vert++) {
+      const r = upward ? size - 1 - vert : vert;
+      for (let j = 0; j < 2; j++) {
+        const c = right - j;
+        if (isFunc[r][c]) continue;
+        const bit = bitIdx < bitStream.length ? bitStream[bitIdx++] : 0;
+        grid[r][c] = (bit ^ ((r + c) % 2 === 0 ? 1 : 0)) ? 1 : -1;
+      }
+    }
+  }
+  const formatBits = 0x5412;
+  for (let i = 0; i <= 5; i++) setFunc(8, i, Boolean((formatBits >>> (14 - i)) & 1));
+  setFunc(8, 7, Boolean((formatBits >>> 8) & 1));
+  setFunc(8, 8, Boolean((formatBits >>> 7) & 1));
+  setFunc(7, 8, Boolean((formatBits >>> 6) & 1));
+  for (let i = 9; i < 15; i++) setFunc(14 - i, 8, Boolean((formatBits >>> (14 - i)) & 1));
+  for (let i = 0; i < 7; i++) setFunc(size - 1 - i, 8, Boolean((formatBits >>> (14 - i)) & 1));
+  for (let i = 7; i < 15; i++) setFunc(8, size - 15 + i, Boolean((formatBits >>> (14 - i)) & 1));
+
+  const margin = 2;
+  const viewSize = size + margin * 2;
+  let d = '';
+  for (let r = 0; r < size; r++) {
+    for (let c = 0; c < size; c++) {
+      if (grid[r][c] === 1) d += `M${c + margin},${r + margin}h1v1h-1z`;
+    }
+  }
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${viewSize} ${viewSize}" role="img" aria-label="QR code for ${escapeHtml(text)}" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="#ffffff"/><path d="${d}" fill="#111827"/></svg>`;
 }
 
 async function loadPosts() {
@@ -802,6 +991,95 @@ main, .site-footer {
   border-color: var(--accent);
   color: var(--accent);
   text-decoration: none;
+}
+
+.social-pill-accent {
+  border-color: rgba(96, 165, 250, 0.45);
+  color: var(--accent);
+  background: rgba(96, 165, 250, 0.08);
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.social-pill-accent:hover {
+  background: rgba(96, 165, 250, 0.16);
+}
+
+.qr-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(6, 8, 13, 0.8);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.qr-modal[hidden] {
+  display: none;
+}
+
+.qr-modal-card {
+  position: relative;
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: 16px;
+  padding: 24px;
+  max-width: 320px;
+  width: 100%;
+  text-align: center;
+}
+
+.qr-modal-card h2 {
+  margin: 0 0 6px;
+  font-size: 1.15rem;
+}
+
+.qr-modal-card p {
+  margin: 0 0 16px;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
+
+.qr-modal-svg {
+  width: 210px;
+  height: 210px;
+  margin: 0 auto 16px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+  padding: 8px;
+}
+
+.qr-modal-svg img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.qr-modal-close {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.qr-modal-close:hover {
+  color: var(--text-primary);
+}
+
+.comment-user-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
 }
 
 .post-banner-inner {
@@ -2271,6 +2549,7 @@ const CLIENT_JS = `(() => {
     const signoutBtn = document.getElementById('commentSignoutBtn');
     const userAvatar = document.getElementById('commentUserAvatar');
     const userName = document.getElementById('commentUserName');
+    const claimLink = document.getElementById('claimIdentityLink');
     const statusEl = document.getElementById('commentStatus');
 
     const TOKEN_KEY = 'wowa_token_v1';
@@ -2328,9 +2607,23 @@ const CLIENT_JS = `(() => {
             userAvatar.hidden = true;
           }
         }
+        if (claimLink) {
+          const qp = new URLSearchParams();
+          if (auth.payload.name) qp.set('name', auth.payload.name);
+          if (auth.payload.handle) qp.set('handle', auth.payload.handle);
+          if (auth.payload.provider && auth.payload.handle) {
+            qp.set('proof', auth.payload.provider + ':' + auth.payload.handle);
+          } else if (auth.payload.sub) {
+            qp.set('proof', auth.payload.sub);
+          }
+          if (auth.payload.avatar) qp.set('avatar', auth.payload.avatar);
+          claimLink.href = '${WOWI_APP_URL}?' + qp.toString();
+          claimLink.hidden = false;
+        }
       } else {
         if (signinWrap) signinWrap.hidden = false;
         if (formWrap) formWrap.hidden = true;
+        if (claimLink) claimLink.hidden = true;
       }
     }
 
@@ -2470,6 +2763,22 @@ const CLIENT_JS = `(() => {
         }
       });
     }
+  }
+
+  // QR Code contact card modal
+  const qrBtn = document.getElementById('openQrBtn');
+  const qrModal = document.getElementById('qrModal');
+  const qrClose = document.getElementById('closeQrBtn');
+  if (qrBtn && qrModal) {
+    const closeQr = () => { qrModal.hidden = true; };
+    qrBtn.addEventListener('click', () => { qrModal.hidden = false; });
+    if (qrClose) qrClose.addEventListener('click', closeQr);
+    qrModal.addEventListener('click', (e) => {
+      if (e.target === qrModal) closeQr();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !qrModal.hidden) closeQr();
+    });
   }
 })();
 `;
@@ -2649,11 +2958,26 @@ function renderFeedPage(pagePosts, totalPosts, pageNum, totalPages, identity) {
           <h1 class="identity-title">Ben Lackey</h1>
           <p class="identity-meta">${totalPosts.toLocaleString()} posts · Open GitHub feed in <a href="https://wideopenweb.com/" target="_blank" rel="noreferrer">Wide Open Web</a> format</p>
           <div class="identity-bio">${identity.bioHtml}</div>
-          <div class="social-pills">${socialPills}</div>
+          <div class="social-pills">
+            <a href="/identity.vcf" download="benlackey.vcf" class="social-pill social-pill-accent">Save Contact (vCard)</a>
+            <button type="button" id="openQrBtn" class="social-pill social-pill-accent">QR Code</button>
+            ${socialPills}
+          </div>
         </div>
       </div>
     </div>
-  </section>`
+  </section>
+  <div id="qrModal" class="qr-modal" role="dialog" aria-modal="true" aria-label="Contact QR code" hidden>
+    <div class="qr-modal-card">
+      <button type="button" id="closeQrBtn" class="qr-modal-close" aria-label="Close">&times;</button>
+      <h2>Save ${escapeHtml(identity.name)}</h2>
+      <p>Scan with your phone camera to add my vCard contact directly.</p>
+      <div class="qr-modal-svg">
+        <img src="/identity/qr.svg" alt="QR code for benlackey.com vCard" />
+      </div>
+      <a href="/identity.vcf" download="benlackey.vcf" class="btn">Download identity.vcf</a>
+    </div>
+  </div>`
       : `<section class="banner">
     <div class="banner-inner">
       <div class="post-banner-inner">
@@ -2864,7 +3188,10 @@ function renderCommentsSection(post) {
               <img class="comment-avatar" id="commentUserAvatar" src="" alt="" hidden>
               <span id="commentUserName"></span>
             </div>
-            <button type="button" class="comment-signout" id="commentSignoutBtn">Sign out</button>
+            <div class="comment-user-actions">
+              <a class="comment-signout" id="claimIdentityLink" href="${WOWI_APP_URL}" target="_blank" rel="noreferrer" hidden>Get your own WOW identity</a>
+              <button type="button" class="comment-signout" id="commentSignoutBtn">Sign out</button>
+            </div>
           </div>
           <form id="commentForm">
             <textarea class="comment-textarea" id="commentTextarea" placeholder="Write a reply (Markdown supported)…" required maxlength="10000"></textarea>
@@ -3136,6 +3463,7 @@ async function main() {
   fs.writeFileSync(path.join(DIST_DIR, '404.html'), render404Page(posts, identity));
   fs.writeFileSync(path.join(DIST_DIR, 'rss.xml'), renderRss(posts));
   fs.writeFileSync(path.join(DIST_DIR, 'identity.vcf'), renderVCard(identity));
+  fs.writeFileSync(path.join(DIST_DIR, 'identity', 'qr.svg'), renderQrSvg(`${SITE_URL}/identity.vcf`));
   const wellKnownDir = path.join(DIST_DIR, '.well-known');
   fs.mkdirSync(wellKnownDir, { recursive: true });
   fs.writeFileSync(
