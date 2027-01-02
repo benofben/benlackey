@@ -178,12 +178,26 @@ async function generateHomeOgCard({ outFile, bgPath, avatarPath, postCount }) {
 }
 
 async function generateImageOgCard(srcImgPath, outFile) {
+  const W = 1200;
+  const H = 630;
+  const fg = await sharp(srcImgPath)
+    .rotate()
+    .resize(W, H, { fit: 'inside', withoutEnlargement: false })
+    .toBuffer();
+  const fgMeta = await sharp(fg).metadata();
+
+  // If the photo already fills 1200x630 closely, output directly; otherwise composite over a soft blurred backdrop (no black pillarbox bars!)
+  if (fgMeta.width >= W - 8 && fgMeta.height >= H - 8) {
+    await sharp(fg).jpeg({ quality: 86, mozjpeg: true }).toFile(outFile);
+    return;
+  }
+
   await sharp(srcImgPath)
     .rotate()
-    .resize(1200, 630, {
-      fit: 'contain',
-      background: { r: 12, g: 17, b: 27, alpha: 1 },
-    })
+    .resize(W, H, { fit: 'cover', position: 'center' })
+    .blur(24)
+    .modulate({ brightness: 0.55, saturation: 0.9 })
+    .composite([{ input: fg, gravity: 'center' }])
     .jpeg({ quality: 86, mozjpeg: true })
     .toFile(outFile);
 }
@@ -1989,6 +2003,9 @@ main, .site-footer {
 }
 
 @media (max-width: 640px) {
+  .space-bg {
+    background-size: max(100vw, 760px) auto;
+  }
   .site-header-inner {
     padding: 10px 14px;
     gap: 8px;
@@ -3454,6 +3471,18 @@ function renderShareCardPage(identity) {
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="${escapeHtml(identity.name)}" />
+  <meta property="og:type" content="profile" />
+  <meta property="og:site_name" content="${escapeHtml(SITE_TITLE)}" />
+  <meta property="og:title" content="${escapeHtml(identity.name)} — Contact Card" />
+  <meta property="og:description" content="Save ${escapeHtml(identity.name)}'s vCard contact and social links." />
+  <meta property="og:url" content="${SITE_URL}/card/" />
+  <meta property="og:image" content="${SITE_URL}/og/home.jpg?v=3" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="${escapeHtml(identity.name)} — Contact Card" />
+  <meta name="twitter:description" content="Save ${escapeHtml(identity.name)}'s vCard contact and social links." />
+  <meta name="twitter:image" content="${SITE_URL}/og/home.jpg?v=3" />
   <link rel="manifest" href="/card/manifest.webmanifest" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png" />
@@ -3467,7 +3496,7 @@ function renderShareCardPage(identity) {
       align-items: center;
       justify-content: center;
       padding: 20px;
-      background: #0b0e14;
+      background: #151312 url('/media/space-bg.jpg?v=10') center top / cover no-repeat;
       color: #eef2f7;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
       -webkit-font-smoothing: antialiased;
@@ -3475,7 +3504,8 @@ function renderShareCardPage(identity) {
     .share-card {
       width: 100%;
       max-width: 380px;
-      background: #121722;
+      background: rgba(18, 23, 34, 0.88);
+      backdrop-filter: blur(10px);
       border: 1px solid rgba(255, 255, 255, 0.14);
       border-radius: 22px;
       padding: 28px 24px 24px;
@@ -3667,8 +3697,13 @@ async function main() {
         : `${SITE_URL}${post.firstImage}`;
       post.ogImageWidth = null;
       post.ogImageHeight = null;
+    } else if (post.firstImageSrcPath && /\.jpe?g$/i.test(post.firstImageSrcPath)) {
+      const rel = path.relative(ROOT, post.firstImageSrcPath).split(path.sep).join('/');
+      post.ogImageUrl = `${REPO_RAW_BASE}/${encodeGithubPath(rel)}`;
+      post.ogImageWidth = null;
+      post.ogImageHeight = null;
     } else {
-      post.ogImageUrl = `${SITE_URL}/og/home.jpg`;
+      post.ogImageUrl = `${SITE_URL}/og/home.jpg?v=3`;
       post.ogImageWidth = 1200;
       post.ogImageHeight = 630;
     }
