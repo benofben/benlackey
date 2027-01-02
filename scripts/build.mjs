@@ -21,7 +21,7 @@ const REPO_RAW_BASE = 'https://raw.githubusercontent.com/benofben/benlackey/mast
 const REPO_BRANCH = 'master';
 const WOWA_ISSUER = 'https://auth.wideopenweb.com';
 const COMMENTS_API = 'https://wow-comments.wowa-authentication.workers.dev';
-const WOWI_APP_URL = 'https://wideopenweb.github.io/identity/';
+const WOWI_APP_URL = 'https://wideopenweb.com/identity/';
 const POSTS_PER_PAGE = 30;
 const BESPOKE_OG_LIMIT = 80;
 const LOCAL_MEDIA_POST_LIMIT = 150;
@@ -2726,9 +2726,10 @@ const CLIENT_JS = `(() => {
         if (claimLink) {
           const qp = new URLSearchParams();
           if (auth.payload.name) qp.set('name', auth.payload.name);
-          if (auth.payload.handle) qp.set('handle', auth.payload.handle);
-          if (auth.payload.provider && auth.payload.handle) {
-            qp.set('proof', auth.payload.provider + ':' + auth.payload.handle);
+          if (auth.payload.handle) {
+            const h = auth.payload.handle;
+            qp.set('handle', h);
+            qp.set('proof', h.includes(':') || !auth.payload.provider ? h : auth.payload.provider + ':' + h);
           } else if (auth.payload.sub) {
             qp.set('proof', auth.payload.sub);
           }
