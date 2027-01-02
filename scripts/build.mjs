@@ -904,6 +904,12 @@ a:hover {
   text-decoration: underline;
 }
 
+body {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
 .space-bg {
   position: fixed;
   inset: 0;
@@ -921,6 +927,10 @@ a:hover {
 main, .site-footer {
   position: relative;
   z-index: 1;
+}
+
+main {
+  flex: 1;
 }
 
 .site-header {
@@ -2005,7 +2015,13 @@ main, .site-footer {
 }
 
 @media (max-width: 640px) {
-  .space-bg {
+  body {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+.space-bg {
     background-size: max(100vw, 760px) auto;
   }
   .site-header-inner {
