@@ -1821,11 +1821,13 @@ main, .site-footer {
 }
 
 .site-footer {
+  background: rgba(12, 17, 27, 0.84);
+  backdrop-filter: blur(12px);
   border-top: 1px solid var(--border-subtle);
   padding: 24px 20px;
   text-align: center;
   font-size: 0.82rem;
-  color: var(--text-muted);
+  color: var(--text-secondary);
 }
 
 .empty-state {
